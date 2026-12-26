@@ -1,146 +1,143 @@
 <!doctype html>
 <html lang="id"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dashboard — zcliptzz Facebook Pages</title>
+<title>zcliptzz — Facebook Pages Dashboard</title>
 <style>
 :root{
-  --navy:#173f5f; --navy2:#1d4e73; --teal:#20639b; --green:#3caea3; --lime:#b8e986;
-  --bg:#eef1f4; --card:#ffffff; --ink:#1c2b39; --muted:#7a8a99; --line:#e3e9ee;
-  --up:#1e9e6a; --down:#d64545;
-  --c-tbq:#f6b352; --c-mukbangin:#e4572e; --c-wild-ember:#17bebb; --c-world-is-calm:#76b041;
+  --ink:#eef2ff; --muted:#9aa7d0; --faint:#6b78a8;
+  --glass:rgba(24,30,66,.72); --glass2:rgba(31,38,80,.72); --line:rgba(140,160,255,.16);
+  --blue:#4d7cfe; --violet:#8b5cf6; --cyan:#22d3ee; --pink:#f472b6; --green:#34d399; --amber:#fbbf24;
+  --up:#34d399; --down:#fb7185;
 }
 *{box-sizing:border-box;margin:0}
-body{background:var(--bg);color:var(--ink);
+body{color:var(--ink);min-height:100vh;
+  background:
+    radial-gradient(1100px 620px at 85% -10%, rgba(99,102,241,.55), transparent 60%),
+    radial-gradient(900px 560px at -10% 30%, rgba(37,99,235,.45), transparent 60%),
+    radial-gradient(800px 600px at 55% 115%, rgba(139,92,246,.35), transparent 60%),
+    linear-gradient(150deg,#0a1030 0%,#101a4d 45%,#1b1450 100%);
+  background-attachment:fixed;
   font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;
   font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
-button:focus-visible,a:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+button:focus-visible,a:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
 .layout{display:flex;min-height:100vh}
 
-/* sidebar */
-.sidebar{width:248px;flex:none;background:var(--navy);color:#dbe7f1;
-  display:flex;flex-direction:column;position:sticky;top:0;height:100vh}
-.logo{padding:24px 24px 18px;font-size:19px;font-weight:800;letter-spacing:.04em;color:#fff}
-.logo span{color:var(--lime)}
-.logo small{display:block;font-size:12px;font-weight:500;letter-spacing:.02em;color:#9db8cc;margin-top:3px}
-.nav{padding:6px 0;flex:1}
-.nav a{display:flex;align-items:center;gap:12px;padding:12px 24px;color:#c6d8e6;font-size:15px}
-.nav a svg{width:19px;height:19px;stroke:#9db8cc;flex:none}
-.nav a:hover{background:rgba(255,255,255,.06);color:#fff}
-.nav a.active{background:var(--teal);color:#fff}
-.nav a.active svg{stroke:#fff}
-.nav .chev{margin-left:auto;color:#9db8cc}
-.nav-label{padding:20px 24px 8px;font-size:11.5px;font-weight:700;letter-spacing:.13em;
-  text-transform:uppercase;color:#7d9bb3}
-.side-foot{padding:18px 24px;border-top:1px solid rgba(255,255,255,.12);font-size:12.5px;color:#9db8cc}
-.side-foot b{color:#fff}
+/* icon rail */
+.rail{width:76px;flex:none;display:flex;flex-direction:column;align-items:center;
+  padding:20px 0;gap:8px;border-right:1px solid var(--line);
+  background:rgba(10,14,40,.55);backdrop-filter:blur(14px);
+  position:sticky;top:0;height:100vh}
+.rail .logo{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;
+  font-weight:850;font-size:19px;color:#fff;margin-bottom:16px;
+  background:linear-gradient(135deg,var(--blue),var(--violet));
+  box-shadow:0 8px 24px rgba(99,102,241,.55)}
+.rail a{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;color:var(--muted)}
+.rail a svg{width:21px;height:21px;stroke:currentColor}
+.rail a:hover{color:#fff;background:rgba(255,255,255,.07)}
+.rail a.active{color:#fff;background:linear-gradient(135deg,rgba(77,124,254,.85),rgba(139,92,246,.85));
+  box-shadow:0 8px 22px rgba(99,102,241,.5)}
+.rail .spacer{flex:1}
+.rail .dot{width:10px;height:10px;border-radius:50%;background:var(--green);
+  box-shadow:0 0 12px var(--green)}
 
 /* main */
-.main{flex:1;min-width:0}
-.topbar{background:var(--card);border-bottom:1px solid var(--line);
-  padding:18px 30px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
-.topbar h1{font-size:23px;font-weight:750;color:var(--teal);letter-spacing:-.02em;
-  border-bottom:3px solid var(--green);padding-bottom:3px}
-.topbar .right{margin-left:auto;display:flex;align-items:center;gap:16px}
+.main{flex:1;min-width:0;padding:26px 32px 52px}
+.topbar{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:24px}
+.topbar h1{font-size:26px;font-weight:800;letter-spacing:-.025em}
+.topbar .sub{color:var(--muted);font-size:13.5px;margin-top:2px}
+.topbar .right{margin-left:auto;display:flex;align-items:center;gap:14px}
 .updated{color:var(--muted);font-size:13px;text-align:right}
-.updated b{color:var(--ink);display:block;font-size:13.5px}
-.seg{display:flex;background:var(--bg);border:1px solid var(--line);border-radius:9px;padding:3px}
+.updated b{color:#fff;display:block}
+.seg{display:flex;background:rgba(255,255,255,.06);border:1px solid var(--line);
+  border-radius:11px;padding:3px;backdrop-filter:blur(10px)}
 .seg button{border:0;background:transparent;color:var(--muted);font:600 13px inherit;
-  padding:6px 15px;border-radius:6px;cursor:pointer}
-.seg button[aria-pressed="true"]{background:var(--navy);color:#fff}
-.content{padding:24px 30px 48px}
-.crumb{background:#e7edf2;color:var(--ink);font-weight:600;font-size:14px;
-  padding:11px 18px;border-radius:8px;margin-bottom:20px}
-.crumb span{color:var(--muted);font-weight:500}
+  padding:7px 16px;border-radius:8px;cursor:pointer}
+.seg button[aria-pressed="true"]{color:#fff;
+  background:linear-gradient(135deg,var(--blue),var(--violet))}
 
+.card{background:linear-gradient(160deg,var(--glass2),var(--glass));
+  border:1px solid var(--line);border-radius:18px;padding:22px 24px;
+  backdrop-filter:blur(16px);box-shadow:0 18px 40px rgba(3,6,30,.45)}
 .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-bottom:18px}
-.card{background:var(--card);border-radius:10px;box-shadow:0 1px 3px rgba(23,63,95,.08);padding:20px 22px}
-.kpi .l{font-size:16px;font-weight:700;color:var(--ink)}
-.kpi .d{color:var(--muted);font-size:13px}
-.kpi .n{font-size:38px;font-weight:800;color:var(--navy);letter-spacing:-.03em;margin-top:8px;line-height:1.05}
-.kpi .delta{font-size:13px;font-weight:650;margin-top:4px}
-.delta.up{color:var(--up)} .delta.down{color:var(--down)} .delta.flat{color:var(--muted)}
-
-.grid2{display:grid;grid-template-columns:1fr 1.6fr;gap:18px;margin-bottom:18px}
-.grid3{display:grid;grid-template-columns:1fr 1.25fr 1.25fr;gap:18px;margin-bottom:18px}
-.card h2{font-size:17px;font-weight:750;color:var(--ink)}
-.card .hint{color:var(--muted);font-size:13px;margin-bottom:12px}
+.kpi .l{color:var(--muted);font-size:13px;font-weight:600;display:flex;align-items:center;gap:9px}
+.kpi .l i{width:9px;height:9px;border-radius:50%;box-shadow:0 0 10px currentColor}
+.kpi .n{font-size:36px;font-weight:820;letter-spacing:-.03em;margin-top:9px;line-height:1.05}
+.kpi .d{color:var(--faint);font-size:12.5px;margin-top:5px}
+.grid-main{display:grid;grid-template-columns:1.75fr 1fr;gap:18px;margin-bottom:18px}
+.grid3{display:grid;grid-template-columns:1fr 1.2fr 1.2fr;gap:18px;margin-bottom:18px}
+.card h2{font-size:16.5px;font-weight:750}
+.card .hint{color:var(--muted);font-size:13px;margin-bottom:10px}
 svg.chart{width:100%;display:block}
 .legend{display:flex;gap:18px;flex-wrap:wrap;color:var(--muted);font-size:13px;margin-top:10px}
-.legend i{width:11px;height:11px;border-radius:3px;display:inline-block;margin-right:7px}
+.legend i{width:10px;height:10px;border-radius:3px;display:inline-block;margin-right:7px}
 .donut-wrap{display:flex;align-items:center;gap:20px}
 .donut-legend{flex:1}
 .donut-legend .row{display:flex;justify-content:space-between;padding:7px 0;
   border-bottom:1px solid var(--line);font-size:14px}
 .donut-legend .row:last-child{border-bottom:0}
-.donut-legend i{width:11px;height:11px;border-radius:3px;display:inline-block;margin-right:8px}
-.progress-row{margin-bottom:16px}
-.progress-row .row{display:flex;justify-content:space-between;font-size:14px;margin-bottom:7px}
+.donut-legend i{width:10px;height:10px;border-radius:3px;display:inline-block;margin-right:8px}
+.progress-row{margin-bottom:17px}
+.progress-row .row{display:flex;justify-content:space-between;font-size:14px;margin-bottom:8px}
 .progress-row .row span{color:var(--muted)}
-.meter{height:16px;background:#edf2f6;border-radius:4px;overflow:hidden}
-.meter i{display:block;height:100%;border-radius:4px}
+.meter{height:10px;background:rgba(255,255,255,.08);border-radius:99px;overflow:hidden}
+.meter i{display:block;height:100%;border-radius:99px}
 table{width:100%;border-collapse:collapse}
-th{color:var(--muted);font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
-  text-align:right;padding:10px 0;border-bottom:2px solid var(--line);white-space:nowrap}
+th{color:var(--faint);font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;
+  text-align:right;padding:9px 0;border-bottom:1px solid var(--line);white-space:nowrap}
 th:first-child{text-align:left}
-td{text-align:right;padding:11px 0;border-bottom:1px solid var(--line);white-space:nowrap}
+td{text-align:right;padding:11px 0;border-bottom:1px solid rgba(140,160,255,.09);white-space:nowrap}
 td:first-child{text-align:left}
 tr:last-child td{border-bottom:0}
-.pname{font-weight:700}
-.pniche{color:var(--muted);font-size:12.5px}
+.pname{font-weight:700}.pniche{color:var(--muted);font-size:12.5px}
 .pill{display:inline-block;font-size:12px;font-weight:700;padding:2px 9px;border-radius:99px}
-.pill.up{color:var(--up);background:#e6f6ee}.pill.down{color:var(--down);background:#fdecec}
-.pill.flat{color:var(--muted);background:#eef1f4}
-.btn{display:block;text-align:center;background:var(--teal);color:#fff;font-weight:650;
-  padding:11px;border-radius:7px;margin-top:16px}
-.btn:hover{background:var(--navy2)}
+.pill.up{color:var(--up);background:rgba(52,211,153,.14)}
+.pill.down{color:var(--down);background:rgba(251,113,133,.14)}
+.pill.flat{color:var(--muted);background:rgba(255,255,255,.07)}
 
-/* page sections */
 .page-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .page-head{display:flex;align-items:center;gap:13px}
-.avatar{width:46px;height:46px;border-radius:10px;display:grid;place-items:center;
-  color:#fff;font-weight:800;font-size:16px;flex:none}
-.page-head h3{font-size:18px;font-weight:750}
+.avatar{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;
+  color:#fff;font-weight:820;font-size:15px;flex:none}
+.page-head h3{font-size:18px;font-weight:770}
 .page-head .niche{color:var(--muted);font-size:13px}
 .page-head .slots{margin-left:auto;text-align:right;color:var(--muted);font-size:12.5px}
-.page-head .slots b{color:var(--ink)}
-.big{display:flex;align-items:baseline;gap:12px;margin:16px 0 4px;flex-wrap:wrap}
-.big .n{font-size:36px;font-weight:800;color:var(--navy);letter-spacing:-.03em;line-height:1}
+.page-head .slots b{color:#fff}
+.big{display:flex;align-items:baseline;gap:12px;margin:18px 0 4px;flex-wrap:wrap}
+.big .n{font-size:38px;font-weight:830;letter-spacing:-.03em;line-height:1}
 .big .of{color:var(--muted);font-size:13.5px}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0}
-.stat{background:#f4f7fa;border-radius:8px;padding:11px 13px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:15px 0}
+.stat{background:rgba(255,255,255,.05);border:1px solid rgba(140,160,255,.1);
+  border-radius:13px;padding:11px 13px}
 .stat .l{color:var(--muted);font-size:11.5px;font-weight:650}
-.stat .v{font-size:18px;font-weight:750;margin-top:2px}
-.mix .row{display:flex;justify-content:space-between;font-size:13.5px;color:var(--muted);margin-bottom:7px}
-.mix .row b{color:var(--ink)}
-.stack{display:flex;height:12px;border-radius:6px;overflow:hidden;background:#edf2f6}
-.posts h4{font-size:14px;font-weight:750;margin:18px 0 4px}
-.post{display:grid;grid-template-columns:1fr 70px;gap:14px;padding:10px 0;border-bottom:1px solid var(--line)}
+.stat .v{font-size:18px;font-weight:770;margin-top:2px}
+.mix .row{display:flex;justify-content:space-between;font-size:13.5px;color:var(--muted);margin-bottom:8px}
+.mix .row b{color:#fff}
+.stack{display:flex;height:11px;border-radius:99px;overflow:hidden;background:rgba(255,255,255,.08)}
+.posts h4{font-size:14px;font-weight:750;margin:19px 0 4px}
+.post{display:grid;grid-template-columns:1fr 70px;gap:14px;padding:10px 0;
+  border-bottom:1px solid rgba(140,160,255,.09)}
 .post:last-child{border-bottom:0}
 .post a{font-weight:600;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.post a:hover{color:var(--teal)}
+.post a:hover{color:var(--cyan)}
 .post .when{color:var(--muted);font-size:12.5px}
-.post .pv{text-align:right;font-weight:800;color:var(--navy)}
+.post .pv{text-align:right;font-weight:800}
 .post .pv small{display:block;color:var(--muted);font-weight:500;font-size:11.5px}
 .empty{color:var(--muted);padding:12px 0}
 .err{color:var(--down);font-size:13.5px;margin-top:8px}
-footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 0 4px}
+footer{color:var(--faint);font-size:13px;text-align:center;margin-top:26px}
 @media(max-width:1180px){.grid3{grid-template-columns:1fr 1fr}.kpis{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:920px){.sidebar{display:none}.grid2,.grid3,.page-grid{grid-template-columns:1fr}
-  .content{padding:18px 16px 40px}.topbar{padding:16px}}
+@media(max-width:920px){.rail{display:none}.grid-main,.grid3,.page-grid{grid-template-columns:1fr}
+  .main{padding:20px 16px 44px}}
 @media(max-width:560px){.kpis{grid-template-columns:1fr 1fr}.stats{grid-template-columns:repeat(2,1fr)}
   .donut-wrap{flex-direction:column;align-items:flex-start}}
 </style></head><body>
 <div class="layout">
-  <aside class="sidebar">
-    <div class="logo">ZCLIPTZZ<span>.</span><small>Facebook Pages Admin</small></div>
-    <nav class="nav" id="nav"></nav>
-    <div class="side-foot">Data diperbarui tiap <b>15 menit</b><br>dari Facebook Insights</div>
-  </aside>
-
+  <aside class="rail" id="rail"></aside>
   <div class="main">
     <div class="topbar">
-      <h1>Dashboard Progress Page</h1>
+      <div><h1>Facebook Pages</h1>
+        <div class="sub">TBQ &amp; Mukbangin · Wild Ember &amp; World is calm</div></div>
       <div class="right">
         <div class="updated">Terakhir diperbarui<b id="updated">—</b></div>
         <div class="seg" role="group" aria-label="Rentang waktu">
@@ -149,58 +146,53 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 0 4px}
         </div>
       </div>
     </div>
-    <div class="content">
-      <div class="crumb">Ringkasan performa <span>— TBQ &amp; Mukbangin (volume Indonesia) ·
-        Wild Ember &amp; World is calm (RPM tinggi)</span></div>
 
-      <section class="kpis" id="kpis"></section>
+    <section class="kpis" id="kpis"></section>
 
-      <section class="grid2">
-        <div class="card">
-          <h2>Views per Page</h2>
-          <p class="hint" id="bar-hint"></p>
-          <svg class="chart" id="barchart" viewBox="0 0 420 240" role="img" aria-label="Grafik batang views per Page"></svg>
-          <div class="legend" id="bar-legend"></div>
-        </div>
-        <div class="card">
-          <h2>Tren total views</h2>
-          <p class="hint">Views 28 hari semua Page, dari riwayat penarikan data.</p>
-          <svg class="chart" id="linechart" viewBox="0 0 640 240" role="img" aria-label="Grafik garis tren views"></svg>
-          <div class="legend"><span><i style="background:var(--lime)"></i>Total views</span>
-            <span id="trend-range"></span></div>
-        </div>
-      </section>
+    <section class="grid-main">
+      <div class="card">
+        <h2>Tren total views</h2>
+        <p class="hint">Views 28 hari semua Page, dari riwayat penarikan data.</p>
+        <svg class="chart" id="areachart" viewBox="0 0 720 260" role="img" aria-label="Grafik area tren views"></svg>
+        <div class="legend"><span><i style="background:var(--blue)"></i>Total views</span>
+          <span id="trend-range"></span></div>
+      </div>
+      <div class="card">
+        <h2>Views per Page</h2>
+        <p class="hint" id="bar-hint"></p>
+        <svg class="chart" id="barchart" viewBox="0 0 400 260" role="img" aria-label="Grafik batang views per Page"></svg>
+        <div class="legend" id="bar-legend"></div>
+      </div>
+    </section>
 
-      <section class="grid3">
-        <div class="card">
-          <h2>Kontribusi views</h2>
-          <p class="hint" id="donut-hint"></p>
-          <div class="donut-wrap">
-            <svg id="donut" width="168" height="168" viewBox="0 0 168 168" role="img" aria-label="Donut kontribusi views"></svg>
-            <div class="donut-legend" id="donut-legend"></div>
-          </div>
+    <section class="grid3">
+      <div class="card">
+        <h2>Kontribusi views</h2>
+        <p class="hint" id="donut-hint"></p>
+        <div class="donut-wrap">
+          <svg id="donut" width="162" height="162" viewBox="0 0 162 162" role="img" aria-label="Donut kontribusi views"></svg>
+          <div class="donut-legend" id="donut-legend"></div>
         </div>
-        <div class="card">
-          <h2>Progress mingguan</h2>
-          <p class="hint">Target tugas mingguan Facebook, dicatat manual.</p>
-          <div id="weekly"></div>
-          <a class="btn" href="https://business.facebook.com/" target="_blank" rel="noopener">Buka Business Dashboard</a>
-        </div>
-        <div class="card">
-          <h2>Perbandingan Page</h2>
-          <p class="hint" id="table-hint"></p>
-          <table><thead><tr><th>Page</th><th>Views</th><th>Perubahan</th><th>Followers</th></tr></thead>
-          <tbody id="compare"></tbody></table>
-        </div>
-      </section>
+      </div>
+      <div class="card">
+        <h2>Progress mingguan</h2>
+        <p class="hint">Target tugas mingguan Facebook, dicatat manual.</p>
+        <div id="weekly"></div>
+      </div>
+      <div class="card">
+        <h2>Perbandingan Page</h2>
+        <p class="hint" id="table-hint"></p>
+        <table><thead><tr><th>Page</th><th>Views</th><th>Perubahan</th><th>Followers</th></tr></thead>
+        <tbody id="compare"></tbody></table>
+      </div>
+    </section>
 
-      <section class="page-grid" id="pages"></section>
-      <footer>zcliptzz · fb.ferdinan.my.id · data Facebook Insights, diperbarui tiap 15 menit</footer>
-    </div>
+    <section class="page-grid" id="pages"></section>
+    <footer>zcliptzz · fb.ferdinan.my.id · data Facebook Insights, diperbarui tiap 15 menit</footer>
   </div>
 </div>
 <script>
-const COLORS={"tbq":"#f6b352","mukbangin":"#e4572e","wild-ember":"#17bebb","world-is-calm":"#76b041"};
+const COLORS={"tbq":"#fbbf24","mukbangin":"#f472b6","wild-ember":"#22d3ee","world-is-calm":"#34d399"};
 const INITIALS={"tbq":"TB","mukbangin":"M","wild-ember":"WE","world-is-calm":"W"};
 let DATA=null, WIN="last_28d";
 const fmt=n=>n==null?"—":Number(n).toLocaleString("id-ID");
@@ -215,81 +207,97 @@ function pill(p,m){
   const cls=c>0?"up":c<0?"down":"flat";
   return `<span class="pill ${cls}">${c>0?"+":""}${fmt(Math.round(c))}%</span>`;
 }
-const NAV_ICONS={
-  home:'<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="m3 11 9-8 9 8M5 9.5V21h14V9.5"/></svg>',
-  chart:'<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg>',
-  page:'<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 15h6"/></svg>'};
-function renderNav(){
-  document.getElementById("nav").innerHTML=
-    `<a href="#" class="active">${NAV_ICONS.home}Overview</a>
-     <a href="#perbandingan">${NAV_ICONS.chart}Perbandingan</a>
-     <div class="nav-label">Facebook Pages</div>`+
-    DATA.pages.map(p=>`<a href="#page-${p.key}">${NAV_ICONS.page}${esc(short(p))}
-      <span class="chev">›</span></a>`).join("");
+const ICONS=[
+ '<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="m3 11 9-8 9 8M5 9.5V21h14V9.5"/></svg>',
+ '<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg>',
+ '<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 15h6"/></svg>',
+ '<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>'];
+function renderRail(){
+  document.getElementById("rail").innerHTML=
+    `<div class="logo">z</div>
+     <a href="#" class="active" title="Overview">${ICONS[0]}</a>
+     <a href="#perbandingan" title="Perbandingan">${ICONS[1]}</a>`+
+    DATA.pages.map(p=>`<a href="#page-${p.key}" title="${esc(short(p))}">${ICONS[2]}</a>`).join("")+
+    `<div class="spacer"></div><div class="dot" title="Live"></div>`;
 }
 function renderKPIs(){
   const cards=[
-    ["Total Views",sum("views")],["Penonton Unik",sum("unique_viewers")],
-    ["Engagement",sum("engagement_including_clicks")],
-    ["Followers",DATA.pages.reduce((a,p)=>a+(p.last_28d?.follower_count?.value||0),0)]];
-  document.getElementById("kpis").innerHTML=cards.map(([l,n])=>
-    `<div class="card kpi"><div class="l">${l}</div>
-     <div class="d">${winLabel()} hari terakhir, 4 Page</div>
-     <div class="n">${fmt(n)}</div></div>`).join("");
+    ["Total Views",sum("views"),"var(--blue)"],["Penonton Unik",sum("unique_viewers"),"var(--violet)"],
+    ["Engagement",sum("engagement_including_clicks"),"var(--pink)"],
+    ["Followers",DATA.pages.reduce((a,p)=>a+(p.last_28d?.follower_count?.value||0),0),"var(--green)"]];
+  document.getElementById("kpis").innerHTML=cards.map(([l,n,c])=>
+    `<div class="card kpi"><div class="l" style="color:${c}"><i style="background:${c}"></i>
+     <span style="color:var(--muted)">${l}</span></div>
+     <div class="n">${fmt(n)}</div><div class="d">${winLabel()} hari terakhir, 4 Page</div></div>`).join("");
+}
+function smoothPath(pts){
+  if(pts.length<3)return "M"+pts.map(p=>p.join(",")).join(" L");
+  let d=`M${pts[0][0]},${pts[0][1]}`;
+  for(let i=0;i<pts.length-1;i++){
+    const p0=pts[Math.max(0,i-1)],p1=pts[i],p2=pts[i+1],p3=pts[Math.min(pts.length-1,i+2)];
+    const c1x=p1[0]+(p2[0]-p0[0])/6,c1y=p1[1]+(p2[1]-p0[1])/6;
+    const c2x=p2[0]-(p3[0]-p1[0])/6,c2y=p2[1]-(p3[1]-p1[1])/6;
+    d+=` C${c1x.toFixed(1)},${c1y.toFixed(1)} ${c2x.toFixed(1)},${c2y.toFixed(1)} ${p2[0].toFixed(1)},${p2[1].toFixed(1)}`;}
+  return d;
+}
+function renderArea(){
+  const h=(DATA.history||[]).map(s=>({ts:s.ts,
+    total:DATA.pages.reduce((a,p)=>a+(s[p.key]?.views_28d||0),0)})).filter(x=>x.total>0);
+  const el=document.getElementById("areachart");
+  const f=ts=>new Date(ts).toLocaleString("id-ID",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"});
+  document.getElementById("trend-range").textContent=
+    h.length>1?`${f(h[0].ts)} — ${f(h.at(-1).ts)}`:"Riwayat terkumpul tiap penarikan";
+  if(h.length<2){el.innerHTML=`<text x="360" y="130" text-anchor="middle" fill="#9aa7d0" font-size="14">Menunggu titik data berikutnya…</text>`;return}
+  const W=720,H=260,L=58,R=16,T=24,B=36;
+  const vals=h.map(x=>x.total),min=Math.min(...vals),max=Math.max(...vals),
+        pad=(max-min)*.22||max*.05||1,lo=min-pad,hi=max+pad;
+  const X=i=>L+i/(h.length-1)*(W-L-R), Y=v=>T+(1-(v-lo)/(hi-lo))*(H-T-B);
+  const pts=h.map((x,i)=>[X(i),Y(x.total)]);
+  let s=`<defs><linearGradient id="ag" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4d7cfe" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity=".02"/></linearGradient>
+    <linearGradient id="lg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs>`;
+  for(let i=0;i<=4;i++){const y=T+(H-T-B)*i/4,v=hi-(hi-lo)*i/4;
+    s+=`<line x1="${L}" x2="${W-R}" y1="${y}" y2="${y}" stroke="rgba(140,160,255,.12)"/>
+        <text x="${L-9}" y="${y+4}" text-anchor="end" font-size="11" fill="#6b78a8">${fmt(Math.round(v))}</text>`}
+  const line=smoothPath(pts);
+  s+=`<path d="${line} L${W-R},${H-B} L${L},${H-B} Z" fill="url(#ag)"/>
+      <path d="${line}" fill="none" stroke="url(#lg)" stroke-width="3" stroke-linecap="round"/>`;
+  const last=pts.at(-1);
+  s+=`<circle cx="${last[0]}" cy="${last[1]}" r="5" fill="#fff" stroke="#8b5cf6" stroke-width="3"/>
+      <text x="${L}" y="${H-12}" font-size="11" fill="#6b78a8">${f(h[0].ts)}</text>
+      <text x="${W-R}" y="${H-12}" text-anchor="end" font-size="11" fill="#6b78a8">${f(h.at(-1).ts)}</text>`;
+  el.innerHTML=s;
 }
 function renderBars(){
   document.getElementById("bar-hint").textContent=`${winLabel()} hari terakhir`;
-  const rows=DATA.pages, max=Math.max(1,...rows.map(p=>val(p,"views")||0));
-  const W=420,H=240,base=205,top=26,bw=58,gap=(W-bw*rows.length)/(rows.length+1);
+  const rows=DATA.pages,max=Math.max(1,...rows.map(p=>val(p,"views")||0));
+  const W=400,H=260,base=218,top=30,bw=52,gap=(W-40-bw*rows.length)/(rows.length+1);
   let s="";
   for(let i=0;i<=4;i++){const y=top+(base-top)*i/4;
-    s+=`<line x1="34" x2="${W-6}" y1="${y}" y2="${y}" stroke="#e3e9ee"/>
-        <text x="28" y="${y+4}" text-anchor="end" font-size="11" fill="#7a8a99">${fmt(Math.round(max*(1-i/4)))}</text>`}
+    s+=`<line x1="40" x2="${W-6}" y1="${y}" y2="${y}" stroke="rgba(140,160,255,.12)"/>
+        <text x="34" y="${y+4}" text-anchor="end" font-size="11" fill="#6b78a8">${fmt(Math.round(max*(1-i/4)))}</text>`}
   rows.forEach((p,i)=>{
-    const v=val(p,"views")||0,h=Math.max(3,(base-top)*v/max),x=34+gap*(i+1)+bw*i-14;
-    s+=`<rect x="${x}" y="${base-h}" width="${bw}" height="${h}" rx="4" fill="${COLORS[p.key]}"/>
-        <text x="${x+bw/2}" y="${base-h-8}" text-anchor="middle" font-size="13" font-weight="700" fill="#173f5f">${fmt(v)}</text>
-        <text x="${x+bw/2}" y="${base+20}" text-anchor="middle" font-size="12" fill="#7a8a99">${esc(short(p).split(" ")[0])}</text>`});
+    const v=val(p,"views")||0,h=Math.max(4,(base-top)*v/max),x=40+gap*(i+1)+bw*i-8;
+    s+=`<rect x="${x}" y="${base-h}" width="${bw}" height="${h}" rx="7" fill="${COLORS[p.key]}" opacity=".92"/>
+        <text x="${x+bw/2}" y="${base-h-9}" text-anchor="middle" font-size="13" font-weight="750" fill="#fff">${fmt(v)}</text>
+        <text x="${x+bw/2}" y="${base+21}" text-anchor="middle" font-size="12" fill="#9aa7d0">${esc(short(p).split(" ")[0])}</text>`});
   document.getElementById("barchart").innerHTML=s;
   document.getElementById("bar-legend").innerHTML=rows.map(p=>
     `<span><i style="background:${COLORS[p.key]}"></i>${esc(short(p))}</span>`).join("");
 }
-function renderLine(){
-  const h=(DATA.history||[]).map(s=>({ts:s.ts,
-    total:DATA.pages.reduce((a,p)=>a+(s[p.key]?.views_28d||0),0)})).filter(x=>x.total>0);
-  const el=document.getElementById("linechart");
-  const f=ts=>new Date(ts).toLocaleString("id-ID",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"});
-  document.getElementById("trend-range").textContent=
-    h.length>1?`${f(h[0].ts)} — ${f(h.at(-1).ts)}`:"Riwayat terkumpul tiap penarikan";
-  if(h.length<2){el.innerHTML=`<text x="320" y="120" text-anchor="middle" fill="#7a8a99" font-size="14">Menunggu titik data berikutnya…</text>`;return}
-  const W=640,H=240,L=56,R=14,T=22,B=34;
-  const vals=h.map(x=>x.total),min=Math.min(...vals),max=Math.max(...vals),
-        pad=(max-min)*.2||max*.05||1,lo=min-pad,hi=max+pad;
-  const X=i=>L+i/(h.length-1)*(W-L-R), Y=v=>T+(1-(v-lo)/(hi-lo))*(H-T-B);
-  let s="";
-  for(let i=0;i<=4;i++){const y=T+(H-T-B)*i/4,v=hi-(hi-lo)*i/4;
-    s+=`<line x1="${L}" x2="${W-R}" y1="${y}" y2="${y}" stroke="#e3e9ee"/>
-        <text x="${L-8}" y="${y+4}" text-anchor="end" font-size="11" fill="#7a8a99">${fmt(Math.round(v))}</text>`}
-  const pts=h.map((x,i)=>`${X(i).toFixed(1)},${Y(x.total).toFixed(1)}`).join(" ");
-  s+=`<polygon points="${L},${H-B} ${pts} ${W-R},${H-B}" fill="rgba(184,233,134,.25)"/>
-      <polyline points="${pts}" fill="none" stroke="#7ac74f" stroke-width="2.5" stroke-linejoin="round"/>`;
-  h.forEach((x,i)=>{if(i%Math.ceil(h.length/7)===0||i===h.length-1)
-    s+=`<circle cx="${X(i)}" cy="${Y(x.total)}" r="4" fill="#fff" stroke="#7ac74f" stroke-width="2.5"/>`});
-  s+=`<text x="${L}" y="${H-10}" font-size="11" fill="#7a8a99">${f(h[0].ts)}</text>
-      <text x="${W-R}" y="${H-10}" text-anchor="end" font-size="11" fill="#7a8a99">${f(h.at(-1).ts)}</text>`;
-  el.innerHTML=s;
-}
 function renderDonut(){
   document.getElementById("donut-hint").textContent=`Pangsa views ${winLabel()} hari terakhir`;
-  const total=sum("views")||1;let acc=0;const R=66,C=2*Math.PI*R;
+  const total=sum("views")||1;let acc=0;const R=63,C=2*Math.PI*R;
   const segs=DATA.pages.map(p=>{
-    const share=(val(p,"views")||0)/total, len=share*C, off=-acc*C;acc+=share;
-    return `<circle cx="84" cy="84" r="${R}" fill="none" stroke="${COLORS[p.key]}" stroke-width="26"
-      stroke-dasharray="${Math.max(0,len-2)} ${C-len+2}" stroke-dashoffset="${off}"
-      transform="rotate(-90 84 84)"/>`}).join("");
+    const share=(val(p,"views")||0)/total,len=share*C,off=-acc*C;acc+=share;
+    return `<circle cx="81" cy="81" r="${R}" fill="none" stroke="${COLORS[p.key]}" stroke-width="24"
+      stroke-linecap="round" stroke-dasharray="${Math.max(0,len-3)} ${C-len+3}" stroke-dashoffset="${off}"
+      transform="rotate(-90 81 81)"/>`}).join("");
   document.getElementById("donut").innerHTML=segs+
-    `<text x="84" y="80" text-anchor="middle" font-size="21" font-weight="800" fill="#173f5f">${fmt(sum("views"))}</text>
-     <text x="84" y="100" text-anchor="middle" font-size="11.5" fill="#7a8a99">total views</text>`;
+    `<text x="81" y="77" text-anchor="middle" font-size="20" font-weight="820" fill="#fff">${fmt(sum("views"))}</text>
+     <text x="81" y="97" text-anchor="middle" font-size="11.5" fill="#9aa7d0">total views</text>`;
   document.getElementById("donut-legend").innerHTML=DATA.pages.map(p=>
     `<div class="row"><span><i style="background:${COLORS[p.key]}"></i>${esc(short(p))}</span>
      <b>${((val(p,"views")||0)/total*100).toFixed(1).replace(".",",")}%</b></div>`).join("");
@@ -299,7 +307,8 @@ function renderWeekly(){
     const wp=p.weekly_progress;
     return `<div class="progress-row"><div class="row"><span>${esc(short(p))}${wp?` · per ${esc(wp.as_of)}`:""}</span>
       <b>${wp?fmt(wp.pct)+"%":"belum dicatat"}</b></div>
-      <div class="meter"><i style="width:${wp?Math.min(100,wp.pct||0):0}%;background:${COLORS[p.key]}"></i></div></div>`}).join("");
+      <div class="meter"><i style="width:${wp?Math.min(100,wp.pct||0):0}%;
+        background:linear-gradient(90deg,${COLORS[p.key]},${COLORS[p.key]}cc)"></i></div></div>`}).join("");
 }
 function renderCompare(){
   document.getElementById("table-hint").textContent=`${winLabel()} hari terakhir`;
@@ -312,11 +321,11 @@ function renderCompare(){
 function pageCard(p){
   const types=p[WIN]?.published_content_by_type?.breakdown||{};
   const tTotal=Object.values(types).reduce((a,b)=>a+Number(b||0),0)||1;
-  const shades={reel:COLORS[p.key],video:"#20639b",photo:"#9db8cc",story:"#d5e2ec",live:"#d64545"};
+  const shades={reel:COLORS[p.key],video:"#4d7cfe",photo:"#8b5cf6",story:"#3b4a8f",live:"#fb7185"};
   const stack=Object.entries(types).filter(([,v])=>Number(v)>0).map(([k,v])=>
-    `<div style="width:${Number(v)/tTotal*100}%;background:${shades[k]||"#c4d2de"}"></div>`).join("");
+    `<div style="width:${Number(v)/tTotal*100}%;background:${shades[k]||"#5b6bb3"}"></div>`).join("");
   const legend=Object.entries(types).filter(([,v])=>Number(v)>0).map(([k,v])=>
-    `<span><i style="background:${shades[k]||"#c4d2de"}"></i>${esc(k)} · ${fmt(v)}</span>`).join("");
+    `<span><i style="background:${shades[k]||"#5b6bb3"}"></i>${esc(k)} · ${fmt(v)}</span>`).join("");
   const aud=p[WIN]?.views_by_follower_status?.breakdown;
   const posts=p.recent_posts||[];
   const postRows=posts.length?posts.map(x=>`<div class="post">
@@ -327,7 +336,7 @@ function pageCard(p){
     :`<div class="empty">Belum ada postingan dalam 7 hari terakhir.</div>`;
   return `<article class="card" id="page-${p.key}">
     <div class="page-head">
-      <div class="avatar" style="background:${COLORS[p.key]}">${INITIALS[p.key]||"?"}</div>
+      <div class="avatar" style="background:linear-gradient(135deg,${COLORS[p.key]},${COLORS[p.key]}99)">${INITIALS[p.key]||"?"}</div>
       <div><h3><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.name)}</a></h3>
       <div class="niche">${esc(p.niche)}</div></div>
       <div class="slots">Jadwal tayang<br><b>${p.slots.join(" · ")} WIB</b></div>
@@ -349,7 +358,7 @@ function pageCard(p){
 }
 function render(){
   document.getElementById("updated").textContent=DATA.updated_label;
-  renderNav();renderKPIs();renderBars();renderLine();renderDonut();renderWeekly();renderCompare();
+  renderRail();renderKPIs();renderArea();renderBars();renderDonut();renderWeekly();renderCompare();
   document.getElementById("pages").innerHTML=DATA.pages.map(pageCard).join("");
 }
 async function load(){
