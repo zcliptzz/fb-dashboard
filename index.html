@@ -173,7 +173,7 @@ footer{color:var(--faint);font-size:12.5px;text-align:center;margin-top:30px}
 <div class="layout">
   <aside class="sidebar">
     <div class="logo"><i>z</i><div>zcliptzz<small>FACEBOOK PAGES</small></div></div>
-    <nav class="nav" id="nav"></nav>
+    
     <div class="promo">
       <h4>Update otomatis</h4>
       <p>Data Page ditarik dari Facebook Insights tiap 15 menit.</p>
@@ -259,13 +259,6 @@ const I={
  users:'<svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.4 3.4-5 6.5-5s5.7 1.6 6.5 5M16 5.2a3.5 3.5 0 0 1 0 6.1M17.8 15.3c2 .6 3.3 2 3.9 4.7"/></svg>',
  heart:'<svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 20.5S3.5 15.4 3.5 9.3A4.8 4.8 0 0 1 12 6a4.8 4.8 0 0 1 8.5 3.3c0 6.1-8.5 11.2-8.5 11.2Z"/></svg>',
  star:'<svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.2 1.1 6L12 16.7l-5.4 2.9 1.1-6L3.2 9.4l6.1-.8Z"/></svg>'};
-function renderNav(){
-  document.getElementById("nav").innerHTML=
-    `<a href="#" class="active">${I.home}Dashboard</a>
-     <a href="#perbandingan">${I.chart}Perbandingan</a>
-     <div class="nav-label">Facebook Pages</div>`+
-    DATA.pages.map(p=>`<a href="#page-${p.key}">${I.page}${esc(short(p))}</a>`).join("");
-}
 function sparkSVG(up,color){
   const pts=up?"2,26 16,20 30,22 44,12 58,6":"2,8 16,13 30,11 44,20 58,26";
   return `<svg class="spark" width="60" height="32" viewBox="0 0 60 32">
@@ -393,7 +386,7 @@ function pageCard(p){
 }
 function render(){
   document.getElementById("updated").textContent=DATA.updated_label;
-  renderNav();renderKPIs();renderDonut();renderLine();renderCompare();renderWeekly();
+  renderKPIs();renderDonut();renderLine();renderCompare();renderWeekly();
   document.getElementById("pages").innerHTML=DATA.pages.map(pageCard).join("");
 }
 async function load(){
