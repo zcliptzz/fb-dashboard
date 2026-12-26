@@ -1,253 +1,298 @@
 <!doctype html>
 <html lang="id"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>zcliptzz — Progress Page Facebook</title>
+<title>Progress Page Facebook — zcliptzz</title>
 <style>
 :root{
-  --bg:#09090b; --surface:#121215; --surface2:#18181c; --border:rgba(255,255,255,.08);
-  --text:#f4f4f5; --muted:#a1a1aa; --faint:#71717a;
-  --up:#34d399; --down:#f87171; --accent:#f59e0b;
-  --tbq:#f59e0b; --mukbangin:#fb7185; --wild-ember:#f97316; --world-is-calm:#2dd4bf;
+  --paper:#f7f7f5; --card:#ffffff; --ink:#16181d; --ink2:#4b5058; --ink3:#8a8f98;
+  --line:#e4e4e0; --line2:#d4d4cf; --blue:#1a56db; --blue-soft:#e8effc;
+  --up:#067647; --up-bg:#ecfdf3; --down:#b42318; --down-bg:#fef3f2;
 }
 *{box-sizing:border-box;margin:0}
-body{background:var(--bg);color:var(--text);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);
+  font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,"Helvetica Neue",sans-serif;
   font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
-.wrap{max-width:1180px;margin:0 auto;padding:0 20px 56px}
-header{position:sticky;top:0;z-index:10;background:rgba(9,9,11,.92);backdrop-filter:blur(8px);
-  border-bottom:1px solid var(--border)}
-.head{max-width:1180px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
-.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;letter-spacing:-.01em}
-.mark{width:30px;height:30px;border-radius:8px;background:var(--accent);color:#09090b;
-  display:grid;place-items:center;font-weight:800;font-size:15px}
-.brand small{display:block;font-weight:500;font-size:12px;color:var(--muted)}
-.spacer{flex:1}
-.live{display:flex;align-items:center;gap:7px;color:var(--muted);font-size:13px}
-.dot{width:8px;height:8px;border-radius:50%;background:var(--up)}
-.seg{display:flex;background:var(--surface2);border:1px solid var(--border);border-radius:9px;padding:3px}
-.seg button{border:0;background:transparent;color:var(--muted);font:600 13px inherit;
-  padding:6px 14px;border-radius:6px;cursor:pointer;transition:background-color 140ms ease-out,color 140ms ease-out}
-.seg button[aria-pressed="true"]{background:#27272a;color:var(--text)}
-.seg button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-h2{font-size:19px;font-weight:650;letter-spacing:-.01em;margin:34px 0 4px}
-.sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
-.kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:22px}
-.kpi{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:16px}
-.kpi .label{color:var(--muted);font-size:12.5px;font-weight:550;display:flex;gap:6px;align-items:center}
-.kpi .label svg{width:15px;height:15px;stroke:var(--faint)}
-.kpi .num{font-size:30px;font-weight:720;letter-spacing:-.02em;margin:6px 0 2px}
-.delta{font-size:12.5px;font-weight:600}
-.delta.up{color:var(--up)} .delta.down{color:var(--down)} .delta.flat{color:var(--faint)}
-.delta span{color:var(--faint);font-weight:500}
-.panel{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:20px}
-.split{display:grid;grid-template-columns:1.55fr 1fr;gap:12px}
-.bar-row{display:grid;grid-template-columns:150px 1fr 92px;align-items:center;gap:12px;padding:9px 0}
-.bar-row+.bar-row{border-top:1px solid var(--border)}
-.bar-row .who{display:flex;align-items:center;gap:8px;font-weight:600;font-size:14px;min-width:0}
-.chip{width:10px;height:10px;border-radius:3px;flex:none}
-.track{height:12px;background:var(--surface2);border-radius:6px;overflow:hidden}
-.fill{height:100%;border-radius:6px;transition:width 500ms cubic-bezier(.23,1,.32,1)}
-.bar-row .val{text-align:right;font-weight:650}
-.bar-row .val small{display:block;color:var(--faint);font-weight:500;font-size:12px}
-.trend-num{font-size:26px;font-weight:720;letter-spacing:-.02em}
-.trend-note{color:var(--muted);font-size:13px;margin-bottom:8px}
-svg.spark{width:100%;height:110px;display:block}
-.pages{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.page{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:20px}
-.page-head{display:flex;gap:12px;align-items:flex-start}
-.avatar{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
-  font-weight:800;font-size:16px;color:#09090b;flex:none}
-.page-head h3{font-size:17px;font-weight:680;letter-spacing:-.01em}
-.page-head h3 a{color:var(--text);text-decoration:none}
-.page-head h3 a:hover{text-decoration:underline}
-.meta{color:var(--muted);font-size:13px}
-.slots{margin-left:auto;text-align:right;color:var(--faint);font-size:12.5px;flex:none}
-.slots b{color:var(--muted);font-weight:600}
-.big{display:flex;align-items:baseline;gap:10px;margin:16px 0 2px;flex-wrap:wrap}
-.big .num{font-size:34px;font-weight:740;letter-spacing:-.025em}
-.big .of{color:var(--faint);font-size:13px}
-.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0}
-.stat{background:var(--surface2);border-radius:10px;padding:10px 12px}
-.stat .l{color:var(--faint);font-size:11.5px;font-weight:550}
-.stat .v{font-size:17px;font-weight:680;margin-top:2px}
-.weekly{display:flex;align-items:center;gap:14px;margin:6px 0 14px}
-.ring{transform:rotate(-90deg)}
-.weekly .t{font-weight:650}
-.weekly .d{color:var(--muted);font-size:13px}
-.stack{display:flex;height:10px;border-radius:5px;overflow:hidden;background:var(--surface2);margin:8px 0 6px}
-.legend{display:flex;gap:14px;flex-wrap:wrap;color:var(--muted);font-size:12.5px}
-.legend i{width:9px;height:9px;border-radius:3px;display:inline-block;margin-right:5px}
-.audience{margin-top:14px}
-.audience .row{display:flex;justify-content:space-between;color:var(--muted);font-size:13px}
-.audience .row b{color:var(--text)}
-.posts{margin-top:16px;border-top:1px solid var(--border)}
-.posts h4{font-size:13px;font-weight:650;color:var(--muted);margin:14px 0 6px}
-.post{display:grid;grid-template-columns:1fr 64px 54px;gap:10px;align-items:center;
-  padding:8px 0;border-top:1px solid var(--border);font-size:13.5px}
-.post:first-of-type{border-top:0}
-.post a{color:var(--text);text-decoration:none;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.post a:hover{text-decoration:underline}
-.post .when{color:var(--faint);font-size:12px}
-.post .pv{text-align:right;font-weight:680}
-.post .pv small{display:block;color:var(--faint);font-weight:500;font-size:11.5px}
-.post .bar{height:6px;background:var(--surface2);border-radius:3px;overflow:hidden}
-.post .bar i{display:block;height:100%}
-.empty{color:var(--faint);font-size:13.5px;padding:10px 0}
-.err{color:var(--down);font-size:13.5px;margin-top:10px}
-footer{color:var(--faint);font-size:12.5px;margin-top:36px;border-top:1px solid var(--border);padding-top:16px}
-@media(max-width:900px){.kpis{grid-template-columns:repeat(2,1fr)}.split,.pages{grid-template-columns:1fr}
-  .grid4{grid-template-columns:repeat(2,1fr)}.bar-row{grid-template-columns:110px 1fr 76px}}
-@media(max-width:520px){.post{grid-template-columns:1fr 56px}.post .bar{display:none}.slots{display:none}}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+
+/* ---------- top bar ---------- */
+.topbar{background:var(--card);border-bottom:1px solid var(--line)}
+.topbar-in{max-width:1240px;margin:0 auto;padding:0 28px;height:60px;
+  display:flex;align-items:center;gap:14px}
+.wordmark{font-size:17px;font-weight:750;letter-spacing:-.02em}
+.wordmark span{color:var(--blue)}
+.topbar .sep{width:1px;height:22px;background:var(--line2)}
+.topbar .crumb{color:var(--ink2);font-size:14px}
+.topbar .right{margin-left:auto;display:flex;align-items:center;gap:18px}
+.updated{color:var(--ink3);font-size:13px;display:flex;align-items:center;gap:7px}
+.updated i{width:7px;height:7px;border-radius:50%;background:var(--up);display:block}
+.seg{display:flex;border:1px solid var(--line2);border-radius:8px;overflow:hidden;background:var(--card)}
+.seg button{border:0;background:transparent;color:var(--ink2);font:600 13px inherit;
+  padding:7px 16px;cursor:pointer}
+.seg button+button{border-left:1px solid var(--line)}
+.seg button[aria-pressed="true"]{background:var(--ink);color:#fff}
+
+/* ---------- layout ---------- */
+.wrap{max-width:1240px;margin:0 auto;padding:34px 28px 64px}
+.title-row{display:flex;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:26px}
+h1{font-size:30px;font-weight:750;letter-spacing:-.025em;line-height:1.15}
+.lede{color:var(--ink2);margin-top:6px;max-width:62ch}
+.title-row .headline{margin-left:auto;text-align:right}
+.headline .n{font-size:38px;font-weight:780;letter-spacing:-.03em;line-height:1}
+.headline .l{color:var(--ink3);font-size:13px;margin-top:4px}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;
+  box-shadow:0 1px 2px rgba(16,24,40,.04)}
+.card-pad{padding:22px 24px}
+.card h2{font-size:15px;font-weight:700;letter-spacing:-.01em}
+.card .hint{color:var(--ink3);font-size:13px;margin-top:2px}
+.grid-main{display:grid;grid-template-columns:1.9fr 1fr;gap:16px;margin-bottom:16px}
+.grid-pages{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+
+/* KPI strip */
+.kpis{display:grid;grid-template-columns:repeat(5,1fr);margin-bottom:16px;overflow:hidden}
+.kpi{padding:18px 20px}
+.kpi+.kpi{border-left:1px solid var(--line)}
+.kpi .l{color:var(--ink3);font-size:12.5px;font-weight:600;letter-spacing:.02em;text-transform:uppercase}
+.kpi .n{font-size:27px;font-weight:750;letter-spacing:-.025em;margin:5px 0 3px}
+.kpi .d{color:var(--ink3);font-size:12.5px}
+
+/* comparison table */
+table{width:100%;border-collapse:collapse}
+th{color:var(--ink3);font-size:12px;font-weight:650;letter-spacing:.04em;text-transform:uppercase;
+  text-align:right;padding:14px 0 10px;border-bottom:1px solid var(--line2)}
+th:first-child{text-align:left}
+td{padding:13px 0;border-bottom:1px solid var(--line);text-align:right;vertical-align:middle}
+tr:last-child td{border-bottom:0}
+td:first-child{text-align:left}
+.pname{font-weight:650}
+.pniche{color:var(--ink3);font-size:12.5px}
+.share-cell{min-width:170px}
+.share-bar{height:6px;background:#eef0f3;border-radius:3px;overflow:hidden;margin-top:6px}
+.share-bar i{display:block;height:100%;background:var(--blue);border-radius:3px}
+.pill{display:inline-block;font-size:12px;font-weight:650;padding:2px 8px;border-radius:99px}
+.pill.up{color:var(--up);background:var(--up-bg)}
+.pill.down{color:var(--down);background:var(--down-bg)}
+.pill.flat{color:var(--ink3);background:#f0f0ee}
+
+/* trend */
+.trend-n{font-size:30px;font-weight:760;letter-spacing:-.03em;margin:12px 0 2px}
+.trend-r{color:var(--ink3);font-size:12.5px}
+svg.spark{width:100%;height:118px;display:block;margin-top:10px}
+
+/* page detail */
+.page-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.page-head h3{font-size:18px;font-weight:730;letter-spacing:-.015em}
+.page-head h3 a{color:var(--ink)}
+.page-head .niche{color:var(--ink3);font-size:13px}
+.page-head .slots{margin-left:auto;color:var(--ink3);font-size:12.5px;text-align:right}
+.page-head .slots b{color:var(--ink2);font-weight:650}
+.hero{display:flex;align-items:baseline;gap:12px;margin:18px 0 4px;flex-wrap:wrap}
+.hero .n{font-size:40px;font-weight:780;letter-spacing:-.035em;line-height:1}
+.hero .of{color:var(--ink3);font-size:13.5px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);margin:16px 0}
+.stat{padding:13px 14px 13px 0}
+.stat+.stat{border-left:1px solid var(--line);padding-left:14px}
+.stat .l{color:var(--ink3);font-size:12px;font-weight:600}
+.stat .v{font-size:18px;font-weight:720;letter-spacing:-.02em;margin-top:2px}
+.weekly{margin-bottom:16px}
+.weekly .row{display:flex;justify-content:space-between;font-size:13.5px;margin-bottom:7px}
+.weekly .row b{font-weight:700}
+.weekly .row span{color:var(--ink3)}
+.meter{height:8px;background:#eef0f3;border-radius:4px;overflow:hidden}
+.meter i{display:block;height:100%;background:var(--blue);border-radius:4px}
+.mix{margin-bottom:6px}
+.mix .row{display:flex;justify-content:space-between;font-size:13.5px;color:var(--ink2);margin-bottom:7px}
+.mix .row b{color:var(--ink)}
+.stack{display:flex;height:8px;border-radius:4px;overflow:hidden;background:#eef0f3}
+.legend{display:flex;gap:16px;flex-wrap:wrap;color:var(--ink2);font-size:12.5px;margin-top:8px}
+.legend i{width:9px;height:9px;border-radius:2px;display:inline-block;margin-right:6px}
+.posts h4{font-size:13px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;
+  color:var(--ink3);margin:20px 0 4px}
+.post{display:grid;grid-template-columns:1fr 76px;gap:14px;padding:10px 0;border-bottom:1px solid var(--line)}
+.post:last-child{border-bottom:0}
+.post a{color:var(--ink);font-weight:560;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.post .when{color:var(--ink3);font-size:12.5px;margin-top:1px}
+.post .pv{text-align:right;font-weight:720}
+.post .pv small{display:block;color:var(--ink3);font-weight:500;font-size:11.5px}
+.empty{color:var(--ink3);font-size:13.5px;padding:12px 0}
+.err{color:var(--down);font-size:13.5px;margin-top:8px}
+footer{color:var(--ink3);font-size:12.5px;margin-top:30px;padding-top:18px;border-top:1px solid var(--line);
+  display:flex;gap:16px;flex-wrap:wrap}
+footer .right{margin-left:auto}
+@media(max-width:980px){.grid-main,.grid-pages{grid-template-columns:1fr}
+  .kpis{grid-template-columns:repeat(2,1fr)}.kpi+.kpi{border-left:0}
+  .kpi{border-top:1px solid var(--line)}.kpi:nth-child(-n+2){border-top:0}}
+@media(max-width:640px){.wrap{padding:24px 16px 48px}.topbar-in{padding:0 16px}
+  .topbar .crumb,.topbar .sep{display:none}.title-row .headline{margin-left:0;text-align:left}
+  .stats{grid-template-columns:repeat(2,1fr)}.stat+.stat{border-left:0;padding-left:0}
+  .share-cell{display:none}th.share-h{display:none}h1{font-size:25px}}
 </style></head><body>
-<header><div class="head">
-  <div class="brand"><div class="mark">z</div><div>zcliptzz<small>Progress Page Facebook</small></div></div>
-  <div class="spacer"></div>
-  <div class="live"><span class="dot"></span><span id="updated">Memuat…</span></div>
-  <div class="seg" role="group" aria-label="Rentang waktu">
-    <button id="btn7" aria-pressed="false">7 hari</button>
-    <button id="btn28" aria-pressed="true">28 hari</button>
+<div class="topbar"><div class="topbar-in">
+  <div class="wordmark">zcliptzz<span>.</span></div>
+  <div class="sep"></div><div class="crumb">Progress Page Facebook</div>
+  <div class="right">
+    <div class="updated"><i></i><span id="updated">Memuat…</span></div>
+    <div class="seg" role="group" aria-label="Rentang waktu">
+      <button id="btn7" aria-pressed="false">7 hari</button>
+      <button id="btn28" aria-pressed="true">28 hari</button>
+    </div>
   </div>
-</div></header>
+</div></div>
+
 <main class="wrap">
-  <section class="kpis" id="kpis"></section>
-  <h2>Views per Page</h2>
-  <p class="sub" id="compare-sub"></p>
-  <section class="split">
-    <div class="panel" id="compare"></div>
-    <div class="panel">
-      <div class="trend-note">Total views 28 hari, semua Page — dari riwayat penarikan data</div>
-      <div class="trend-num" id="trend-num">—</div>
-      <svg class="spark" id="spark" viewBox="0 0 320 110" preserveAspectRatio="none" aria-hidden="true"></svg>
-      <div class="trend-note" id="trend-range"></div>
+  <div class="title-row">
+    <div>
+      <h1>Performa empat Page</h1>
+      <p class="lede">TBQ dan Mukbangin sebagai mesin volume Indonesia; Wild Ember Cooking dan
+      World is calm sebagai jalur penonton RPM tinggi. Data Facebook, diperbarui tiap 15 menit.</p>
+    </div>
+    <div class="headline"><div class="n" id="headline-n">—</div>
+      <div class="l" id="headline-l">total views, 28 hari terakhir</div></div>
+  </div>
+
+  <section class="card kpis" id="kpis"></section>
+
+  <section class="grid-main">
+    <div class="card card-pad">
+      <h2>Perbandingan antar-Page</h2>
+      <p class="hint" id="compare-hint"></p>
+      <table><thead><tr>
+        <th>Page</th><th class="share-h">Kontribusi views</th><th>Views</th>
+        <th>vs periode lalu</th><th>Followers</th>
+      </tr></thead><tbody id="compare"></tbody></table>
+    </div>
+    <div class="card card-pad">
+      <h2>Tren total views</h2>
+      <p class="hint">Views 28 hari semua Page, dari riwayat penarikan data.</p>
+      <div class="trend-n" id="trend-n">—</div>
+      <div class="trend-r" id="trend-r"></div>
+      <svg class="spark" id="spark" viewBox="0 0 320 118" preserveAspectRatio="none" aria-hidden="true"></svg>
     </div>
   </section>
-  <h2>Empat Page</h2>
-  <p class="sub">TBQ dan Mukbangin mesin volume Indonesia, Wild Ember dan World is calm jalur RPM tinggi.</p>
-  <section class="pages" id="pages"></section>
-  <footer id="foot"></footer>
+
+  <section class="grid-pages" id="pages"></section>
+
+  <footer>
+    <span>Sumber: Facebook Page Insights, ditarik otomatis tiap 15 menit.</span>
+    <span>Progress mingguan dicatat manual dari Business Dashboard.</span>
+    <span class="right">fb.ferdinan.my.id</span>
+  </footer>
 </main>
 <script>
-const COLORS={"tbq":"var(--tbq)","mukbangin":"var(--mukbangin)","wild-ember":"var(--wild-ember)","world-is-calm":"var(--world-is-calm)"};
-const HEX={"tbq":"#f59e0b","mukbangin":"#fb7185","wild-ember":"#f97316","world-is-calm":"#2dd4bf"};
-const INITIALS={"tbq":"TB","mukbangin":"M","wild-ember":"WE","world-is-calm":"W"};
 let DATA=null, WIN="last_28d";
 const fmt=n=>n==null?"—":Number(n).toLocaleString("id-ID");
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const val=(p,m)=>p?.[WIN]?.[m]?.value??null;
-const pct=(p,m)=>p?.[WIN]?.[m]?.change_pct??null;
-function deltaHTML(p,m){
-  const c=pct(p,m);
-  if(c==null)return `<div class="delta flat">— <span>vs periode lalu</span></div>`;
-  const cls=c>0?"up":c<0?"down":"flat", arrow=c>0?"▲":c<0?"▼":"■";
-  return `<div class="delta ${cls}">${arrow} ${fmt(Math.abs(Math.round(c)))}% <span>vs periode lalu</span></div>`;
+const sum=m=>DATA.pages.reduce((a,p)=>a+(val(p,m)||0),0);
+const winLabel=()=>WIN==="last_28d"?"28":"7";
+function pill(p,m){
+  const c=p?.[WIN]?.[m]?.change_pct;
+  if(c==null)return `<span class="pill flat">—</span>`;
+  const cls=c>0?"up":c<0?"down":"flat";
+  return `<span class="pill ${cls}">${c>0?"+":""}${fmt(Math.round(c))}%</span>`;
 }
-const ICONS={
-  eye:'<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>',
-  users:'<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.4 3.4-5 6.5-5s5.7 1.6 6.5 5M16 5.5a3.5 3.5 0 0 1 0 6.4M18.5 15.4c1.6.7 2.6 2.2 3 4.6"/></svg>',
-  heart:'<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M12 20.5S3.5 15.4 3.5 9.6A4.6 4.6 0 0 1 12 6a4.6 4.6 0 0 1 8.5 3.6c0 5.8-8.5 10.9-8.5 10.9Z"/></svg>',
-  follow:'<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><circle cx="10" cy="8" r="3.5"/><path d="M3.5 20c.8-3.4 3.4-5 6.5-5 1.4 0 2.7.3 3.8 1M18 14v6M15 17h6"/></svg>',
-  play:'<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9.5 5 2.5-5 2.5Z"/></svg>'};
-function sum(m){return DATA.pages.reduce((a,p)=>a+(val(p,m)||0),0)}
 function renderKPIs(){
+  document.getElementById("headline-n").textContent=fmt(sum("views"));
+  document.getElementById("headline-l").textContent=`total views, ${winLabel()} hari terakhir`;
   const cards=[
-    ["eye","Total views",sum("views")],["users","Penonton unik",sum("unique_viewers")],
-    ["heart","Engagement",sum("engagement_including_clicks")],
-    ["follow","Followers",DATA.pages.reduce((a,p)=>a+(p.last_28d?.follower_count?.value||0),0)],
-    ["play","Konten terbit",sum("published_content")]];
-  document.getElementById("kpis").innerHTML=cards.map(([i,l,n])=>
-    `<div class="kpi"><div class="label">${ICONS[i]}${l}</div><div class="num">${fmt(n)}</div>
-     <div class="delta flat">${WIN==="last_28d"?"28":"7"} hari terakhir</div></div>`).join("");
+    ["Total views",sum("views")],["Penonton unik",sum("unique_viewers")],
+    ["Engagement",sum("engagement_including_clicks")],
+    ["Followers",DATA.pages.reduce((a,p)=>a+(p.last_28d?.follower_count?.value||0),0)],
+    ["Konten terbit",sum("published_content")]];
+  document.getElementById("kpis").innerHTML=cards.map(([l,n])=>
+    `<div class="kpi"><div class="l">${l}</div><div class="n">${fmt(n)}</div>
+     <div class="d">${winLabel()} hari terakhir</div></div>`).join("");
 }
 function renderCompare(){
   const rows=[...DATA.pages].sort((a,b)=>(val(b,"views")||0)-(val(a,"views")||0));
-  const max=Math.max(1,...rows.map(p=>val(p,"views")||0)), total=sum("views")||1;
-  document.getElementById("compare-sub").textContent=
-    `Perbandingan ${WIN==="last_28d"?"28":"7"} hari terakhir, urut dari yang paling ramai.`;
+  const total=sum("views")||1;
+  document.getElementById("compare-hint").textContent=
+    `Urut dari views terbanyak, ${winLabel()} hari terakhir.`;
   document.getElementById("compare").innerHTML=rows.map(p=>{
-    const v=val(p,"views")||0;
-    return `<div class="bar-row"><div class="who"><span class="chip" style="background:${COLORS[p.key]}"></span>${esc(p.name.split(" - ")[0])}</div>
-      <div class="track"><div class="fill" style="width:${Math.max(1.5,v/max*100)}%;background:${COLORS[p.key]}"></div></div>
-      <div class="val">${fmt(v)}<small>${(v/total*100).toFixed(1).replace(".",",")}% dari total</small></div></div>`}).join("");
+    const v=val(p,"views")||0, share=v/total*100;
+    return `<tr>
+      <td><div class="pname">${esc(p.name)}</div><div class="pniche">${esc(p.niche)}</div></td>
+      <td class="share-cell"><div>${share.toFixed(1).replace(".",",")}%</div>
+        <div class="share-bar"><i style="width:${Math.max(1,share)}%"></i></div></td>
+      <td><b>${fmt(v)}</b></td><td>${pill(p,"views")}</td>
+      <td>${fmt(p.last_28d?.follower_count?.value)}</td></tr>`}).join("");
 }
 function renderTrend(){
   const h=(DATA.history||[]).map(s=>({ts:s.ts,
     total:DATA.pages.reduce((a,p)=>a+(s[p.key]?.views_28d||0),0)})).filter(x=>x.total>0);
   const el=document.getElementById("spark");
-  if(h.length<2){document.getElementById("trend-num").textContent=fmt(h[0]?.total);
-    document.getElementById("trend-range").textContent="Riwayat tren terkumpul tiap penarikan data.";el.innerHTML="";return}
-  const vals=h.map(x=>x.total), min=Math.min(...vals), max=Math.max(...vals), pad=(max-min)*.15||max*.05||1;
-  const X=i=>i/(h.length-1)*312+4, Y=v=>102-((v-(min-pad))/((max+pad)-(min-pad)))*94;
-  const pts=h.map((x,i)=>`${X(i).toFixed(1)},${Y(x.total).toFixed(1)}`).join(" ");
-  el.innerHTML=`<polygon points="4,106 ${pts} 316,106" fill="rgba(245,158,11,.14)"/>
-    <polyline points="${pts}" fill="none" stroke="#f59e0b" stroke-width="2.2" stroke-linejoin="round"/>
-    <circle cx="${X(h.length-1)}" cy="${Y(vals.at(-1))}" r="3.5" fill="#f59e0b"/>`;
-  document.getElementById("trend-num").textContent=fmt(vals.at(-1));
+  if(!h.length){document.getElementById("trend-r").textContent="Riwayat belum terkumpul.";return}
+  document.getElementById("trend-n").textContent=fmt(h.at(-1).total);
   const f=ts=>new Date(ts).toLocaleString("id-ID",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"});
-  document.getElementById("trend-range").textContent=`${f(h[0].ts)} → ${f(h.at(-1).ts)} · ${h.length} titik data`;
-}
-function ring(pctv,color){
-  const r=26,c=2*Math.PI*r,off=c*(1-Math.min(100,pctv||0)/100);
-  return `<svg class="ring" width="64" height="64" viewBox="0 0 64 64">
-    <circle cx="32" cy="32" r="${r}" fill="none" stroke="#27272a" stroke-width="7"/>
-    <circle cx="32" cy="32" r="${r}" fill="none" stroke="${color}" stroke-width="7" stroke-linecap="round"
-      stroke-dasharray="${c}" stroke-dashoffset="${off}"/></svg>`;
+  document.getElementById("trend-r").textContent=
+    h.length>1?`${f(h[0].ts)} — ${f(h.at(-1).ts)} · ${h.length} titik data`
+              :"Titik data pertama; tren terbentuk seiring penarikan berikutnya.";
+  if(h.length<2){el.innerHTML="";return}
+  const vals=h.map(x=>x.total),min=Math.min(...vals),max=Math.max(...vals),
+        pad=(max-min)*.18||max*.05||1;
+  const X=i=>i/(h.length-1)*312+4, Y=v=>108-((v-(min-pad))/((max+pad)-(min-pad)))*98;
+  const pts=h.map((x,i)=>`${X(i).toFixed(1)},${Y(x.total).toFixed(1)}`).join(" ");
+  el.innerHTML=`<polygon points="4,114 ${pts} 316,114" fill="rgba(26,86,219,.09)"/>
+    <polyline points="${pts}" fill="none" stroke="#1a56db" stroke-width="2.2" stroke-linejoin="round"/>
+    <circle cx="${X(h.length-1)}" cy="${Y(vals.at(-1))}" r="3.5" fill="#1a56db"/>`;
 }
 function pageCard(p){
-  const c=COLORS[p.key], hex=HEX[p.key];
   const types=p[WIN]?.published_content_by_type?.breakdown||{};
   const tTotal=Object.values(types).reduce((a,b)=>a+Number(b||0),0)||1;
-  const typeColors={reel:hex,photo:"#a1a1aa",story:"#52525b",video:"#d4d4d8",live:"#f87171"};
+  const shades={reel:"#1a56db",video:"#5b8def",photo:"#9db9f2",story:"#c9d9f8",live:"#b42318"};
   const stack=Object.entries(types).filter(([,v])=>Number(v)>0).map(([k,v])=>
-    `<div style="width:${Number(v)/tTotal*100}%;background:${typeColors[k]||"#71717a"}"></div>`).join("");
+    `<div style="width:${Number(v)/tTotal*100}%;background:${shades[k]||"#c4c9d1"}"></div>`).join("");
   const legend=Object.entries(types).filter(([,v])=>Number(v)>0).map(([k,v])=>
-    `<span><i style="background:${typeColors[k]||"#71717a"}"></i>${esc(k)} ${fmt(v)}</span>`).join("");
+    `<span><i style="background:${shades[k]||"#c4c9d1"}"></i>${esc(k)} · ${fmt(v)}</span>`).join("");
   const aud=p[WIN]?.views_by_follower_status?.breakdown;
-  const wp=p.weekly_progress;
-  const posts=p.recent_posts||[], pmax=Math.max(1,...posts.map(x=>x.views||0));
+  const wp=p.weekly_progress, posts=p.recent_posts||[];
   const postRows=posts.length?posts.map(x=>`<div class="post">
       <div><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.caption)||"(tanpa caption)"}</a>
-      <div class="when">${esc(x.published_wib)} WIB · rata-rata nonton ${esc(x.avg_watch||"—")} · engagement ${esc(x.engagements||"0")}</div></div>
-      <div class="bar"><i style="width:${Math.max(2,(x.views||0)/pmax*100)}%;background:${c}"></i></div>
+      <div class="when">${esc(x.published_wib)} WIB · rata-rata nonton ${esc(x.avg_watch||"—")} ·
+      engagement ${esc(x.engagements||"0")} · follower baru ${esc(x.net_follows||"0")}</div></div>
       <div class="pv">${fmt(x.views)}<small>views</small></div></div>`).join("")
-    :`<div class="empty">Belum ada postingan 7 hari terakhir.</div>`;
-  return `<article class="page">
+    :`<div class="empty">Belum ada postingan dalam 7 hari terakhir.</div>`;
+  return `<article class="card card-pad">
     <div class="page-head">
-      <div class="avatar" style="background:${c}">${INITIALS[p.key]||"?"}</div>
-      <div><h3><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.name)}</a></h3>
-      <div class="meta">${esc(p.niche)}</div></div>
-      <div class="slots">Jadwal tayang<br><b>${p.slots.join(" · ")} WIB</b></div>
+      <h3><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.name)}</a></h3>
+      <span class="niche">${esc(p.niche)}</span>
+      <span class="slots">Jadwal tayang<br><b>${p.slots.join(" · ")} WIB</b></span>
     </div>
-    ${p.status!=="ok"?`<div class="err">Data Page ini gagal ditarik terakhir kali.</div>`:""}
-    <div class="big"><span class="num">${fmt(val(p,"views"))}</span><span class="of">views ${WIN==="last_28d"?"28":"7"} hari</span>${deltaHTML(p,"views")}</div>
-    <div class="grid4">
+    ${p.status!=="ok"?`<div class="err">Data Page ini gagal ditarik pada penarikan terakhir.</div>`:""}
+    <div class="hero"><span class="n">${fmt(val(p,"views"))}</span>
+      <span class="of">views, ${winLabel()} hari terakhir</span>${pill(p,"views")}</div>
+    <div class="stats">
       <div class="stat"><div class="l">Penonton unik</div><div class="v">${fmt(val(p,"unique_viewers"))}</div></div>
       <div class="stat"><div class="l">Engagement</div><div class="v">${fmt(val(p,"engagement_including_clicks"))}</div></div>
       <div class="stat"><div class="l">Followers</div><div class="v">${fmt(p.last_28d?.follower_count?.value)}</div></div>
       <div class="stat"><div class="l">Konten terbit</div><div class="v">${fmt(val(p,"published_content"))}</div></div>
     </div>
-    ${wp?`<div class="weekly">${ring(wp.pct,hex)}<div><div class="t">Progress mingguan ${fmt(wp.pct)}%</div>
-      <div class="d">Per ${esc(wp.as_of)} — target tugas mingguan Facebook</div></div></div>`:""}
-    <div class="meta">Komposisi konten</div><div class="stack">${stack}</div><div class="legend">${legend||"—"}</div>
-    ${aud?`<div class="audience"><div class="row"><span>Views dari non-follower</span><b>${esc(aud.non_follower_share||"—")}</b></div>
-      <div class="stack"><div style="width:${parseFloat(aud.non_follower_share)||0}%;background:${c}"></div></div></div>`:""}
-    <div class="posts"><h4>Postingan terakhir (7 hari)</h4>${postRows}</div>
+    ${wp?`<div class="weekly"><div class="row"><span><b>Progress mingguan</b> · per ${esc(wp.as_of)}</span>
+      <b>${fmt(wp.pct)}%</b></div><div class="meter"><i style="width:${Math.min(100,wp.pct||0)}%"></i></div></div>`:""}
+    <div class="mix"><div class="row"><span>Komposisi konten</span>
+      ${aud?`<span>Non-follower <b>${esc(aud.non_follower_share||"—")}</b></span>`:""}</div>
+      <div class="stack">${stack}</div><div class="legend">${legend||"—"}</div></div>
+    <div class="posts"><h4>Postingan terakhir</h4>${postRows}</div>
   </article>`;
 }
 function render(){
   document.getElementById("updated").textContent="Update "+DATA.updated_label;
   renderKPIs();renderCompare();renderTrend();
   document.getElementById("pages").innerHTML=DATA.pages.map(pageCard).join("");
-  document.getElementById("foot").textContent=
-    "Data ditarik otomatis dari Facebook tiap 15 menit. Weekly progress dicatat manual dari Business Dashboard. Halaman ini refresh sendiri tiap menit.";
 }
 async function load(){
   const path=location.pathname.startsWith("/fb")?"/fb/data.json":"data.json";
   const r=await fetch(path+"?t="+Date.now(),{cache:"no-store"});
   DATA=await r.json();render();
 }
-document.getElementById("btn7").onclick=()=>{WIN="last_7d";
-  btn7.setAttribute("aria-pressed","true");btn28.setAttribute("aria-pressed","false");render()};
-document.getElementById("btn28").onclick=()=>{WIN="last_28d";
-  btn28.setAttribute("aria-pressed","true");btn7.setAttribute("aria-pressed","false");render()};
+btn7.onclick=()=>{WIN="last_7d";btn7.setAttribute("aria-pressed","true");
+  btn28.setAttribute("aria-pressed","false");render()};
+btn28.onclick=()=>{WIN="last_28d";btn28.setAttribute("aria-pressed","true");
+  btn7.setAttribute("aria-pressed","false");render()};
 load().catch(()=>{document.getElementById("updated").textContent="Gagal memuat data"});
 setInterval(()=>load().catch(()=>{}),60000);
 </script></body></html>
