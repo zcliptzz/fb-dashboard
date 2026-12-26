@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-27T04:25:31.776063+07:00",
- "updated_label": "27 Dec 2026 04:25 WIB",
+ "updated_at": "2026-12-27T04:40:56.270498+07:00",
+ "updated_label": "27 Dec 2026 04:40 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -217,7 +217,7 @@
      "caption": "10 ayam goreng Chickster, waktunya cuma 10 menit. 🍗 Menurut kalian Tanboy Kun berhasil hab",
      "published_wib": "26 Dec 20:15",
      "views": 26,
-     "viewers": "21",
+     "viewers": "24",
      "engagements": "1",
      "avg_watch": "12s",
      "watch_time": "5m 5s",
@@ -542,7 +542,7 @@
     {
      "caption": "Onsen egg dipecah di atas unagi dan smoked duck — yang biasanya nggak suka unagi pun sampa",
      "published_wib": "26 Dec 19:15",
-     "views": 21,
+     "views": 22,
      "viewers": "21",
      "engagements": "0",
      "avg_watch": "3s",
@@ -564,7 +564,7 @@
     {
      "caption": "Satu mangkuk isinya sapi, bebek, unagi, ayam, telur — di bawah 100 ribu. Tim campur semua ",
      "published_wib": "25 Dec 21:15",
-     "views": 407,
+     "views": 409,
      "viewers": "390",
      "engagements": "3",
      "avg_watch": "7s",
@@ -1710,6 +1710,25 @@
   },
   {
    "ts": "2026-12-27T04:25:31.776063+07:00",
+   "tbq": {
+    "views_28d": 7772,
+    "followers": 12
+   },
+   "mukbangin": {
+    "views_28d": 1782,
+    "followers": 3
+   },
+   "wild-ember": {
+    "views_28d": 556,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 207,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-27T04:40:56.270498+07:00",
    "tbq": {
     "views_28d": 7772,
     "followers": 12
