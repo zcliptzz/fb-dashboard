@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>zcliptzz — Progress Page Facebook</title>
+<style>
+:root{--bg:#09090b;--surface:#121215;--surface2:#18181c;--border:rgba(255,255,255,.08);
+--text:#f4f4f5;--muted:#a1a1aa;--faint:#71717a;--accent:#2f7df6;--up:#34d399;--down:#f87171}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);
+font:15px/1.55 -apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+font-variant-numeric:tabular-nums}
+main{max-width:1180px;margin:0 auto;padding:24px 16px 48px}
+header{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:baseline;justify-content:space-between}
+h1{font-size:22px;margin:0;letter-spacing:-.02em}
+.sub{color:var(--muted);font-size:13px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;
+background:var(--border);border:1px solid var(--border);border-radius:12px;overflow:hidden;margin:20px 0}
+.kpi{background:var(--surface);padding:14px 16px}
+.kpi b{display:block;font-size:24px;letter-spacing:-.02em}
+.kpi span{color:var(--muted);font-size:12.5px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:18px}
+.card h2{font-size:17px;margin:0}
+.card h2 a{color:var(--text);text-decoration:none}
+.card h2 a:hover{color:var(--accent)}
+.niche{color:var(--faint);font-size:12.5px;margin:2px 0 14px}
+.big{display:flex;align-items:baseline;gap:10px}
+.big b{font-size:34px;letter-spacing:-.03em}
+.big span{color:var(--muted);font-size:13px}
+.delta{font-size:13px;font-weight:600}.up{color:var(--up)}.down{color:var(--down)}
+.bar{height:6px;background:var(--surface2);border-radius:3px;margin:12px 0 16px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);border-radius:3px}
+.rows{display:grid;grid-template-columns:1fr 1fr;gap:8px 16px;font-size:13.5px}
+.rows div{display:flex;justify-content:space-between;border-top:1px solid var(--border);padding-top:8px}
+.rows span{color:var(--muted)}
+.weekly{margin-top:14px;font-size:13px;color:var(--muted)}
+.weekly .bar{margin:6px 0 0}.weekly .bar i{background:var(--up)}
+h3{font-size:13px;color:var(--muted);font-weight:600;margin:18px 0 6px}
+.post{display:flex;gap:10px;justify-content:space-between;padding:7px 0;border-top:1px solid var(--border);font-size:13px}
+.post a{color:var(--text);text-decoration:none;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.post a:hover{color:var(--accent)}
+.post .v{color:var(--muted);white-space:nowrap}
+.empty{color:var(--faint);font-size:13px;padding:7px 0;border-top:1px solid var(--border)}
+.slots{margin-top:14px;font-size:12.5px;color:var(--faint)}
+footer{color:var(--faint);font-size:12.5px;margin-top:24px}
+.err{color:var(--down)}
+</style></head><body><main>
+<header><h1>Progress Page Facebook</h1><div class="sub" id="updated">Memuat…</div></header>
+<div class="kpis" id="kpis"></div>
+<div class="grid" id="grid"></div>
+<footer>Angka 28 hari &amp; 7 hari dari Facebook Insights, ditarik ulang tiap web ini dibuka (maksimal 5 menit sekali) dan otomatis tiap jam.
+Weekly progress dari dashboard Facebook (diperbarui harian). Wild Ember baru rebrand 26 Des —
+angka 28 harinya masih tercampur era GTA, baseline bersih mulai dari konten outdoor pertama.</footer>
+</main>
+<script>
+const fmt=n=>n==null?"—":n.toLocaleString("id-ID");
+const delta=m=>{if(!m||m.change_pct==null)return"";
+ const up=m.change_pct>=0;return `<span class="delta ${up?"up":"down"}">${up?"▲":"▼"} ${fmt(Math.abs(m.change_pct))}%</span>`};
+async function load(){
+ const src=location.pathname.startsWith("/fb")?"/fb/data.json":"data.json";
+ const d=await (await fetch(src+"?t="+Date.now())).json();
+ document.getElementById("updated").textContent="Terakhir update "+d.updated_label+" · auto-refresh tiap jam";
+ const ok=d.pages.filter(p=>p.status==="ok");
+ const sum=f=>ok.reduce((a,p)=>a+(f(p)||0),0);
+ const kpis=[[fmt(sum(p=>p.last_28d.views.value)),"views 28 hari · 4 Page"],
+  [fmt(sum(p=>p.last_7d.views.value)),"views 7 hari"],
+  [fmt(sum(p=>p.last_28d.follower_count.value)),"total followers"],
+  [fmt(sum(p=>p.last_28d.new_followers.value)),"followers baru 28 hari"],
+  [fmt(sum(p=>p.last_28d.published_content.value)),"konten terbit 28 hari"]];
+ document.getElementById("kpis").innerHTML=kpis.map(k=>`<div class="kpi"><b>${k[0]}</b><span>${k[1]}</span></div>`).join("");
+ const max=Math.max(...ok.map(p=>p.last_28d.views.value||0),1);
+ document.getElementById("grid").innerHTML=d.pages.map(p=>{
+  if(p.status!=="ok")return `<section class="card"><h2>${p.name}</h2><p class="err">Gagal ditarik: ${p.error||""}</p></section>`;
+  const m=p.last_28d,m7=p.last_7d;
+  const oneMin=(m.one_minute_video_views||{}).breakdown||{};
+  const byType=(m.published_content_by_type||{}).breakdown||{};
+  const split=(m.views_by_follower_status||{}).breakdown||{};
+  const rows=[["Views 7 hari",fmt(m7.views.value)],["Penonton unik 28 hari",fmt(m.unique_viewers.value)],
+   ["Engagement 28 hari",fmt((m.engagement_including_clicks||m.engagement).value)],
+   ["1-minute views",fmt(oneMin.page_owned!=null?+oneMin.page_owned:null)],
+   ["Followers",fmt(m.follower_count.value)],["Followers baru",fmt(m.new_followers.value)],
+   ["Kunjungan profil",fmt((m.profile_visits||{}).value)],
+   ["Konten terbit",fmt(m.published_content.value)],
+   ["Reel / foto / story",`${byType.reel||0} / ${byType.photo||0} / ${byType.story||0}`],
+   ["Views non-follower",split.non_follower_share||"—"]];
+  const weekly=p.weekly_progress?`<div class="weekly">Weekly progress <b style="color:var(--text)">${p.weekly_progress.pct}%</b>
+   <span>(${p.weekly_progress.as_of})</span><div class="bar"><i style="width:${p.weekly_progress.pct}%"></i></div></div>`:"";
+  const posts=p.recent_posts.slice(0,5).map(x=>`<div class="post">
+   <a href="${x.url||p.url}" target="_blank" rel="noopener">${x.caption||"(tanpa caption)"}</a>
+   <span class="v">${x.published_wib||""} · ${fmt(x.views)} views${x.viewers?" · "+x.viewers+" viewers":""}${x.avg_watch?" · avg "+x.avg_watch:""}</span></div>`).join("")
+   ||`<div class="empty">Belum ada postingan 7 hari terakhir</div>`;
+  return `<section class="card"><h2><a href="${p.url}" target="_blank" rel="noopener">${p.name}</a></h2>
+   <div class="niche">${p.niche}</div>
+   <div class="big"><b>${fmt(m.views.value)}</b><span>views 28 hari</span>${delta(m.views)}</div>
+   <div class="bar"><i style="width:${Math.max(2,(m.views.value||0)/max*100)}%"></i></div>
+   <div class="rows">${rows.map(r=>`<div><span>${r[0]}</span><b>${r[1]}</b></div>`).join("")}</div>
+   ${weekly}<h3>Postingan terakhir</h3>${posts}
+   <div class="slots">Slot posting: ${p.slots.join(" · ")} WIB</div></section>`}).join("");
+}
+load().catch(e=>document.getElementById("updated").textContent="data.json belum ada — jalankan collect.py dulu");
+setInterval(()=>load().catch(()=>{}),60000);
+</script></body></html>

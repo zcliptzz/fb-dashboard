@@ -1,0 +1,842 @@
+{
+ "updated_at": "2026-12-26T23:33:22.621680+07:00",
+ "updated_label": "26 Dec 2026 23:33 WIB",
+ "window_28d": "28 hari terakhir",
+ "pages": [
+  {
+   "key": "tbq",
+   "name": "TBQ - Tanboyqun Clipt",
+   "url": "https://facebook.com/tbqtanboyqunclipt",
+   "niche": "Indonesia · volume + affiliate",
+   "slots": [
+    "07:30",
+    "12:15",
+    "20:15"
+   ],
+   "last_28d": {
+    "views": {
+     "value": 7772,
+     "prior": 303,
+     "change_pct": 2465.0
+    },
+    "unique_viewers": {
+     "value": 6510,
+     "prior": 283,
+     "change_pct": 2200.0
+    },
+    "engagement": {
+     "value": 58,
+     "prior": null,
+     "change_pct": null
+    },
+    "engagement_including_clicks": {
+     "value": 65,
+     "prior": 4,
+     "change_pct": 1525.0
+    },
+    "new_followers": {
+     "value": 12,
+     "prior": 0,
+     "change_pct": null
+    },
+    "follower_count": {
+     "value": 12,
+     "prior": null,
+     "change_pct": null
+    },
+    "published_content": {
+     "value": 142,
+     "prior": 6,
+     "change_pct": 2267.0
+    },
+    "one_minute_video_views": {
+     "breakdown": {
+      "page_hosted_crosspost": "0",
+      "page_hosted_share": "0",
+      "page_owned": "181",
+      "page_uploaded": "181",
+      "page_uploaded_from_crossposts": "0",
+      "page_uploaded_from_shares": "0"
+     }
+    },
+    "profile_visits": {
+     "value": 19,
+     "prior": 0,
+     "change_pct": null
+    },
+    "views_by_follower_status": {
+     "breakdown": {
+      "follower": 59,
+      "follower_share": "0.76%",
+      "non_follower": 7713,
+      "non_follower_share": "99.24%"
+     }
+    },
+    "published_content_by_type": {
+     "breakdown": {
+      "photo": 10,
+      "reel": 123,
+      "story": 9
+     }
+    }
+   },
+   "last_7d": {
+    "views": {
+     "value": 2033,
+     "prior": 304,
+     "change_pct": 569.0
+    },
+    "unique_viewers": {
+     "value": 1578,
+     "prior": 264,
+     "change_pct": 498.0
+    },
+    "engagement": {
+     "value": 7,
+     "prior": 3,
+     "change_pct": 133.0
+    },
+    "engagement_including_clicks": {
+     "value": 13,
+     "prior": 3,
+     "change_pct": 333.0
+    },
+    "new_followers": {
+     "value": 2,
+     "prior": 0,
+     "change_pct": null
+    },
+    "follower_count": {
+     "value": 12,
+     "prior": null,
+     "change_pct": null
+    },
+    "published_content": {
+     "value": 46,
+     "prior": 6,
+     "change_pct": 667.0
+    },
+    "one_minute_video_views": {
+     "breakdown": {
+      "page_hosted_crosspost": "0",
+      "page_hosted_share": "0",
+      "page_owned": "32",
+      "page_uploaded": "32",
+      "page_uploaded_from_crossposts": "0",
+      "page_uploaded_from_shares": "0"
+     }
+    },
+    "profile_visits": {
+     "value": 6,
+     "prior": 3,
+     "change_pct": 100.0
+    },
+    "views_by_follower_status": {
+     "breakdown": {
+      "follower": 8,
+      "follower_share": "0.39%",
+      "non_follower": 2025,
+      "non_follower_share": "99.61%"
+     }
+    },
+    "published_content_by_type": {
+     "breakdown": {
+      "photo": 10,
+      "reel": 27,
+      "story": 9
+     }
+    }
+   },
+   "recent_posts": [
+    {
+     "caption": "10 ayam goreng Chickster, waktunya cuma 10 menit. 🍗 Menurut kalian Tanboy Kun berhasil hab",
+     "published_wib": "26 Dec 20:15",
+     "views": 19,
+     "viewers": "15",
+     "engagements": "1",
+     "avg_watch": "10s",
+     "watch_time": "2m 35s",
+     "net_follows": "0",
+     "url": "https://facebook.com/reel/29966792459622757/"
+    },
+    {
+     "caption": "Di cuanki ini ada cekernya juga, satu porsi komplit. 🍗 Kalian tim ceker atau tim bakso? Tu",
+     "published_wib": "26 Dec 12:15",
+     "views": 148,
+     "viewers": "132",
+     "engagements": "2",
+     "avg_watch": "10s",
+     "watch_time": "23m 33s",
+     "net_follows": "0",
+     "url": "https://facebook.com/reel/1188740730569446/"
+    },
+    {
+     "caption": "Cuanki diracik pakai saus ekstra pedas, cabe bubuk, plus jeruk limo. 🍋 Kalian tim cuanki o",
+     "published_wib": "25 Dec 16:00",
+     "views": 1,
+     "viewers": "1",
+     "engagements": "0",
+     "avg_watch": "45s",
+     "watch_time": "45s",
+     "net_follows": "0",
+     "url": "https://facebook.com/reel/2250000409230988/"
+    },
+    {
+     "caption": "Kaki domba diasap 2 jam, karinya medok banget 🍖 Kuahnya dituang semua atau dicicil? Tulis ",
+     "published_wib": "25 Dec 14:27",
+     "views": 12,
+     "viewers": "3",
+     "engagements": "0",
+     "avg_watch": null,
+     "watch_time": null,
+     "net_follows": "0",
+     "url": "https://facebook.com/61596695504358/posts/pfbid0Kzd7Q9xEZ56Cox6cWMsFaDXToVnA1N5dqhnyXfq6NXbCHcJTpkLc19MssGjQea3gl/"
+    },
+    {
+     "caption": "Steak tomahawk segede bantal 🥩 Berani habisin sendirian? Tulis di komentar! Follow TBQ bua",
+     "published_wib": "25 Dec 14:26",
+     "views": 3,
+     "viewers": "1",
+     "engagements": "0",
+     "avg_watch": null,
+     "watch_time": null,
+     "net_follows": "0",
+     "url": "https://facebook.com/61596695504358/posts/pfbid02fLRp6jh3LFtY1Ry7zWu49usJkvJ13aBUFR8KWXMPbYeTMKKorrqJpdbEtEWRb4aal/"
+    },
+    {
+     "caption": "Cuanki komplit: bakso, tahu, sampai ceker 🍜 Yang kalian cari duluan apanya? Tulis di komen",
+     "published_wib": "25 Dec 14:26",
+     "views": 2,
+     "viewers": "1",
+     "engagements": "0",
+     "avg_watch": null,
+     "watch_time": null,
+     "net_follows": "0",
+     "url": "https://facebook.com/61596695504358/posts/pfbid02DumJ67WFZN2b8qW8Pk7hyegUQyqn78S8FWi7tr9powEmGWiPnS6f7wr788YiH4s8l/"
+    },
+    {
+     "caption": "Mie gomak 4 kilo dimasak sendiri 🍝 Tim mie gomak atau spaghetti? Tulis di komentar! Follow",
+     "published_wib": "25 Dec 14:25",
+     "views": 6,
+     "viewers": "3",
+     "engagements": "1",
+     "avg_watch": null,
+     "watch_time": null,
+     "net_follows": "0",
+     "url": "https://facebook.com/61596695504358/posts/pfbid02butEj3wfiYDTQEThkCgWgkqwFLBdBfAGJigEFsRCbczBRR2i6sj9G6s5higKYWX8l/"
+    },
+    {
+     "caption": "Sop daging yang katanya jualan sejak 1444 😲 Menu pertama yang kalian pesan apa? Tulis di k",
+     "published_wib": "25 Dec 13:01",
+     "views": 14,
+     "viewers": "8",
+     "engagements": "0",
+     "avg_watch": null,
+     "watch_time": null,
+     "net_follows": "0",
+     "url": "https://facebook.com/61596695504358/posts/pfbid0T59KMz14J49uN41UMSWQRGmb4ppqyGeZfh1QdSdxWUkC5NQFZBH5SkPyAjibim4Yl/"
+    },
+    {
+     "caption": "Bakso aci legend Garut sejak 2002 🍜 Kalian tim bakso aci atau bakso biasa? Tulis di koment",
+     "published_wib": "25 Dec 13:00",
+     "views": 271,
+     "viewers": "188",
+     "engagements": "1",
+     "avg_watch": null,
+     "watch_time": null,
+     "net_follows": "0",
+     "url": "https://facebook.com/61596695504358/posts/pfbid02oBWNFFfurA9Lose14nqdNXar33SF8wUFtexqTp5DiduLJEfty2u3DR969v9oUMuLl/"
+    },
+    {
+     "caption": "Nasi kapau hidden gem, lauknya numpuk segunung 🍛 Lauk pertama yang kalian ambil apa? Tulis",
+     "published_wib": "25 Dec 12:59",
+     "views": 131,
+     "viewers": "77",
+     "engagements": "0",
+     "avg_watch": null,
+     "watch_time": null,
+     "net_follows": "0",
+     "url": "https://facebook.com/61596695504358/posts/pfbid02tySKkfEfWk3r5FyDfvR4y8v7JZ5MQ1YiALJGEjMUXiH6fNNW8Try2wcdKi2YrRHYl/"
+    }
+   ],
+   "status": "ok",
+   "weekly_progress": {
+    "as_of": "26 Des 2026",
+    "pct": 68
+   }
+  },
+  {
+   "key": "mukbangin",
+   "name": "Mukbangin",
+   "url": "https://facebook.com/mukbangin.id",
+   "niche": "Indonesia · volume + affiliate",
+   "slots": [
+    "13:15",
+    "19:15"
+   ],
+   "last_28d": {
+    "views": {
+     "value": 1782,
+     "prior": 0,
+     "change_pct": null
+    },
+    "unique_viewers": {
+     "value": 1684,
+     "prior": 0,
+     "change_pct": null
+    },
+    "engagement": {
+     "value": 18,
+     "prior": null,
+     "change_pct": null
+    },
+    "engagement_including_clicks": {
+     "value": 18,
+     "prior": 0,
+     "change_pct": null
+    },
+    "new_followers": {
+     "value": 2,
+     "prior": 0,
+     "change_pct": null
+    },
+    "follower_count": {
+     "value": 3,
+     "prior": null,
+     "change_pct": null
+    },
+    "published_content": {
+     "value": 40,
+     "prior": 0,
+     "change_pct": null
+    },
+    "one_minute_video_views": {
+     "breakdown": {
+      "page_hosted_crosspost": "0",
+      "page_hosted_share": "0",
+      "page_owned": "38",
+      "page_uploaded": "38",
+      "page_uploaded_from_crossposts": "0",
+      "page_uploaded_from_shares": "0"
+     }
+    },
+    "profile_visits": {
+     "value": 6,
+     "prior": 0,
+     "change_pct": null
+    },
+    "views_by_follower_status": {
+     "breakdown": {
+      "follower": 1,
+      "follower_share": "0.06%",
+      "non_follower": 1781,
+      "non_follower_share": "99.94%"
+     }
+    },
+    "published_content_by_type": {
+     "breakdown": {
+      "photo": 6,
+      "reel": 27,
+      "story": 7
+     }
+    }
+   },
+   "last_7d": {
+    "views": {
+     "value": 887,
+     "prior": 3,
+     "change_pct": 29467.0
+    },
+    "unique_viewers": {
+     "value": 816,
+     "prior": 3,
+     "change_pct": 27100.0
+    },
+    "engagement": {
+     "value": 4,
+     "prior": null,
+     "change_pct": null
+    },
+    "engagement_including_clicks": {
+     "value": 4,
+     "prior": 0,
+     "change_pct": null
+    },
+    "new_followers": {
+     "value": 0,
+     "prior": 1,
+     "change_pct": -100.0
+    },
+    "follower_count": {
+     "value": 3,
+     "prior": null,
+     "change_pct": null
+    },
+    "published_content": {
+     "value": 30,
+     "prior": 0,
+     "change_pct": null
+    },
+    "one_minute_video_views": {
+     "breakdown": {
+      "page_hosted_crosspost": "0",
+      "page_hosted_share": "0",
+      "page_owned": "22",
+      "page_uploaded": "22",
+      "page_uploaded_from_crossposts": "0",
+      "page_uploaded_from_shares": "0"
+     }
+    },
+    "profile_visits": {
+     "value": 3,
+     "prior": 0,
+     "change_pct": null
+    },
+    "views_by_follower_status": {
+     "breakdown": {
+      "follower": 0,
+      "follower_share": "0.00%",
+      "non_follower": 887,
+      "non_follower_share": "100.00%"
+     }
+    },
+    "published_content_by_type": {
+     "breakdown": {
+      "photo": 5,
+      "reel": 18,
+      "story": 7
+     }
+    }
+   },
+   "recent_posts": [
+    {
+     "caption": "Onsen egg dipecah di atas unagi dan smoked duck — yang biasanya nggak suka unagi pun sampa",
+     "published_wib": "26 Dec 19:15",
+     "views": 21,
+     "viewers": "21",
+     "engagements": "0",
+     "avg_watch": "3s",
+     "watch_time": "1m 3s",
+     "net_follows": "0",
+     "url": "https://facebook.com/reel/1594137642508584/"
+    },
+    {
+     "caption": "Karubi steak medium rare disajikan di batu yang masih panas membara, dicocol saus garlic d",
+     "published_wib": "26 Dec 13:15",
+     "views": 115,
+     "viewers": "109",
+     "engagements": "0",
+     "avg_watch": "5s",
+     "watch_time": "9m 21s",
+     "net_follows": "1",
+     "url": "https://facebook.com/reel/1211823867866796/"
+    },
+    {
+     "caption": "Satu mangkuk isinya sapi, bebek, unagi, ayam, telur — di bawah 100 ribu. Tim campur semua ",
+     "published_wib": "25 Dec 21:15",
+     "views": 407,
+     "viewers": "390",
+     "engagements": "3",
+     "avg_watch": "7s",
+     "watch_time": "48m 19s",
+     "net_follows": "0",
+     "url": "https://facebook.com/reel/1177216174893302/"
+    },
+    {
+     "caption": "Udang saus Padang + pepes, porsinya nggak main-main 🦐 Kalian tim saus Padang atau saus men",
+     "published_wib": "25 Dec 14:32",
+     "views": 12,
+     "viewers": "6",
+     "engagements": "0",
+     "avg_watch": null,
+     "watch_time": null,
+     "net_follows": "0",
+     "url": "https://facebook.com/61597003921606/posts/pfbid02moTQehT7MaqJ43k1H7iKByF1bQLU2JouTzx2aKRsGnokzkGQDCS27TnPGNiCn3HYl/"
+    },
+    {
+     "caption": "Warung gurame ini justru takut viral 🐟 Kalau warung favorit kalian viral, senang atau kesa",
+     "published_wib": "25 Dec 14:31",
+     "views": 11,
+     "viewers": "7",
+     "engagements": "0",
+     "avg_watch": null,
+     "watch_time": null,
+     "net_follows": "0",
+     "url": "https://facebook.com/61597003921606/posts/pfbid031zuAzp9oG5wTky5GGTxLA3kyX46Atsi8B1GZLTUxYDRrKCcLwn9uswgm55vS7uugl/"
+    },
+    {
+     "caption": "Satu mangkuk isinya semua daging di bawah 100 ribu 🍚 Tim campur semua atau satu-satu? Tuli",
+     "published_wib": "25 Dec 14:31",
+     "views": 2,
+     "viewers": "1",
+     "engagements": "0",
+     "avg_watch": null,
+     "watch_time": null,
+     "net_follows": "0",
+     "url": "https://facebook.com/61597003921606/posts/pfbid02ncJkSQbKnZh4zjmNc4bqLcoQmJCFKm2zRDugYsfcPg3vGB3dBxw9yofXD8HqJDUGl/"
+    },
+    {
+     "caption": "Seafood platter di gang kecil Bandung, mejanya sampai nggak muat 🦀 Warung sekecil apa yang",
+     "published_wib": "25 Dec 14:30",
+     "views": 14,
+     "viewers": "10",
+     "engagements": "0",
+     "avg_watch": null,
+     "watch_time": null,
+     "net_follows": "0",
+     "url": "https://facebook.com/61597003921606/posts/pfbid0h4nzNDC5wFZAAMu1Z1VLzHuUqhy7qSdCsQRZ3RPYKbHPAaQtbuVZkxzSgTnmkGgnl/"
+    },
+    {
+     "caption": "Lemak sapi + cabe ijo diguyur ke nasi panas 🔥 Kalian tim lemak sapi atau dagingnya aja? Tu",
+     "published_wib": "25 Dec 14:29",
+     "views": 7,
+     "viewers": "4",
+     "engagements": "0",
+     "avg_watch": null,
+     "watch_time": null,
+     "net_follows": "0",
+     "url": "https://facebook.com/61597003921606/posts/pfbid02FcpNrhQjkQJHwHcr2g4t9yvCNvcKCVoD31iPqoRdxAyQCcn9gveua9RercGQeUw9l/"
+    },
+    {
+     "caption": "Habis seafood, lanjut ke Bakmi Feri — mie ayam, yamin, bakso urat buatan sendiri, sampai s",
+     "published_wib": "25 Dec 12:15",
+     "views": 5,
+     "viewers": "5",
+     "engagements": "0",
+     "avg_watch": "13s",
+     "watch_time": "1m 7s",
+     "net_follows": "0",
+     "url": "https://facebook.com/reel/1992176221774208/"
+    },
+    {
+     "caption": "Udang saus Padang, kepiting, cumi, pepes — satu meja penuh dihabiskan, totalnya Rp325.000.",
+     "published_wib": "24 Dec 16:15",
+     "views": 175,
+     "viewers": "173",
+     "engagements": "1",
+     "avg_watch": "7s",
+     "watch_time": "22m",
+     "net_follows": "0",
+     "url": "https://facebook.com/reel/1735290731647528/"
+    }
+   ],
+   "status": "ok",
+   "weekly_progress": {
+    "as_of": "26 Des 2026",
+    "pct": 12
+   }
+  },
+  {
+   "key": "wild-ember",
+   "name": "Wild Ember Cooking",
+   "url": "https://facebook.com/wildembercooking",
+   "niche": "English · RPM tinggi",
+   "slots": [
+    "19:30",
+    "00:00"
+   ],
+   "last_28d": {
+    "views": {
+     "value": 556,
+     "prior": 4312,
+     "change_pct": -87.0
+    },
+    "unique_viewers": {
+     "value": 466,
+     "prior": 3714,
+     "change_pct": -87.0
+    },
+    "engagement": {
+     "value": null,
+     "prior": null,
+     "change_pct": null
+    },
+    "engagement_including_clicks": {
+     "value": 3,
+     "prior": 39,
+     "change_pct": -92.0
+    },
+    "new_followers": {
+     "value": 1,
+     "prior": 1,
+     "change_pct": 0.0
+    },
+    "follower_count": {
+     "value": 2,
+     "prior": null,
+     "change_pct": null
+    },
+    "published_content": {
+     "value": 13,
+     "prior": 151,
+     "change_pct": -91.0
+    },
+    "one_minute_video_views": {
+     "breakdown": {
+      "page_hosted_crosspost": "0",
+      "page_hosted_share": "0",
+      "page_owned": "0",
+      "page_uploaded": "0",
+      "page_uploaded_from_crossposts": "0",
+      "page_uploaded_from_shares": "0"
+     }
+    },
+    "profile_visits": {
+     "value": 3,
+     "prior": 31,
+     "change_pct": -90.0
+    },
+    "views_by_follower_status": {
+     "breakdown": {
+      "follower": 14,
+      "follower_share": "2.52%",
+      "non_follower": 542,
+      "non_follower_share": "97.48%"
+     }
+    },
+    "published_content_by_type": {
+     "breakdown": {
+      "photo": 5,
+      "reel": 6,
+      "text": 2
+     }
+    }
+   },
+   "last_7d": {
+    "views": {
+     "value": 26,
+     "prior": 5,
+     "change_pct": 420.0
+    },
+    "unique_viewers": {
+     "value": 8,
+     "prior": 4,
+     "change_pct": 100.0
+    },
+    "engagement": {
+     "value": null,
+     "prior": null,
+     "change_pct": null
+    },
+    "engagement_including_clicks": {
+     "value": 0,
+     "prior": 0,
+     "change_pct": null
+    },
+    "new_followers": {
+     "value": 0,
+     "prior": 0,
+     "change_pct": null
+    },
+    "follower_count": {
+     "value": 2,
+     "prior": null,
+     "change_pct": null
+    },
+    "published_content": {
+     "value": 3,
+     "prior": 0,
+     "change_pct": null
+    },
+    "one_minute_video_views": {
+     "breakdown": {
+      "page_hosted_crosspost": "0",
+      "page_hosted_share": "0",
+      "page_owned": "0",
+      "page_uploaded": "0",
+      "page_uploaded_from_crossposts": "0",
+      "page_uploaded_from_shares": "0"
+     }
+    },
+    "profile_visits": {
+     "value": 0,
+     "prior": 0,
+     "change_pct": null
+    },
+    "views_by_follower_status": {
+     "breakdown": {
+      "follower": 3,
+      "follower_share": "11.54%",
+      "non_follower": 23,
+      "non_follower_share": "88.46%"
+     }
+    },
+    "published_content_by_type": {
+     "breakdown": {
+      "photo": 3
+     }
+    }
+   },
+   "recent_posts": [
+    {
+     "caption": "",
+     "published_wib": "26 Dec 02:32",
+     "views": 0,
+     "viewers": "0",
+     "engagements": "0",
+     "avg_watch": null,
+     "watch_time": null,
+     "net_follows": "0",
+     "url": "https://facebook.com/photo.php?fbid=122118881661552887&set=a.122105780367552887&type=3"
+    },
+    {
+     "caption": "",
+     "published_wib": "26 Dec 02:31",
+     "views": 1,
+     "viewers": "1",
+     "engagements": "0",
+     "avg_watch": null,
+     "watch_time": null,
+     "net_follows": "0",
+     "url": "https://facebook.com/photo.php?fbid=122118881505552887&set=a.122105693835552887&type=3"
+    }
+   ],
+   "status": "ok",
+   "weekly_progress": null
+  },
+  {
+   "key": "world-is-calm",
+   "name": "World is calm",
+   "url": "https://facebook.com/worldiscalm",
+   "niche": "English · RPM tinggi",
+   "slots": [
+    "19:30",
+    "00:00"
+   ],
+   "last_28d": {
+    "views": {
+     "value": 207,
+     "prior": 2,
+     "change_pct": 10250.0
+    },
+    "unique_viewers": {
+     "value": 199,
+     "prior": 2,
+     "change_pct": 9850.0
+    },
+    "engagement": {
+     "value": 0,
+     "prior": 0,
+     "change_pct": null
+    },
+    "engagement_including_clicks": {
+     "value": 0,
+     "prior": 0,
+     "change_pct": null
+    },
+    "new_followers": {
+     "value": 0,
+     "prior": 0,
+     "change_pct": null
+    },
+    "follower_count": {
+     "value": 0,
+     "prior": null,
+     "change_pct": null
+    },
+    "published_content": {
+     "value": 3,
+     "prior": 1,
+     "change_pct": 200.0
+    },
+    "one_minute_video_views": {
+     "breakdown": {
+      "page_hosted_crosspost": "0",
+      "page_hosted_share": "0",
+      "page_owned": "2",
+      "page_uploaded": "2",
+      "page_uploaded_from_crossposts": "0",
+      "page_uploaded_from_shares": "0"
+     }
+    },
+    "profile_visits": {
+     "value": 0,
+     "prior": 0,
+     "change_pct": null
+    },
+    "views_by_follower_status": {
+     "breakdown": {
+      "follower": 0,
+      "follower_share": "0.00%",
+      "non_follower": 207,
+      "non_follower_share": "100.00%"
+     }
+    },
+    "published_content_by_type": {
+     "breakdown": {
+      "reel": 3
+     }
+    }
+   },
+   "last_7d": {
+    "views": {
+     "value": 3,
+     "prior": 1,
+     "change_pct": 200.0
+    },
+    "unique_viewers": {
+     "value": 2,
+     "prior": 1,
+     "change_pct": 100.0
+    },
+    "engagement": {
+     "value": null,
+     "prior": null,
+     "change_pct": null
+    },
+    "engagement_including_clicks": {
+     "value": 0,
+     "prior": 0,
+     "change_pct": null
+    },
+    "new_followers": {
+     "value": 0,
+     "prior": 0,
+     "change_pct": null
+    },
+    "follower_count": {
+     "value": 0,
+     "prior": null,
+     "change_pct": null
+    },
+    "published_content": {
+     "value": 0,
+     "prior": 0,
+     "change_pct": null
+    },
+    "one_minute_video_views": {
+     "breakdown": {
+      "page_hosted_crosspost": "0",
+      "page_hosted_share": "0",
+      "page_owned": "0",
+      "page_uploaded": "0",
+      "page_uploaded_from_crossposts": "0",
+      "page_uploaded_from_shares": "0"
+     }
+    },
+    "profile_visits": {
+     "value": 0,
+     "prior": 0,
+     "change_pct": null
+    },
+    "views_by_follower_status": {
+     "breakdown": {
+      "follower": 0,
+      "follower_share": "0.00%",
+      "non_follower": 3,
+      "non_follower_share": "100.00%"
+     }
+    },
+    "published_content_by_type": {
+     "value": null,
+     "prior": null,
+     "change_pct": null
+    }
+   },
+   "recent_posts": [],
+   "status": "ok",
+   "weekly_progress": null
+  }
+ ],
+ "errors": []
+}
