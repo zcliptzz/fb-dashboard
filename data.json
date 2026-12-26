@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-27T02:55:42.729171+07:00",
- "updated_label": "27 Dec 2026 02:55 WIB",
+ "updated_at": "2026-12-27T03:10:25.127426+07:00",
+ "updated_label": "27 Dec 2026 03:10 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -217,7 +217,7 @@
      "caption": "10 ayam goreng Chickster, waktunya cuma 10 menit. 🍗 Menurut kalian Tanboy Kun berhasil hab",
      "published_wib": "26 Dec 20:15",
      "views": 26,
-     "viewers": "21",
+     "viewers": "18",
      "engagements": "1",
      "avg_watch": "12s",
      "watch_time": "5m 5s",
@@ -228,7 +228,7 @@
      "caption": "Di cuanki ini ada cekernya juga, satu porsi komplit. 🍗 Kalian tim ceker atau tim bakso? Tu",
      "published_wib": "26 Dec 12:15",
      "views": 188,
-     "viewers": "177",
+     "viewers": "146",
      "engagements": "2",
      "avg_watch": "9s",
      "watch_time": "28m 44s",
@@ -250,7 +250,7 @@
      "caption": "Kaki domba diasap 2 jam, karinya medok banget 🍖 Kuahnya dituang semua atau dicicil? Tulis ",
      "published_wib": "25 Dec 14:27",
      "views": 14,
-     "viewers": "4",
+     "viewers": "3",
      "engagements": "0",
      "avg_watch": null,
      "watch_time": null,
@@ -283,7 +283,7 @@
      "caption": "Mie gomak 4 kilo dimasak sendiri 🍝 Tim mie gomak atau spaghetti? Tulis di komentar! Follow",
      "published_wib": "25 Dec 14:25",
      "views": 7,
-     "viewers": "4",
+     "viewers": "3",
      "engagements": "1",
      "avg_watch": null,
      "watch_time": null,
@@ -799,9 +799,9 @@
    },
    "last_1d": {
     "views": {
-     "value": 3,
+     "value": 6,
      "prior": 13,
-     "change_pct": -77.0
+     "change_pct": -54.0
     },
     "unique_viewers": {
      "value": 3,
@@ -809,12 +809,12 @@
      "change_pct": 0.0
     },
     "engagement": {
-     "value": 1,
+     "value": 0,
      "prior": null,
      "change_pct": null
     },
     "engagement_including_clicks": {
-     "value": 0,
+     "value": 1,
      "prior": 0,
      "change_pct": null
     },
@@ -829,9 +829,9 @@
      "change_pct": null
     },
     "published_content": {
-     "value": 0,
+     "value": 1,
      "prior": 2,
-     "change_pct": -100.0
+     "change_pct": -50.0
     },
     "one_minute_video_views": {
      "breakdown": {
@@ -852,14 +852,14 @@
      "breakdown": {
       "follower": 0,
       "follower_share": "0.00%",
-      "non_follower": 3,
+      "non_follower": 6,
       "non_follower_share": "100.00%"
      }
     },
     "published_content_by_type": {
-     "value": null,
-     "prior": null,
-     "change_pct": null
+     "breakdown": {
+      "story": 1
+     }
     }
    },
    "recent_posts": [
@@ -868,7 +868,7 @@
      "published_wib": "26 Dec 02:32",
      "views": 0,
      "viewers": "0",
-     "engagements": "1",
+     "engagements": "0",
      "avg_watch": null,
      "watch_time": null,
      "net_follows": "0",
@@ -1030,12 +1030,12 @@
    },
    "last_1d": {
     "views": {
-     "value": 0,
+     "value": 2,
      "prior": 0,
      "change_pct": null
     },
     "unique_viewers": {
-     "value": 0,
+     "value": 1,
      "prior": 0,
      "change_pct": null
     },
@@ -1082,7 +1082,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 0,
-      "non_follower": 0
+      "follower_share": "0.00%",
+      "non_follower": 2,
+      "non_follower_share": "100.00%"
      }
     },
     "published_content_by_type": {
@@ -1594,6 +1596,25 @@
   },
   {
    "ts": "2026-12-27T02:55:42.729171+07:00",
+   "tbq": {
+    "views_28d": 7772,
+    "followers": 12
+   },
+   "mukbangin": {
+    "views_28d": 1782,
+    "followers": 3
+   },
+   "wild-ember": {
+    "views_28d": 556,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 207,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-27T03:10:25.127426+07:00",
    "tbq": {
     "views_28d": 7772,
     "followers": 12
