@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-27T01:27:38.131544+07:00",
- "updated_label": "27 Dec 2026 01:27 WIB",
+ "updated_at": "2026-12-27T01:33:00.341253+07:00",
+ "updated_label": "27 Dec 2026 01:33 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -147,12 +147,77 @@
      }
     }
    },
+   "last_1d": {
+    "views": {
+     "value": 229,
+     "prior": 1420,
+     "change_pct": -84.0
+    },
+    "unique_viewers": {
+     "value": 194,
+     "prior": 1059,
+     "change_pct": -82.0
+    },
+    "engagement": {
+     "value": 3,
+     "prior": 5,
+     "change_pct": -40.0
+    },
+    "engagement_including_clicks": {
+     "value": 4,
+     "prior": 11,
+     "change_pct": -64.0
+    },
+    "new_followers": {
+     "value": 0,
+     "prior": 1,
+     "change_pct": -100.0
+    },
+    "follower_count": {
+     "value": 12,
+     "prior": null,
+     "change_pct": null
+    },
+    "published_content": {
+     "value": 3,
+     "prior": 31,
+     "change_pct": -90.0
+    },
+    "one_minute_video_views": {
+     "breakdown": {
+      "page_hosted_crosspost": "0",
+      "page_hosted_share": "0",
+      "page_owned": "9",
+      "page_uploaded": "9",
+      "page_uploaded_from_crossposts": "0",
+      "page_uploaded_from_shares": "0"
+     }
+    },
+    "profile_visits": {
+     "value": 4,
+     "prior": 3,
+     "change_pct": 33.0
+    },
+    "views_by_follower_status": {
+     "breakdown": {
+      "follower": 4,
+      "follower_share": "1.75%",
+      "non_follower": 225,
+      "non_follower_share": "98.25%"
+     }
+    },
+    "published_content_by_type": {
+     "breakdown": {
+      "reel": 3
+     }
+    }
+   },
    "recent_posts": [
     {
      "caption": "10 ayam goreng Chickster, waktunya cuma 10 menit. 🍗 Menurut kalian Tanboy Kun berhasil hab",
      "published_wib": "26 Dec 20:15",
      "views": 22,
-     "viewers": "21",
+     "viewers": "18",
      "engagements": "1",
      "avg_watch": "11s",
      "watch_time": "4m 4s",
@@ -163,7 +228,7 @@
      "caption": "Di cuanki ini ada cekernya juga, satu porsi komplit. 🍗 Kalian tim ceker atau tim bakso? Tu",
      "published_wib": "26 Dec 12:15",
      "views": 188,
-     "viewers": "177",
+     "viewers": "146",
      "engagements": "2",
      "avg_watch": "9s",
      "watch_time": "28m 44s",
@@ -185,7 +250,7 @@
      "caption": "Kaki domba diasap 2 jam, karinya medok banget 🍖 Kuahnya dituang semua atau dicicil? Tulis ",
      "published_wib": "25 Dec 14:27",
      "views": 12,
-     "viewers": "4",
+     "viewers": "3",
      "engagements": "0",
      "avg_watch": null,
      "watch_time": null,
@@ -218,7 +283,7 @@
      "caption": "Mie gomak 4 kilo dimasak sendiri 🍝 Tim mie gomak atau spaghetti? Tulis di komentar! Follow",
      "published_wib": "25 Dec 14:25",
      "views": 7,
-     "viewers": "4",
+     "viewers": "3",
      "engagements": "1",
      "avg_watch": null,
      "watch_time": null,
@@ -405,6 +470,71 @@
       "photo": 5,
       "reel": 18,
       "story": 7
+     }
+    }
+   },
+   "last_1d": {
+    "views": {
+     "value": 98,
+     "prior": 882,
+     "change_pct": -89.0
+    },
+    "unique_viewers": {
+     "value": 94,
+     "prior": 810,
+     "change_pct": -88.0
+    },
+    "engagement": {
+     "value": 0,
+     "prior": 4,
+     "change_pct": -100.0
+    },
+    "engagement_including_clicks": {
+     "value": 0,
+     "prior": 4,
+     "change_pct": -100.0
+    },
+    "new_followers": {
+     "value": 1,
+     "prior": 0,
+     "change_pct": null
+    },
+    "follower_count": {
+     "value": 3,
+     "prior": null,
+     "change_pct": null
+    },
+    "published_content": {
+     "value": 3,
+     "prior": 27,
+     "change_pct": -89.0
+    },
+    "one_minute_video_views": {
+     "breakdown": {
+      "page_hosted_crosspost": "0",
+      "page_hosted_share": "0",
+      "page_owned": "0",
+      "page_uploaded": "0",
+      "page_uploaded_from_crossposts": "0",
+      "page_uploaded_from_shares": "0"
+     }
+    },
+    "profile_visits": {
+     "value": 0,
+     "prior": 3,
+     "change_pct": -100.0
+    },
+    "views_by_follower_status": {
+     "breakdown": {
+      "follower": 1,
+      "follower_share": "1.02%",
+      "non_follower": 97,
+      "non_follower_share": "98.98%"
+     }
+    },
+    "published_content_by_type": {
+     "breakdown": {
+      "reel": 3
      }
     }
    },
@@ -667,6 +797,71 @@
      }
     }
    },
+   "last_1d": {
+    "views": {
+     "value": 3,
+     "prior": 13,
+     "change_pct": -77.0
+    },
+    "unique_viewers": {
+     "value": 1,
+     "prior": 3,
+     "change_pct": -67.0
+    },
+    "engagement": {
+     "value": 0,
+     "prior": null,
+     "change_pct": null
+    },
+    "engagement_including_clicks": {
+     "value": 0,
+     "prior": 0,
+     "change_pct": null
+    },
+    "new_followers": {
+     "value": 0,
+     "prior": 0,
+     "change_pct": null
+    },
+    "follower_count": {
+     "value": 2,
+     "prior": null,
+     "change_pct": null
+    },
+    "published_content": {
+     "value": 0,
+     "prior": 2,
+     "change_pct": -100.0
+    },
+    "one_minute_video_views": {
+     "breakdown": {
+      "page_hosted_crosspost": "0",
+      "page_hosted_share": "0",
+      "page_owned": "0",
+      "page_uploaded": "0",
+      "page_uploaded_from_crossposts": "0",
+      "page_uploaded_from_shares": "0"
+     }
+    },
+    "profile_visits": {
+     "value": 0,
+     "prior": 0,
+     "change_pct": null
+    },
+    "views_by_follower_status": {
+     "breakdown": {
+      "follower": 0,
+      "follower_share": "0.00%",
+      "non_follower": 3,
+      "non_follower_share": "100.00%"
+     }
+    },
+    "published_content_by_type": {
+     "value": null,
+     "prior": null,
+     "change_pct": null
+    }
+   },
    "recent_posts": [
     {
      "caption": "",
@@ -825,6 +1020,69 @@
       "follower_share": "0.00%",
       "non_follower": 3,
       "non_follower_share": "100.00%"
+     }
+    },
+    "published_content_by_type": {
+     "value": null,
+     "prior": null,
+     "change_pct": null
+    }
+   },
+   "last_1d": {
+    "views": {
+     "value": 0,
+     "prior": 0,
+     "change_pct": null
+    },
+    "unique_viewers": {
+     "value": 0,
+     "prior": 0,
+     "change_pct": null
+    },
+    "engagement": {
+     "value": null,
+     "prior": null,
+     "change_pct": null
+    },
+    "engagement_including_clicks": {
+     "value": 0,
+     "prior": 0,
+     "change_pct": null
+    },
+    "new_followers": {
+     "value": 0,
+     "prior": 0,
+     "change_pct": null
+    },
+    "follower_count": {
+     "value": 0,
+     "prior": null,
+     "change_pct": null
+    },
+    "published_content": {
+     "value": 0,
+     "prior": 0,
+     "change_pct": null
+    },
+    "one_minute_video_views": {
+     "breakdown": {
+      "page_hosted_crosspost": "0",
+      "page_hosted_share": "0",
+      "page_owned": "0",
+      "page_uploaded": "0",
+      "page_uploaded_from_crossposts": "0",
+      "page_uploaded_from_shares": "0"
+     }
+    },
+    "profile_visits": {
+     "value": 0,
+     "prior": 0,
+     "change_pct": null
+    },
+    "views_by_follower_status": {
+     "breakdown": {
+      "follower": 0,
+      "non_follower": 0
      }
     },
     "published_content_by_type": {
@@ -1146,6 +1404,25 @@
   },
   {
    "ts": "2026-12-27T01:27:38.131544+07:00",
+   "tbq": {
+    "views_28d": 7772,
+    "followers": 12
+   },
+   "mukbangin": {
+    "views_28d": 1782,
+    "followers": 3
+   },
+   "wild-ember": {
+    "views_28d": 556,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 207,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-27T01:33:00.341253+07:00",
    "tbq": {
     "views_28d": 7772,
     "followers": 12

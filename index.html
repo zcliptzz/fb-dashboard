@@ -22,7 +22,7 @@ body{color:var(--ink);min-height:100vh;
 a{color:inherit;text-decoration:none}
 button:focus-visible,a:focus-visible{outline:2px solid var(--mint);outline-offset:2px}
 ::selection{background:rgba(45,212,168,.35)}
-.layout{display:flex;min-height:100vh;max-width:1560px;margin:0 auto}
+.layout{display:flex;min-height:100vh;width:100%}
 
 /* sidebar */
 .sidebar{width:256px;flex:none;border-right:1px solid var(--line);
@@ -188,6 +188,7 @@ footer{color:var(--faint);font-size:12.5px;text-align:center;margin-top:30px}
       <div class="right">
         <div class="updated"><span class="live"><i></i>Live</span><b id="updated">—</b></div>
         <div class="seg" role="group" aria-label="Rentang waktu">
+          <button id="btn1" aria-pressed="false">1 hari</button>
           <button id="btn7" aria-pressed="false">7 hari</button>
           <button id="btn28" aria-pressed="true">28 hari</button>
         </div>
@@ -243,7 +244,7 @@ const fmt=n=>n==null?"—":Number(n).toLocaleString("id-ID");
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const val=(p,m)=>p?.[WIN]?.[m]?.value??null;
 const sum=m=>DATA.pages.reduce((a,p)=>a+(val(p,m)||0),0);
-const winLabel=()=>WIN==="last_28d"?"28":"7";
+const winLabel=()=>WIN==="last_28d"?"28":WIN==="last_7d"?"7":"1";
 const short=p=>p.name.split(" - ")[0];
 function pill(p,m){
   const c=p?.[WIN]?.[m]?.change_pct;
@@ -394,10 +395,10 @@ async function load(){
   const r=await fetch(path+"?t="+Date.now(),{cache:"no-store"});
   DATA=await r.json();render();
 }
-btn7.onclick=()=>{WIN="last_7d";btn7.setAttribute("aria-pressed","true");
-  btn28.setAttribute("aria-pressed","false");render()};
-btn28.onclick=()=>{WIN="last_28d";btn28.setAttribute("aria-pressed","true");
-  btn7.setAttribute("aria-pressed","false");render()};
+function setWin(w,btn){WIN=w;[btn1,btn7,btn28].forEach(b=>b.setAttribute("aria-pressed",b===btn?"true":"false"));render()}
+btn1.onclick=()=>setWin("last_1d",btn1);
+btn7.onclick=()=>setWin("last_7d",btn7);
+btn28.onclick=()=>setWin("last_28d",btn28);
 load().catch(()=>{document.getElementById("updated").textContent="Gagal memuat data"});
 setInterval(()=>load().catch(()=>{}),60000);
 </script></body></html>
