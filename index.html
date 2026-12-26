@@ -1,185 +1,157 @@
 <!doctype html>
 <html lang="id"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Progress Page Facebook — zcliptzz</title>
+<title>ZCLIPTZZ // FB PAGE TERMINAL</title>
 <style>
 :root{
-  --paper:#f7f7f5; --card:#ffffff; --ink:#16181d; --ink2:#4b5058; --ink3:#8a8f98;
-  --line:#e4e4e0; --line2:#d4d4cf; --blue:#1a56db; --blue-soft:#e8effc;
-  --up:#067647; --up-bg:#ecfdf3; --down:#b42318; --down-bg:#fef3f2;
+  --bg:#0a0b0a; --panel:#0e100e; --line:#232823; --line2:#333a33;
+  --tx:#d7ddd2; --dim:#8b9484; --faint:#5c665a;
+  --amber:#ffb000; --green:#33ff66; --red:#ff4d4d; --cyan:#4dd8ff;
 }
 *{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth}
-body{background:var(--paper);color:var(--ink);
-  font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,"Helvetica Neue",sans-serif;
-  font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
-a{color:var(--blue);text-decoration:none}
+body{background:var(--bg);color:var(--tx);
+  font:13.5px/1.5 "JetBrains Mono","SF Mono",ui-monospace,Menlo,Consolas,monospace;
+  font-variant-numeric:tabular-nums}
+a{color:var(--cyan);text-decoration:none}
 a:hover{text-decoration:underline}
-a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+button:focus-visible,a:focus-visible{outline:1px solid var(--amber);outline-offset:2px}
+.wrap{max-width:1400px;margin:0 auto;padding:0 18px 40px}
 
-/* ---------- top bar ---------- */
-.topbar{background:var(--card);border-bottom:1px solid var(--line)}
-.topbar-in{max-width:1240px;margin:0 auto;padding:0 28px;height:60px;
-  display:flex;align-items:center;gap:14px}
-.wordmark{font-size:17px;font-weight:750;letter-spacing:-.02em}
-.wordmark span{color:var(--blue)}
-.topbar .sep{width:1px;height:22px;background:var(--line2)}
-.topbar .crumb{color:var(--ink2);font-size:14px}
-.topbar .right{margin-left:auto;display:flex;align-items:center;gap:18px}
-.updated{color:var(--ink3);font-size:13px;display:flex;align-items:center;gap:7px}
-.updated i{width:7px;height:7px;border-radius:50%;background:var(--up);display:block}
-.seg{display:flex;border:1px solid var(--line2);border-radius:8px;overflow:hidden;background:var(--card)}
-.seg button{border:0;background:transparent;color:var(--ink2);font:600 13px inherit;
-  padding:7px 16px;cursor:pointer}
-.seg button+button{border-left:1px solid var(--line)}
-.seg button[aria-pressed="true"]{background:var(--ink);color:#fff}
+/* status bar */
+.statusbar{border-bottom:1px solid var(--line2);background:#0d0f0d}
+.statusbar-in{max-width:1400px;margin:0 auto;padding:10px 18px;display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.logo{color:var(--amber);font-weight:700;letter-spacing:.06em}
+.logo span{color:var(--tx)}
+.stat-item{color:var(--dim);font-size:12.5px}
+.stat-item b{color:var(--tx);font-weight:600}
+.blink{color:var(--green)}
+.win-switch{margin-left:auto;display:flex;gap:6px}
+.win-switch button{background:transparent;border:1px solid var(--line2);color:var(--dim);
+  font:600 12.5px inherit;padding:4px 12px;cursor:pointer}
+.win-switch button[aria-pressed="true"]{background:var(--amber);border-color:var(--amber);color:#0a0b0a}
 
-/* ---------- layout ---------- */
-.wrap{max-width:1240px;margin:0 auto;padding:34px 28px 64px}
-.title-row{display:flex;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:26px}
-h1{font-size:30px;font-weight:750;letter-spacing:-.025em;line-height:1.15}
-.lede{color:var(--ink2);margin-top:6px;max-width:62ch}
-.title-row .headline{margin-left:auto;text-align:right}
-.headline .n{font-size:38px;font-weight:780;letter-spacing:-.03em;line-height:1}
-.headline .l{color:var(--ink3);font-size:13px;margin-top:4px}
+/* ticker */
+.ticker{border-bottom:1px solid var(--line);overflow:hidden;white-space:nowrap;
+  padding:7px 0;color:var(--dim);font-size:12.5px}
+.ticker b{color:var(--amber);font-weight:600}
+.ticker .up{color:var(--green)} .ticker .down{color:var(--red)}
+.ticker-track{display:inline-block;padding-left:100%;animation:tick 46s linear infinite}
+@keyframes tick{to{transform:translateX(-100%)}}
+@media(prefers-reduced-motion:reduce){.ticker-track{animation:none;padding-left:18px}}
 
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;
-  box-shadow:0 1px 2px rgba(16,24,40,.04)}
-.card-pad{padding:22px 24px}
-.card h2{font-size:15px;font-weight:700;letter-spacing:-.01em}
-.card .hint{color:var(--ink3);font-size:13px;margin-top:2px}
-.grid-main{display:grid;grid-template-columns:1.9fr 1fr;gap:16px;margin-bottom:16px}
-.grid-pages{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+/* panels */
+.panel{border:1px solid var(--line);background:var(--panel);margin-top:16px}
+.panel-h{display:flex;gap:14px;align-items:baseline;padding:9px 14px;border-bottom:1px solid var(--line);
+  color:var(--amber);font-weight:700;letter-spacing:.08em;font-size:12.5px;text-transform:uppercase}
+.panel-h .note{color:var(--faint);font-weight:400;letter-spacing:0;text-transform:none}
+.panel-b{padding:6px 14px 12px}
+.grid{display:grid;grid-template-columns:1.75fr 1fr;gap:16px}
+.grid .panel{margin-top:16px}
 
-/* KPI strip */
-.kpis{display:grid;grid-template-columns:repeat(5,1fr);margin-bottom:16px;overflow:hidden}
-.kpi{padding:18px 20px}
-.kpi+.kpi{border-left:1px solid var(--line)}
-.kpi .l{color:var(--ink3);font-size:12.5px;font-weight:600;letter-spacing:.02em;text-transform:uppercase}
-.kpi .n{font-size:27px;font-weight:750;letter-spacing:-.025em;margin:5px 0 3px}
-.kpi .d{color:var(--ink3);font-size:12.5px}
-
-/* comparison table */
+/* master table */
 table{width:100%;border-collapse:collapse}
-th{color:var(--ink3);font-size:12px;font-weight:650;letter-spacing:.04em;text-transform:uppercase;
-  text-align:right;padding:14px 0 10px;border-bottom:1px solid var(--line2)}
-th:first-child{text-align:left}
-td{padding:13px 0;border-bottom:1px solid var(--line);text-align:right;vertical-align:middle}
+th{color:var(--faint);font-size:11.5px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;
+  text-align:right;padding:10px 8px 8px;border-bottom:1px solid var(--line2);white-space:nowrap}
+th:first-child{text-align:left;padding-left:0}
+td{text-align:right;padding:9px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+td:first-child{text-align:left;padding-left:0}
 tr:last-child td{border-bottom:0}
-td:first-child{text-align:left}
-.pname{font-weight:650}
-.pniche{color:var(--ink3);font-size:12.5px}
-.share-cell{min-width:170px}
-.share-bar{height:6px;background:#eef0f3;border-radius:3px;overflow:hidden;margin-top:6px}
-.share-bar i{display:block;height:100%;background:var(--blue);border-radius:3px}
-.pill{display:inline-block;font-size:12px;font-weight:650;padding:2px 8px;border-radius:99px}
-.pill.up{color:var(--up);background:var(--up-bg)}
-.pill.down{color:var(--down);background:var(--down-bg)}
-.pill.flat{color:var(--ink3);background:#f0f0ee}
+tr.total td{border-top:1px solid var(--line2);color:var(--amber);font-weight:700}
+.pname{color:var(--tx);font-weight:700}
+.pname a{color:inherit}
+.pniche{color:var(--faint);font-size:11.5px}
+.num{font-size:15px;font-weight:700}
+.up{color:var(--green)} .down{color:var(--red)} .flat{color:var(--faint)}
+.bar-cell{min-width:150px}
+.ascii-bar{letter-spacing:-1px;font-size:12px}
+.ascii-bar .on{color:var(--amber)} .ascii-bar .off{color:#2c332c}
 
 /* trend */
-.trend-n{font-size:30px;font-weight:760;letter-spacing:-.03em;margin:12px 0 2px}
-.trend-r{color:var(--ink3);font-size:12.5px}
-svg.spark{width:100%;height:118px;display:block;margin-top:10px}
+.trend-big{font-size:34px;font-weight:700;color:var(--amber);letter-spacing:-.01em;line-height:1.1}
+.trend-sub{color:var(--dim);font-size:12.5px}
+svg.spark{width:100%;height:128px;display:block;margin-top:8px}
+.kv{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px dashed var(--line);font-size:13px}
+.kv:last-child{border-bottom:0}
+.kv span{color:var(--dim)} .kv b{font-weight:600}
 
-/* page detail */
-.page-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
-.page-head h3{font-size:18px;font-weight:730;letter-spacing:-.015em}
-.page-head h3 a{color:var(--ink)}
-.page-head .niche{color:var(--ink3);font-size:13px}
-.page-head .slots{margin-left:auto;color:var(--ink3);font-size:12.5px;text-align:right}
-.page-head .slots b{color:var(--ink2);font-weight:650}
-.hero{display:flex;align-items:baseline;gap:12px;margin:18px 0 4px;flex-wrap:wrap}
-.hero .n{font-size:40px;font-weight:780;letter-spacing:-.035em;line-height:1}
-.hero .of{color:var(--ink3);font-size:13.5px}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);
-  border-bottom:1px solid var(--line);margin:16px 0}
-.stat{padding:13px 14px 13px 0}
-.stat+.stat{border-left:1px solid var(--line);padding-left:14px}
-.stat .l{color:var(--ink3);font-size:12px;font-weight:600}
-.stat .v{font-size:18px;font-weight:720;letter-spacing:-.02em;margin-top:2px}
-.weekly{margin-bottom:16px}
-.weekly .row{display:flex;justify-content:space-between;font-size:13.5px;margin-bottom:7px}
-.weekly .row b{font-weight:700}
-.weekly .row span{color:var(--ink3)}
-.meter{height:8px;background:#eef0f3;border-radius:4px;overflow:hidden}
-.meter i{display:block;height:100%;background:var(--blue);border-radius:4px}
-.mix{margin-bottom:6px}
-.mix .row{display:flex;justify-content:space-between;font-size:13.5px;color:var(--ink2);margin-bottom:7px}
-.mix .row b{color:var(--ink)}
-.stack{display:flex;height:8px;border-radius:4px;overflow:hidden;background:#eef0f3}
-.legend{display:flex;gap:16px;flex-wrap:wrap;color:var(--ink2);font-size:12.5px;margin-top:8px}
-.legend i{width:9px;height:9px;border-radius:2px;display:inline-block;margin-right:6px}
-.posts h4{font-size:13px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;
-  color:var(--ink3);margin:20px 0 4px}
-.post{display:grid;grid-template-columns:1fr 76px;gap:14px;padding:10px 0;border-bottom:1px solid var(--line)}
-.post:last-child{border-bottom:0}
-.post a{color:var(--ink);font-weight:560;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.post .when{color:var(--ink3);font-size:12.5px;margin-top:1px}
-.post .pv{text-align:right;font-weight:720}
-.post .pv small{display:block;color:var(--ink3);font-weight:500;font-size:11.5px}
-.empty{color:var(--ink3);font-size:13.5px;padding:12px 0}
-.err{color:var(--down);font-size:13.5px;margin-top:8px}
-footer{color:var(--ink3);font-size:12.5px;margin-top:30px;padding-top:18px;border-top:1px solid var(--line);
-  display:flex;gap:16px;flex-wrap:wrap}
+/* page blocks */
+.pages{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.page .panel-h{color:var(--tx)}
+.page .panel-h .key{color:var(--amber)}
+.page .slots{margin-left:auto;color:var(--faint);letter-spacing:0;text-transform:none;font-weight:400}
+.hero{display:flex;align-items:baseline;gap:14px;padding:12px 14px 4px;flex-wrap:wrap}
+.hero .n{font-size:38px;font-weight:700;letter-spacing:-.02em;line-height:1}
+.hero .of{color:var(--dim);font-size:12.5px}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);margin:10px 14px;border:1px solid var(--line)}
+.metric{padding:9px 12px}
+.metric+.metric{border-left:1px solid var(--line)}
+.metric .l{color:var(--faint);font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+.metric .v{font-size:17px;font-weight:700;margin-top:2px}
+.lines{padding:2px 14px 8px}
+.log{padding:0 14px 12px}
+.log-h{color:var(--faint);font-size:11.5px;letter-spacing:.07em;text-transform:uppercase;
+  padding:10px 0 6px;border-top:1px dashed var(--line)}
+.log-line{display:grid;grid-template-columns:86px 1fr 64px;gap:12px;padding:5px 0;
+  border-bottom:1px solid #171b17;font-size:12.5px}
+.log-line:last-child{border-bottom:0}
+.log-line .t{color:var(--faint)}
+.log-line a{color:var(--tx);display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.log-line a:hover{color:var(--cyan)}
+.log-line .meta{color:var(--faint);font-size:11.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.log-line .v{text-align:right;font-weight:700;color:var(--amber)}
+.empty{color:var(--faint);padding:8px 0;font-size:12.5px}
+.err{color:var(--red);padding:8px 14px;font-size:12.5px}
+footer{color:var(--faint);font-size:12px;margin-top:20px;display:flex;gap:18px;flex-wrap:wrap}
 footer .right{margin-left:auto}
-@media(max-width:980px){.grid-main,.grid-pages{grid-template-columns:1fr}
-  .kpis{grid-template-columns:repeat(2,1fr)}.kpi+.kpi{border-left:0}
-  .kpi{border-top:1px solid var(--line)}.kpi:nth-child(-n+2){border-top:0}}
-@media(max-width:640px){.wrap{padding:24px 16px 48px}.topbar-in{padding:0 16px}
-  .topbar .crumb,.topbar .sep{display:none}.title-row .headline{margin-left:0;text-align:left}
-  .stats{grid-template-columns:repeat(2,1fr)}.stat+.stat{border-left:0;padding-left:0}
-  .share-cell{display:none}th.share-h{display:none}h1{font-size:25px}}
+@media(max-width:1080px){.grid,.pages{grid-template-columns:1fr}
+  .hide-m{display:none}}
+@media(max-width:640px){.metrics{grid-template-columns:repeat(2,1fr)}
+  .metric:nth-child(3){border-left:0}.metric{border-top:1px solid var(--line)}
+  .metric:nth-child(-n+2){border-top:0}.hero .n{font-size:30px}
+  .log-line{grid-template-columns:70px 1fr 52px}}
 </style></head><body>
-<div class="topbar"><div class="topbar-in">
-  <div class="wordmark">zcliptzz<span>.</span></div>
-  <div class="sep"></div><div class="crumb">Progress Page Facebook</div>
-  <div class="right">
-    <div class="updated"><i></i><span id="updated">Memuat…</span></div>
-    <div class="seg" role="group" aria-label="Rentang waktu">
-      <button id="btn7" aria-pressed="false">7 hari</button>
-      <button id="btn28" aria-pressed="true">28 hari</button>
-    </div>
+
+<div class="statusbar"><div class="statusbar-in">
+  <div class="logo">ZCLIPTZZ<span> // FB-PAGE-TERMINAL</span></div>
+  <div class="stat-item">STATUS <b class="blink">● LIVE</b></div>
+  <div class="stat-item">UPDATE <b id="updated">—</b></div>
+  <div class="stat-item">SOURCE <b>FACEBOOK INSIGHTS</b></div>
+  <div class="stat-item">REFRESH <b>15 MIN</b></div>
+  <div class="win-switch" role="group" aria-label="Rentang waktu">
+    <button id="btn7" aria-pressed="false">[7D]</button>
+    <button id="btn28" aria-pressed="true">[28D]</button>
   </div>
 </div></div>
+<div class="ticker"><div class="ticker-track" id="ticker">MEMUAT DATA…</div></div>
 
 <main class="wrap">
-  <div class="title-row">
-    <div>
-      <h1>Performa empat Page</h1>
-      <p class="lede">TBQ dan Mukbangin sebagai mesin volume Indonesia; Wild Ember Cooking dan
-      World is calm sebagai jalur penonton RPM tinggi. Data Facebook, diperbarui tiap 15 menit.</p>
+  <section class="grid">
+    <div class="panel">
+      <div class="panel-h">Master Table <span class="note" id="master-note"></span></div>
+      <div class="panel-b" style="overflow-x:auto">
+        <table><thead><tr>
+          <th>Page</th><th>Views</th><th>Δ vs prev</th><th class="hide-m">Share</th>
+          <th>Unique</th><th>Engage</th><th class="hide-m">Konten</th><th>Followers</th><th class="hide-m">Weekly</th>
+        </tr></thead><tbody id="master"></tbody></table>
+      </div>
     </div>
-    <div class="headline"><div class="n" id="headline-n">—</div>
-      <div class="l" id="headline-l">total views, 28 hari terakhir</div></div>
-  </div>
-
-  <section class="card kpis" id="kpis"></section>
-
-  <section class="grid-main">
-    <div class="card card-pad">
-      <h2>Perbandingan antar-Page</h2>
-      <p class="hint" id="compare-hint"></p>
-      <table><thead><tr>
-        <th>Page</th><th class="share-h">Kontribusi views</th><th>Views</th>
-        <th>vs periode lalu</th><th>Followers</th>
-      </tr></thead><tbody id="compare"></tbody></table>
-    </div>
-    <div class="card card-pad">
-      <h2>Tren total views</h2>
-      <p class="hint">Views 28 hari semua Page, dari riwayat penarikan data.</p>
-      <div class="trend-n" id="trend-n">—</div>
-      <div class="trend-r" id="trend-r"></div>
-      <svg class="spark" id="spark" viewBox="0 0 320 118" preserveAspectRatio="none" aria-hidden="true"></svg>
+    <div class="panel">
+      <div class="panel-h">Trend // Total Views 28D</div>
+      <div class="panel-b">
+        <div class="trend-big" id="trend-n">—</div>
+        <div class="trend-sub" id="trend-r"></div>
+        <svg class="spark" id="spark" viewBox="0 0 320 128" preserveAspectRatio="none" aria-hidden="true"></svg>
+        <div id="trend-kv"></div>
+      </div>
     </div>
   </section>
 
-  <section class="grid-pages" id="pages"></section>
+  <section class="pages" id="pages"></section>
 
   <footer>
-    <span>Sumber: Facebook Page Insights, ditarik otomatis tiap 15 menit.</span>
-    <span>Progress mingguan dicatat manual dari Business Dashboard.</span>
-    <span class="right">fb.ferdinan.my.id</span>
+    <span>ZCLIPTZZ TERMINAL v3</span>
+    <span>DATA: FACEBOOK PAGE INSIGHTS · WEEKLY: MANUAL BUSINESS DASHBOARD</span>
+    <span class="right">FB.FERDINAN.MY.ID</span>
   </footer>
 </main>
 <script>
@@ -188,101 +160,110 @@ const fmt=n=>n==null?"—":Number(n).toLocaleString("id-ID");
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const val=(p,m)=>p?.[WIN]?.[m]?.value??null;
 const sum=m=>DATA.pages.reduce((a,p)=>a+(val(p,m)||0),0);
-const winLabel=()=>WIN==="last_28d"?"28":"7";
-function pill(p,m){
+const winLabel=()=>WIN==="last_28d"?"28D":"7D";
+function delta(p,m){
   const c=p?.[WIN]?.[m]?.change_pct;
-  if(c==null)return `<span class="pill flat">—</span>`;
+  if(c==null)return `<span class="flat">—</span>`;
   const cls=c>0?"up":c<0?"down":"flat";
-  return `<span class="pill ${cls}">${c>0?"+":""}${fmt(Math.round(c))}%</span>`;
+  return `<span class="${cls}">${c>0?"▲+":c<0?"▼":"■"}${fmt(Math.round(c))}%</span>`;
 }
-function renderKPIs(){
-  document.getElementById("headline-n").textContent=fmt(sum("views"));
-  document.getElementById("headline-l").textContent=`total views, ${winLabel()} hari terakhir`;
-  const cards=[
-    ["Total views",sum("views")],["Penonton unik",sum("unique_viewers")],
-    ["Engagement",sum("engagement_including_clicks")],
-    ["Followers",DATA.pages.reduce((a,p)=>a+(p.last_28d?.follower_count?.value||0),0)],
-    ["Konten terbit",sum("published_content")]];
-  document.getElementById("kpis").innerHTML=cards.map(([l,n])=>
-    `<div class="kpi"><div class="l">${l}</div><div class="n">${fmt(n)}</div>
-     <div class="d">${winLabel()} hari terakhir</div></div>`).join("");
+function asciiBar(share){
+  const n=Math.round(share/100*18);
+  return `<span class="ascii-bar"><span class="on">${"█".repeat(n)}</span><span class="off">${"█".repeat(18-n)}</span></span>`;
 }
-function renderCompare(){
+function renderTicker(){
+  const parts=DATA.pages.map(p=>{
+    const c=p[WIN]?.views?.change_pct;
+    const cls=c>0?"up":c<0?"down":"";
+    return `<b>${esc(p.name.toUpperCase())}</b> ${fmt(val(p,"views"))} VIEWS <span class="${cls}">${c==null?"":(c>0?"+":"")+fmt(Math.round(c))+"%"}</span>`;
+  });
+  parts.push(`<b>TOTAL</b> ${fmt(sum("views"))} VIEWS`);
+  parts.push(`<b>FOLLOWERS</b> ${fmt(DATA.pages.reduce((a,p)=>a+(p.last_28d?.follower_count?.value||0),0))}`);
+  document.getElementById("ticker").innerHTML=parts.join(" &nbsp;///&nbsp; ")+" &nbsp;///&nbsp; ";
+}
+function renderMaster(){
+  document.getElementById("master-note").textContent=`// window ${winLabel()} · urut views desc`;
   const rows=[...DATA.pages].sort((a,b)=>(val(b,"views")||0)-(val(a,"views")||0));
   const total=sum("views")||1;
-  document.getElementById("compare-hint").textContent=
-    `Urut dari views terbanyak, ${winLabel()} hari terakhir.`;
-  document.getElementById("compare").innerHTML=rows.map(p=>{
+  const body=rows.map(p=>{
     const v=val(p,"views")||0, share=v/total*100;
     return `<tr>
-      <td><div class="pname">${esc(p.name)}</div><div class="pniche">${esc(p.niche)}</div></td>
-      <td class="share-cell"><div>${share.toFixed(1).replace(".",",")}%</div>
-        <div class="share-bar"><i style="width:${Math.max(1,share)}%"></i></div></td>
-      <td><b>${fmt(v)}</b></td><td>${pill(p,"views")}</td>
-      <td>${fmt(p.last_28d?.follower_count?.value)}</td></tr>`}).join("");
+      <td><div class="pname"><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.name)}</a></div>
+          <div class="pniche">${esc(p.niche)} · ${p.slots.join("/")} WIB</div></td>
+      <td class="num">${fmt(v)}</td><td>${delta(p,"views")}</td>
+      <td class="bar-cell hide-m">${asciiBar(share)} ${share.toFixed(1).replace(".",",")}%</td>
+      <td>${fmt(val(p,"unique_viewers"))}</td>
+      <td>${fmt(val(p,"engagement_including_clicks"))}</td>
+      <td class="hide-m">${fmt(val(p,"published_content"))}</td>
+      <td>${fmt(p.last_28d?.follower_count?.value)}</td>
+      <td class="hide-m">${p.weekly_progress?fmt(p.weekly_progress.pct)+"%":"—"}</td></tr>`}).join("");
+  const tot=`<tr class="total"><td>TOTAL 4 PAGE</td><td class="num">${fmt(sum("views"))}</td><td></td>
+    <td class="hide-m">100%</td><td>${fmt(sum("unique_viewers"))}</td>
+    <td>${fmt(sum("engagement_including_clicks"))}</td><td class="hide-m">${fmt(sum("published_content"))}</td>
+    <td>${fmt(DATA.pages.reduce((a,p)=>a+(p.last_28d?.follower_count?.value||0),0))}</td><td class="hide-m"></td></tr>`;
+  document.getElementById("master").innerHTML=body+tot;
 }
 function renderTrend(){
   const h=(DATA.history||[]).map(s=>({ts:s.ts,
     total:DATA.pages.reduce((a,p)=>a+(s[p.key]?.views_28d||0),0)})).filter(x=>x.total>0);
   const el=document.getElementById("spark");
-  if(!h.length){document.getElementById("trend-r").textContent="Riwayat belum terkumpul.";return}
+  if(!h.length){document.getElementById("trend-r").textContent="NO HISTORY YET";return}
   document.getElementById("trend-n").textContent=fmt(h.at(-1).total);
   const f=ts=>new Date(ts).toLocaleString("id-ID",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"});
   document.getElementById("trend-r").textContent=
-    h.length>1?`${f(h[0].ts)} — ${f(h.at(-1).ts)} · ${h.length} titik data`
-              :"Titik data pertama; tren terbentuk seiring penarikan berikutnya.";
+    h.length>1?`${f(h[0].ts)} → ${f(h.at(-1).ts)} · ${h.length} SAMPLES`:"FIRST SAMPLE";
+  const best=[...DATA.pages].sort((a,b)=>(val(b,"views")||0)-(val(a,"views")||0))[0];
+  document.getElementById("trend-kv").innerHTML=
+    `<div class="kv"><span>TOP PAGE (${winLabel()})</span><b>${esc(best.name)}</b></div>
+     <div class="kv"><span>NON-FOLLOWER VIEWS</span><b>${esc(best[WIN]?.views_by_follower_status?.breakdown?.non_follower_share||"—")}</b></div>
+     <div class="kv"><span>WINDOW</span><b>${winLabel()}</b></div>`;
   if(h.length<2){el.innerHTML="";return}
   const vals=h.map(x=>x.total),min=Math.min(...vals),max=Math.max(...vals),
         pad=(max-min)*.18||max*.05||1;
-  const X=i=>i/(h.length-1)*312+4, Y=v=>108-((v-(min-pad))/((max+pad)-(min-pad)))*98;
+  const X=i=>i/(h.length-1)*312+4, Y=v=>118-((v-(min-pad))/((max+pad)-(min-pad)))*106;
   const pts=h.map((x,i)=>`${X(i).toFixed(1)},${Y(x.total).toFixed(1)}`).join(" ");
-  el.innerHTML=`<polygon points="4,114 ${pts} 316,114" fill="rgba(26,86,219,.09)"/>
-    <polyline points="${pts}" fill="none" stroke="#1a56db" stroke-width="2.2" stroke-linejoin="round"/>
-    <circle cx="${X(h.length-1)}" cy="${Y(vals.at(-1))}" r="3.5" fill="#1a56db"/>`;
+  el.innerHTML=`<polygon points="4,124 ${pts} 316,124" fill="rgba(255,176,0,.10)"/>
+    <polyline points="${pts}" fill="none" stroke="#ffb000" stroke-width="2" stroke-linejoin="round"/>
+    <circle cx="${X(h.length-1)}" cy="${Y(vals.at(-1))}" r="3.5" fill="#ffb000"/>`;
 }
-function pageCard(p){
+function pageBlock(p){
   const types=p[WIN]?.published_content_by_type?.breakdown||{};
-  const tTotal=Object.values(types).reduce((a,b)=>a+Number(b||0),0)||1;
-  const shades={reel:"#1a56db",video:"#5b8def",photo:"#9db9f2",story:"#c9d9f8",live:"#b42318"};
-  const stack=Object.entries(types).filter(([,v])=>Number(v)>0).map(([k,v])=>
-    `<div style="width:${Number(v)/tTotal*100}%;background:${shades[k]||"#c4c9d1"}"></div>`).join("");
-  const legend=Object.entries(types).filter(([,v])=>Number(v)>0).map(([k,v])=>
-    `<span><i style="background:${shades[k]||"#c4c9d1"}"></i>${esc(k)} · ${fmt(v)}</span>`).join("");
+  const typeLine=Object.entries(types).filter(([,v])=>Number(v)>0)
+    .map(([k,v])=>`${k.toUpperCase()} ${fmt(v)}`).join(" · ")||"—";
   const aud=p[WIN]?.views_by_follower_status?.breakdown;
   const wp=p.weekly_progress, posts=p.recent_posts||[];
-  const postRows=posts.length?posts.map(x=>`<div class="post">
-      <div><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.caption)||"(tanpa caption)"}</a>
-      <div class="when">${esc(x.published_wib)} WIB · rata-rata nonton ${esc(x.avg_watch||"—")} ·
-      engagement ${esc(x.engagements||"0")} · follower baru ${esc(x.net_follows||"0")}</div></div>
-      <div class="pv">${fmt(x.views)}<small>views</small></div></div>`).join("")
-    :`<div class="empty">Belum ada postingan dalam 7 hari terakhir.</div>`;
-  return `<article class="card card-pad">
-    <div class="page-head">
-      <h3><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.name)}</a></h3>
-      <span class="niche">${esc(p.niche)}</span>
-      <span class="slots">Jadwal tayang<br><b>${p.slots.join(" · ")} WIB</b></span>
-    </div>
-    ${p.status!=="ok"?`<div class="err">Data Page ini gagal ditarik pada penarikan terakhir.</div>`:""}
+  const weeklyBar=wp?asciiBar(wp.pct):"";
+  const log=posts.length?posts.map(x=>`<div class="log-line">
+      <div class="t">${esc(x.published_wib)}</div>
+      <div><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.caption)||"(NO CAPTION)"}</a>
+      <div class="meta">AVG-WATCH ${esc(x.avg_watch||"—")} · ENG ${esc(x.engagements||"0")} · +FOL ${esc(x.net_follows||"0")}</div></div>
+      <div class="v">${fmt(x.views)}</div></div>`).join("")
+    :`<div class="empty">// NO POSTS IN LAST 7D</div>`;
+  return `<article class="panel page">
+    <div class="panel-h"><span class="key">[${esc(p.key.toUpperCase())}]</span> ${esc(p.name)}
+      <span class="slots">${p.slots.join(" · ")} WIB</span></div>
+    ${p.status!=="ok"?`<div class="err">!! DATA FETCH FAILED ON LAST PULL</div>`:""}
     <div class="hero"><span class="n">${fmt(val(p,"views"))}</span>
-      <span class="of">views, ${winLabel()} hari terakhir</span>${pill(p,"views")}</div>
-    <div class="stats">
-      <div class="stat"><div class="l">Penonton unik</div><div class="v">${fmt(val(p,"unique_viewers"))}</div></div>
-      <div class="stat"><div class="l">Engagement</div><div class="v">${fmt(val(p,"engagement_including_clicks"))}</div></div>
-      <div class="stat"><div class="l">Followers</div><div class="v">${fmt(p.last_28d?.follower_count?.value)}</div></div>
-      <div class="stat"><div class="l">Konten terbit</div><div class="v">${fmt(val(p,"published_content"))}</div></div>
+      <span class="of">VIEWS ${winLabel()}</span>${delta(p,"views")}</div>
+    <div class="metrics">
+      <div class="metric"><div class="l">Unique</div><div class="v">${fmt(val(p,"unique_viewers"))}</div></div>
+      <div class="metric"><div class="l">Engage</div><div class="v">${fmt(val(p,"engagement_including_clicks"))}</div></div>
+      <div class="metric"><div class="l">Followers</div><div class="v">${fmt(p.last_28d?.follower_count?.value)}</div></div>
+      <div class="metric"><div class="l">Konten</div><div class="v">${fmt(val(p,"published_content"))}</div></div>
     </div>
-    ${wp?`<div class="weekly"><div class="row"><span><b>Progress mingguan</b> · per ${esc(wp.as_of)}</span>
-      <b>${fmt(wp.pct)}%</b></div><div class="meter"><i style="width:${Math.min(100,wp.pct||0)}%"></i></div></div>`:""}
-    <div class="mix"><div class="row"><span>Komposisi konten</span>
-      ${aud?`<span>Non-follower <b>${esc(aud.non_follower_share||"—")}</b></span>`:""}</div>
-      <div class="stack">${stack}</div><div class="legend">${legend||"—"}</div></div>
-    <div class="posts"><h4>Postingan terakhir</h4>${postRows}</div>
+    <div class="lines">
+      ${wp?`<div class="kv"><span>WEEKLY PROGRESS · ${esc(wp.as_of)}</span><b>${weeklyBar} ${fmt(wp.pct)}%</b></div>`:""}
+      <div class="kv"><span>CONTENT MIX</span><b>${esc(typeLine)}</b></div>
+      ${aud?`<div class="kv"><span>NON-FOLLOWER VIEWS</span><b>${esc(aud.non_follower_share||"—")}</b></div>`:""}
+      <div class="kv"><span>NICHE</span><b>${esc(p.niche)}</b></div>
+    </div>
+    <div class="log"><div class="log-h">// Post Log — Last 7D · Views</div>${log}</div>
   </article>`;
 }
 function render(){
-  document.getElementById("updated").textContent="Update "+DATA.updated_label;
-  renderKPIs();renderCompare();renderTrend();
-  document.getElementById("pages").innerHTML=DATA.pages.map(pageCard).join("");
+  document.getElementById("updated").textContent=DATA.updated_label.toUpperCase();
+  renderTicker();renderMaster();renderTrend();
+  document.getElementById("pages").innerHTML=DATA.pages.map(pageBlock).join("");
 }
 async function load(){
   const path=location.pathname.startsWith("/fb")?"/fb/data.json":"data.json";
@@ -293,6 +274,6 @@ btn7.onclick=()=>{WIN="last_7d";btn7.setAttribute("aria-pressed","true");
   btn28.setAttribute("aria-pressed","false");render()};
 btn28.onclick=()=>{WIN="last_28d";btn28.setAttribute("aria-pressed","true");
   btn7.setAttribute("aria-pressed","false");render()};
-load().catch(()=>{document.getElementById("updated").textContent="Gagal memuat data"});
+load().catch(()=>{document.getElementById("updated").textContent="FETCH FAILED"});
 setInterval(()=>load().catch(()=>{}),60000);
 </script></body></html>
