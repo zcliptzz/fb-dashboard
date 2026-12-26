@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-27T03:55:53.555062+07:00",
- "updated_label": "27 Dec 2026 03:55 WIB",
+ "updated_at": "2026-12-27T04:11:06.978661+07:00",
+ "updated_label": "27 Dec 2026 04:11 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -199,9 +199,12 @@
      "change_pct": 33.0
     },
     "views_by_follower_status": {
-     "value": null,
-     "prior": null,
-     "change_pct": null
+     "breakdown": {
+      "follower": 4,
+      "follower_share": "1.72%",
+      "non_follower": 229,
+      "non_follower_share": "98.28%"
+     }
     },
     "published_content_by_type": {
      "breakdown": {
@@ -239,8 +242,8 @@
      "viewers": "1",
      "engagements": "0",
      "avg_watch": "45s",
-     "watch_time": null,
-     "net_follows": null,
+     "watch_time": "45s",
+     "net_follows": "0",
      "url": "https://facebook.com/reel/2250000409230988/"
     },
     {
@@ -257,19 +260,19 @@
     {
      "caption": "Steak tomahawk segede bantal 🥩 Berani habisin sendirian? Tulis di komentar! Follow TBQ bua",
      "published_wib": "25 Dec 14:26",
-     "views": null,
+     "views": 3,
      "viewers": "1",
      "engagements": "0",
      "avg_watch": null,
      "watch_time": null,
-     "net_follows": null,
+     "net_follows": "0",
      "url": "https://facebook.com/61596695504358/posts/pfbid02fLRp6jh3LFtY1Ry7zWu49usJkvJ13aBUFR8KWXMPbYeTMKKorrqJpdbEtEWRb4aal/"
     },
     {
      "caption": "Cuanki komplit: bakso, tahu, sampai ceker 🍜 Yang kalian cari duluan apanya? Tulis di komen",
      "published_wib": "25 Dec 14:26",
      "views": 2,
-     "viewers": null,
+     "viewers": "1",
      "engagements": "0",
      "avg_watch": null,
      "watch_time": null,
@@ -284,7 +287,7 @@
      "engagements": "1",
      "avg_watch": null,
      "watch_time": null,
-     "net_follows": null,
+     "net_follows": "0",
      "url": "https://facebook.com/61596695504358/posts/pfbid0XtHXFEk73fbHwCrj2drNtYdyQvnMuzhRiUBjCwQFsfKpkE2iY3rtLyDApZBRv1iUl/"
     },
     {
@@ -306,7 +309,7 @@
      "engagements": "1",
      "avg_watch": null,
      "watch_time": null,
-     "net_follows": null,
+     "net_follows": "0",
      "url": "https://facebook.com/61596695504358/posts/pfbid02oBWNFFfurA9Lose14nqdNXar33SF8wUFtexqTp5DiduLJEfty2u3DR969v9oUMuLl/"
     },
     {
@@ -472,14 +475,14 @@
    },
    "last_1d": {
     "views": {
-     "value": null,
-     "prior": null,
-     "change_pct": null
+     "value": 100,
+     "prior": 882,
+     "change_pct": -89.0
     },
     "unique_viewers": {
-     "value": null,
-     "prior": null,
-     "change_pct": null
+     "value": 96,
+     "prior": 810,
+     "change_pct": -88.0
     },
     "engagement": {
      "value": 0,
@@ -492,8 +495,8 @@
      "change_pct": -100.0
     },
     "new_followers": {
-     "value": null,
-     "prior": null,
+     "value": 1,
+     "prior": 0,
      "change_pct": null
     },
     "follower_count": {
@@ -714,9 +717,12 @@
      "change_pct": -90.0
     },
     "views_by_follower_status": {
-     "value": null,
-     "prior": null,
-     "change_pct": null
+     "breakdown": {
+      "follower": 14,
+      "follower_share": "2.52%",
+      "non_follower": 542,
+      "non_follower_share": "97.48%"
+     }
     },
     "published_content_by_type": {
      "breakdown": {
@@ -838,14 +844,17 @@
      }
     },
     "profile_visits": {
-     "value": null,
-     "prior": null,
+     "value": 0,
+     "prior": 0,
      "change_pct": null
     },
     "views_by_follower_status": {
-     "value": null,
-     "prior": null,
-     "change_pct": null
+     "breakdown": {
+      "follower": 0,
+      "follower_share": "0.00%",
+      "non_follower": 6,
+      "non_follower_share": "100.00%"
+     }
     },
     "published_content_by_type": {
      "breakdown": {
@@ -921,9 +930,9 @@
      "change_pct": null
     },
     "published_content": {
-     "value": null,
-     "prior": null,
-     "change_pct": null
+     "value": 3,
+     "prior": 1,
+     "change_pct": 200.0
     },
     "one_minute_video_views": {
      "breakdown": {
@@ -1663,6 +1672,25 @@
   },
   {
    "ts": "2026-12-27T03:55:53.555062+07:00",
+   "tbq": {
+    "views_28d": 7772,
+    "followers": 12
+   },
+   "mukbangin": {
+    "views_28d": 1782,
+    "followers": 3
+   },
+   "wild-ember": {
+    "views_28d": 556,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 207,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-27T04:11:06.978661+07:00",
    "tbq": {
     "views_28d": 7772,
     "followers": 12
