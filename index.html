@@ -22,7 +22,7 @@ body{color:var(--ink);min-height:100vh;
 a{color:inherit;text-decoration:none}
 button:focus-visible,a:focus-visible{outline:2px solid var(--mint);outline-offset:2px}
 ::selection{background:rgba(45,212,168,.35)}
-.layout{display:flex;min-height:100vh;width:100%}
+.layout{display:flex;min-height:100vh;max-width:1460px;margin:0 auto;border-left:1px solid var(--line);border-right:1px solid var(--line)}
 
 /* sidebar */
 .sidebar{width:256px;flex:none;border-right:1px solid var(--line);
@@ -55,7 +55,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--mint);outline-offse
 .promo a:hover{filter:brightness(1.05)}
 
 /* main */
-.main{flex:1;min-width:0;padding:30px 36px 56px}
+.main{flex:1;min-width:0;padding:30px 34px 56px}
 .topbar{display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin-bottom:28px}
 .topbar h1{font-size:27px;font-weight:820;letter-spacing:-.03em}
 .topbar .sub{color:var(--muted);font-size:13.5px;margin-top:3px}
@@ -94,7 +94,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--mint);outline-offse
 .grid-bottom{display:grid;grid-template-columns:1.65fr 1fr;gap:18px;margin-bottom:18px}
 .card h2{font-size:16.5px;font-weight:770;letter-spacing:-.015em}
 .card .hint{color:var(--muted);font-size:13px;margin:3px 0 14px}
-svg.chart{width:100%;display:block}
+svg.chart{width:100%;display:block;max-height:290px}
 .legend{display:flex;gap:18px;flex-wrap:wrap;color:var(--muted);font-size:12.5px;margin-top:12px}
 .legend i{width:9px;height:9px;border-radius:3px;display:inline-block;margin-right:7px}
 .donut-wrap{display:flex;align-items:center;gap:24px}
@@ -202,7 +202,7 @@ footer{color:var(--faint);font-size:12.5px;text-align:center;margin-top:30px}
         <h2>Kontribusi views</h2>
         <p class="hint" id="donut-hint"></p>
         <div class="donut-wrap">
-          <svg id="donut" width="172" height="172" viewBox="0 0 172 172" role="img" aria-label="Donut kontribusi views"></svg>
+          <svg id="donut" width="196" height="196" viewBox="0 0 172 172" role="img" aria-label="Donut kontribusi views"></svg>
           <div class="donut-legend" id="donut-legend"></div>
         </div>
       </div>
