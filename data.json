@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-27T05:40:41.811524+07:00",
- "updated_label": "27 Dec 2026 05:40 WIB",
+ "updated_at": "2026-12-27T05:55:34.475475+07:00",
+ "updated_label": "27 Dec 2026 05:55 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -603,7 +603,7 @@
      "avg_watch": null,
      "watch_time": null,
      "net_follows": "0",
-     "url": "https://facebook.com/61597003921606/posts/pfbid02ncJkSQbKnZh4zjmNc4bqLcoQmJCFKm2zRDugYsfcPg3vGB3dBxw9yofXD8HqJDUGl/"
+     "url": "https://facebook.com/61597003921606/posts/pfbid0iai2xbPm7XZfvWsHPKghxBvp19hEFcNmJXSCwiNe9GjFDW9uJqL2jsabwN3UWpxPl/"
     },
     {
      "caption": "Seafood platter di gang kecil Bandung, mejanya sampai nggak muat 🦀 Warung sekecil apa yang",
@@ -1805,6 +1805,25 @@
   },
   {
    "ts": "2026-12-27T05:40:41.811524+07:00",
+   "tbq": {
+    "views_28d": 7772,
+    "followers": 12
+   },
+   "mukbangin": {
+    "views_28d": 1782,
+    "followers": 3
+   },
+   "wild-ember": {
+    "views_28d": 556,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 207,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-27T05:55:34.475475+07:00",
    "tbq": {
     "views_28d": 7772,
     "followers": 12
