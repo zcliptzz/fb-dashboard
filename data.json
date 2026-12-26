@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-27T02:40:41.199478+07:00",
- "updated_label": "27 Dec 2026 02:40 WIB",
+ "updated_at": "2026-12-27T02:55:42.729171+07:00",
+ "updated_label": "27 Dec 2026 02:55 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -217,7 +217,7 @@
      "caption": "10 ayam goreng Chickster, waktunya cuma 10 menit. 🍗 Menurut kalian Tanboy Kun berhasil hab",
      "published_wib": "26 Dec 20:15",
      "views": 26,
-     "viewers": "24",
+     "viewers": "21",
      "engagements": "1",
      "avg_watch": "12s",
      "watch_time": "5m 5s",
@@ -804,12 +804,12 @@
      "change_pct": -77.0
     },
     "unique_viewers": {
-     "value": 1,
+     "value": 3,
      "prior": 3,
-     "change_pct": -67.0
+     "change_pct": 0.0
     },
     "engagement": {
-     "value": 0,
+     "value": 1,
      "prior": null,
      "change_pct": null
     },
@@ -868,7 +868,7 @@
      "published_wib": "26 Dec 02:32",
      "views": 0,
      "viewers": "0",
-     "engagements": "0",
+     "engagements": "1",
      "avg_watch": null,
      "watch_time": null,
      "net_follows": "0",
@@ -1575,6 +1575,25 @@
   },
   {
    "ts": "2026-12-27T02:40:41.199478+07:00",
+   "tbq": {
+    "views_28d": 7772,
+    "followers": 12
+   },
+   "mukbangin": {
+    "views_28d": 1782,
+    "followers": 3
+   },
+   "wild-ember": {
+    "views_28d": 556,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 207,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-27T02:55:42.729171+07:00",
    "tbq": {
     "views_28d": 7772,
     "followers": 12
