@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-27T03:10:25.127426+07:00",
- "updated_label": "27 Dec 2026 03:10 WIB",
+ "updated_at": "2026-12-27T03:25:46.764926+07:00",
+ "updated_label": "27 Dec 2026 03:25 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -217,7 +217,7 @@
      "caption": "10 ayam goreng Chickster, waktunya cuma 10 menit. 🍗 Menurut kalian Tanboy Kun berhasil hab",
      "published_wib": "26 Dec 20:15",
      "views": 26,
-     "viewers": "18",
+     "viewers": "21",
      "engagements": "1",
      "avg_watch": "12s",
      "watch_time": "5m 5s",
@@ -228,7 +228,7 @@
      "caption": "Di cuanki ini ada cekernya juga, satu porsi komplit. 🍗 Kalian tim ceker atau tim bakso? Tu",
      "published_wib": "26 Dec 12:15",
      "views": 188,
-     "viewers": "146",
+     "viewers": "177",
      "engagements": "2",
      "avg_watch": "9s",
      "watch_time": "28m 44s",
@@ -250,7 +250,7 @@
      "caption": "Kaki domba diasap 2 jam, karinya medok banget 🍖 Kuahnya dituang semua atau dicicil? Tulis ",
      "published_wib": "25 Dec 14:27",
      "views": 14,
-     "viewers": "3",
+     "viewers": "4",
      "engagements": "0",
      "avg_watch": null,
      "watch_time": null,
@@ -283,7 +283,7 @@
      "caption": "Mie gomak 4 kilo dimasak sendiri 🍝 Tim mie gomak atau spaghetti? Tulis di komentar! Follow",
      "published_wib": "25 Dec 14:25",
      "views": 7,
-     "viewers": "3",
+     "viewers": "4",
      "engagements": "1",
      "avg_watch": null,
      "watch_time": null,
@@ -877,7 +877,7 @@
     {
      "caption": "",
      "published_wib": "26 Dec 02:31",
-     "views": 1,
+     "views": 2,
      "viewers": "1",
      "engagements": "0",
      "avg_watch": null,
@@ -1615,6 +1615,25 @@
   },
   {
    "ts": "2026-12-27T03:10:25.127426+07:00",
+   "tbq": {
+    "views_28d": 7772,
+    "followers": 12
+   },
+   "mukbangin": {
+    "views_28d": 1782,
+    "followers": 3
+   },
+   "wild-ember": {
+    "views_28d": 556,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 207,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-27T03:25:46.764926+07:00",
    "tbq": {
     "views_28d": 7772,
     "followers": 12
