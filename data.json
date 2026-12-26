@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-27T05:25:30.137853+07:00",
- "updated_label": "27 Dec 2026 05:25 WIB",
+ "updated_at": "2026-12-27T05:40:41.811524+07:00",
+ "updated_label": "27 Dec 2026 05:40 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -543,10 +543,10 @@
      "caption": "Onsen egg dipecah di atas unagi dan smoked duck — yang biasanya nggak suka unagi pun sampa",
      "published_wib": "26 Dec 19:15",
      "views": 22,
-     "viewers": "21",
+     "viewers": "22",
      "engagements": "0",
-     "avg_watch": "3s",
-     "watch_time": "1m 3s",
+     "avg_watch": "2s",
+     "watch_time": "1m 5s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1594137642508584/"
     },
@@ -565,10 +565,10 @@
      "caption": "Satu mangkuk isinya sapi, bebek, unagi, ayam, telur — di bawah 100 ribu. Tim campur semua ",
      "published_wib": "25 Dec 21:15",
      "views": 409,
-     "viewers": "390",
+     "viewers": "392",
      "engagements": "3",
      "avg_watch": "7s",
-     "watch_time": "48m 19s",
+     "watch_time": "48m 21s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1177216174893302/"
     },
@@ -1786,6 +1786,25 @@
   },
   {
    "ts": "2026-12-27T05:25:30.137853+07:00",
+   "tbq": {
+    "views_28d": 7772,
+    "followers": 12
+   },
+   "mukbangin": {
+    "views_28d": 1782,
+    "followers": 3
+   },
+   "wild-ember": {
+    "views_28d": 556,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 207,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-27T05:40:41.811524+07:00",
    "tbq": {
     "views_28d": 7772,
     "followers": 12
