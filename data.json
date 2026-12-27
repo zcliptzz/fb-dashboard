@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-27T11:14:57.955768+07:00",
- "updated_label": "27 Dec 2026 11:14 WIB",
+ "updated_at": "2026-12-27T11:56:34.643665+07:00",
+ "updated_label": "27 Dec 2026 11:56 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -149,14 +149,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 322,
+     "value": 327,
      "prior": 1420,
      "change_pct": -77.0
     },
     "unique_viewers": {
-     "value": 279,
+     "value": 288,
      "prior": 1059,
-     "change_pct": -74.0
+     "change_pct": -73.0
     },
     "engagement": {
      "value": 3,
@@ -179,9 +179,9 @@
      "change_pct": null
     },
     "published_content": {
-     "value": 6,
+     "value": 7,
      "prior": 31,
-     "change_pct": -81.0
+     "change_pct": -77.0
     },
     "one_minute_video_views": {
      "breakdown": {
@@ -201,14 +201,15 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 5,
-      "follower_share": "1.55%",
-      "non_follower": 317,
-      "non_follower_share": "98.45%"
+      "follower_share": "1.53%",
+      "non_follower": 322,
+      "non_follower_share": "98.47%"
      }
     },
     "published_content_by_type": {
      "breakdown": {
-      "reel": 6
+      "reel": 6,
+      "story": 1
      }
     }
    },
@@ -227,11 +228,11 @@
     {
      "caption": "Ayam goreng lengket itu menu andalan, tapi yang kukus malah keluar jadi juara. 🍗 Kalau kal",
      "published_wib": "27 Dec 07:30",
-     "views": 81,
-     "viewers": "64",
+     "views": 95,
+     "viewers": "80",
      "engagements": "0",
      "avg_watch": "8s",
-     "watch_time": "10m 44s",
+     "watch_time": "11m 8s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/3667378276774256/"
     },
@@ -271,7 +272,7 @@
     {
      "caption": "Kaki domba diasap 2 jam, karinya medok banget 🍖 Kuahnya dituang semua atau dicicil? Tulis ",
      "published_wib": "25 Dec 14:27",
-     "views": 14,
+     "views": 15,
      "viewers": "5",
      "engagements": "0",
      "avg_watch": null,
@@ -304,7 +305,7 @@
     {
      "caption": "Mie gomak 4 kilo dimasak sendiri 🍝 Tim mie gomak atau spaghetti? Tulis di komentar! Follow",
      "published_wib": "25 Dec 14:25",
-     "views": 10,
+     "views": 12,
      "viewers": "8",
      "engagements": "2",
      "avg_watch": null,
@@ -475,12 +476,12 @@
    },
    "last_1d": {
     "views": {
-     "value": 100,
+     "value": 102,
      "prior": 882,
-     "change_pct": -89.0
+     "change_pct": -88.0
     },
     "unique_viewers": {
-     "value": 96,
+     "value": 98,
      "prior": 810,
      "change_pct": -88.0
     },
@@ -505,9 +506,9 @@
      "change_pct": null
     },
     "published_content": {
-     "value": 3,
+     "value": 4,
      "prior": 27,
-     "change_pct": -89.0
+     "change_pct": -85.0
     },
     "one_minute_video_views": {
      "breakdown": {
@@ -527,9 +528,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 1,
-      "follower_share": "1.00%",
-      "non_follower": 99,
-      "non_follower_share": "99.00%"
+      "follower_share": "0.98%",
+      "non_follower": 101,
+      "non_follower_share": "99.02%"
      }
     },
     "published_content_by_type": {
@@ -543,10 +544,10 @@
      "caption": "Onsen egg dipecah di atas unagi dan smoked duck — yang biasanya nggak suka unagi pun sampa",
      "published_wib": "26 Dec 19:15",
      "views": 24,
-     "viewers": "22",
+     "viewers": "24",
      "engagements": "0",
-     "avg_watch": "2s",
-     "watch_time": "1m 5s",
+     "avg_watch": "3s",
+     "watch_time": "1m 17s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1594137642508584/"
     },
@@ -581,7 +582,7 @@
      "avg_watch": null,
      "watch_time": null,
      "net_follows": "0",
-     "url": "https://facebook.com/61597003921606/posts/pfbid02moTQehT7MaqJ43k1H7iKByF1bQLU2JouTzx2aKRsGnokzkGQDCS27TnPGNiCn3HYl/"
+     "url": "https://facebook.com/61597003921606/posts/pfbid0iFpDjXpkWLy4YscXZgMKhCA8DqXhNQZnAAgBWWLmKt5m1uZP9TjXMUyoEykd3esel/"
     },
     {
      "caption": "Warung gurame ini justru takut viral 🐟 Kalau warung favorit kalian viral, senang atau kesa",
@@ -2033,6 +2034,25 @@
   },
   {
    "ts": "2026-12-27T11:14:57.955768+07:00",
+   "tbq": {
+    "views_28d": 7772,
+    "followers": 12
+   },
+   "mukbangin": {
+    "views_28d": 1782,
+    "followers": 3
+   },
+   "wild-ember": {
+    "views_28d": 556,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 207,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-27T11:56:34.643665+07:00",
    "tbq": {
     "views_28d": 7772,
     "followers": 12
