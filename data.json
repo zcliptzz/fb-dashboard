@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T01:55:34.897257+07:00",
- "updated_label": "28 Dec 2026 01:55 WIB",
+ "updated_at": "2026-12-28T02:10:43.421865+07:00",
+ "updated_label": "28 Dec 2026 02:10 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -154,9 +154,9 @@
      "change_pct": -61.0
     },
     "unique_viewers": {
-     "value": 216,
+     "value": 217,
      "prior": 709,
-     "change_pct": -70.0
+     "change_pct": -69.0
     },
     "engagement": {
      "value": 1,
@@ -217,7 +217,7 @@
      "caption": "Oseng domba Garut yang bikin nambah terus. 🐑 Kalau sepiring ini ditaruh di depan kalian — ",
      "published_wib": "27 Dec 12:15",
      "views": 301,
-     "viewers": "281",
+     "viewers": "284",
      "engagements": "0",
      "avg_watch": "7s",
      "watch_time": "35m 3s",
@@ -283,7 +283,7 @@
      "caption": "Kaki domba diasap 2 jam, karinya medok banget 🍖 Kuahnya dituang semua atau dicicil? Tulis ",
      "published_wib": "25 Dec 14:27",
      "views": 182,
-     "viewers": "109",
+     "viewers": "110",
      "engagements": "3",
      "avg_watch": null,
      "watch_time": null,
@@ -316,7 +316,7 @@
      "caption": "Mie gomak 4 kilo dimasak sendiri 🍝 Tim mie gomak atau spaghetti? Tulis di komentar! Follow",
      "published_wib": "25 Dec 14:25",
      "views": 35,
-     "viewers": "23",
+     "viewers": "24",
      "engagements": "2",
      "avg_watch": null,
      "watch_time": null,
@@ -2720,6 +2720,25 @@
   },
   {
    "ts": "2026-12-28T01:55:34.897257+07:00",
+   "tbq": {
+    "views_28d": 7905,
+    "followers": 12
+   },
+   "mukbangin": {
+    "views_28d": 1886,
+    "followers": 3
+   },
+   "wild-ember": {
+    "views_28d": 64,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 209,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-28T02:10:43.421865+07:00",
    "tbq": {
     "views_28d": 7905,
     "followers": 12
