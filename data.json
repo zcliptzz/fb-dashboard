@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-27T18:07:37.461315+07:00",
- "updated_label": "27 Dec 2026 18:07 WIB",
+ "updated_at": "2026-12-27T18:10:49.036139+07:00",
+ "updated_label": "27 Dec 2026 18:10 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -201,9 +201,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 7,
-      "follower_share": "0.85%",
-      "non_follower": 816,
-      "non_follower_share": "99.15%"
+      "follower_share": "0.84%",
+      "non_follower": 822,
+      "non_follower_share": "99.16%"
      }
     },
     "published_content_by_type": {
@@ -218,10 +218,10 @@
      "caption": "Oseng domba Garut yang bikin nambah terus. 🐑 Kalau sepiring ini ditaruh di depan kalian — ",
      "published_wib": "27 Dec 12:15",
      "views": 276,
-     "viewers": "261",
+     "viewers": "257",
      "engagements": "0",
      "avg_watch": "7s",
-     "watch_time": "30m 51s",
+     "watch_time": "32m 24s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1547302744006509/"
     },
@@ -240,10 +240,10 @@
      "caption": "Ayam goreng lengket itu menu andalan, tapi yang kukus malah keluar jadi juara. 🍗 Kalau kal",
      "published_wib": "27 Dec 07:30",
      "views": 198,
-     "viewers": "185",
+     "viewers": "183",
      "engagements": "1",
      "avg_watch": "6s",
-     "watch_time": "20m 47s",
+     "watch_time": "21m 45s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/3667378276774256/"
     },
@@ -283,8 +283,8 @@
     {
      "caption": "Kaki domba diasap 2 jam, karinya medok banget 🍖 Kuahnya dituang semua atau dicicil? Tulis ",
      "published_wib": "25 Dec 14:27",
-     "views": 82,
-     "viewers": "42",
+     "views": 84,
+     "viewers": "34",
      "engagements": "3",
      "avg_watch": null,
      "watch_time": null,
@@ -317,7 +317,7 @@
      "caption": "Mie gomak 4 kilo dimasak sendiri 🍝 Tim mie gomak atau spaghetti? Tulis di komentar! Follow",
      "published_wib": "25 Dec 14:25",
      "views": 15,
-     "viewers": "11",
+     "viewers": "10",
      "engagements": "2",
      "avg_watch": null,
      "watch_time": null,
@@ -2315,6 +2315,25 @@
   },
   {
    "ts": "2026-12-27T18:07:37.461315+07:00",
+   "tbq": {
+    "views_28d": 7905,
+    "followers": 12
+   },
+   "mukbangin": {
+    "views_28d": 1886,
+    "followers": 3
+   },
+   "wild-ember": {
+    "views_28d": 64,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 209,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-27T18:10:49.036139+07:00",
    "tbq": {
     "views_28d": 7905,
     "followers": 12
