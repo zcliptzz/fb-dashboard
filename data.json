@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T01:10:34.872634+07:00",
- "updated_label": "28 Dec 2026 01:10 WIB",
+ "updated_at": "2026-12-28T01:25:40.221036+07:00",
+ "updated_label": "28 Dec 2026 01:25 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -149,12 +149,12 @@
    },
    "last_1d": {
     "views": {
-     "value": 328,
+     "value": 330,
      "prior": 851,
      "change_pct": -61.0
     },
     "unique_viewers": {
-     "value": 214,
+     "value": 215,
      "prior": 709,
      "change_pct": -70.0
     },
@@ -202,7 +202,7 @@
      "breakdown": {
       "follower": 2,
       "follower_share": "0.61%",
-      "non_follower": 326,
+      "non_follower": 328,
       "non_follower_share": "99.39%"
      }
     },
@@ -217,7 +217,7 @@
      "caption": "Oseng domba Garut yang bikin nambah terus. 🐑 Kalau sepiring ini ditaruh di depan kalian — ",
      "published_wib": "27 Dec 12:15",
      "views": 299,
-     "viewers": "281",
+     "viewers": "284",
      "engagements": "0",
      "avg_watch": "7s",
      "watch_time": "34m 56s",
@@ -283,7 +283,7 @@
      "caption": "Kaki domba diasap 2 jam, karinya medok banget 🍖 Kuahnya dituang semua atau dicicil? Tulis ",
      "published_wib": "25 Dec 14:27",
      "views": 182,
-     "viewers": "109",
+     "viewers": "110",
      "engagements": "3",
      "avg_watch": null,
      "watch_time": null,
@@ -316,7 +316,7 @@
      "caption": "Mie gomak 4 kilo dimasak sendiri 🍝 Tim mie gomak atau spaghetti? Tulis di komentar! Follow",
      "published_wib": "25 Dec 14:25",
      "views": 33,
-     "viewers": "23",
+     "viewers": "21",
      "engagements": "2",
      "avg_watch": null,
      "watch_time": null,
@@ -2663,6 +2663,25 @@
   },
   {
    "ts": "2026-12-28T01:10:34.872634+07:00",
+   "tbq": {
+    "views_28d": 7905,
+    "followers": 12
+   },
+   "mukbangin": {
+    "views_28d": 1886,
+    "followers": 3
+   },
+   "wild-ember": {
+    "views_28d": 64,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 209,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-28T01:25:40.221036+07:00",
    "tbq": {
     "views_28d": 7905,
     "followers": 12
