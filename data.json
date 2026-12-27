@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-27T09:17:21.627106+07:00",
- "updated_label": "27 Dec 2026 09:17 WIB",
+ "updated_at": "2026-12-27T11:07:42.250831+07:00",
+ "updated_label": "27 Dec 2026 11:07 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -149,14 +149,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 259,
+     "value": 322,
      "prior": 1420,
-     "change_pct": -82.0
+     "change_pct": -77.0
     },
     "unique_viewers": {
-     "value": 219,
+     "value": 279,
      "prior": 1059,
-     "change_pct": -79.0
+     "change_pct": -74.0
     },
     "engagement": {
      "value": 3,
@@ -187,8 +187,8 @@
      "breakdown": {
       "page_hosted_crosspost": "0",
       "page_hosted_share": "0",
-      "page_owned": "11",
-      "page_uploaded": "11",
+      "page_owned": "12",
+      "page_uploaded": "12",
       "page_uploaded_from_crossposts": "0",
       "page_uploaded_from_shares": "0"
      }
@@ -201,9 +201,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 5,
-      "follower_share": "1.93%",
-      "non_follower": 254,
-      "non_follower_share": "98.07%"
+      "follower_share": "1.55%",
+      "non_follower": 317,
+      "non_follower_share": "98.45%"
      }
     },
     "published_content_by_type": {
@@ -214,13 +214,24 @@
    },
    "recent_posts": [
     {
+     "caption": "Mie ayam ini toppingnya brutal, seporsi penuh sampai meluber. 🍜 Kalau mangkuk ini ditaruh ",
+     "published_wib": "27 Dec 10:00",
+     "views": 0,
+     "viewers": "0",
+     "engagements": "0",
+     "avg_watch": "0s",
+     "watch_time": "0s",
+     "net_follows": "0",
+     "url": "https://facebook.com/reel/4860280897583614/"
+    },
+    {
      "caption": "Ayam goreng lengket itu menu andalan, tapi yang kukus malah keluar jadi juara. 🍗 Kalau kal",
      "published_wib": "27 Dec 07:30",
-     "views": 23,
-     "viewers": "12",
+     "views": 80,
+     "viewers": "64",
      "engagements": "0",
-     "avg_watch": "11s",
-     "watch_time": "3m 49s",
+     "avg_watch": "8s",
+     "watch_time": "10m 34s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/3667378276774256/"
     },
@@ -261,7 +272,7 @@
      "caption": "Kaki domba diasap 2 jam, karinya medok banget 🍖 Kuahnya dituang semua atau dicicil? Tulis ",
      "published_wib": "25 Dec 14:27",
      "views": 14,
-     "viewers": "4",
+     "viewers": "5",
      "engagements": "0",
      "avg_watch": null,
      "watch_time": null,
@@ -294,7 +305,7 @@
      "caption": "Mie gomak 4 kilo dimasak sendiri 🍝 Tim mie gomak atau spaghetti? Tulis di komentar! Follow",
      "published_wib": "25 Dec 14:25",
      "views": 10,
-     "viewers": "7",
+     "viewers": "8",
      "engagements": "2",
      "avg_watch": null,
      "watch_time": null,
@@ -304,24 +315,13 @@
     {
      "caption": "Sop daging yang katanya jualan sejak 1444 😲 Menu pertama yang kalian pesan apa? Tulis di k",
      "published_wib": "25 Dec 13:01",
-     "views": 14,
-     "viewers": "8",
+     "views": 15,
+     "viewers": "9",
      "engagements": "0",
      "avg_watch": null,
      "watch_time": null,
      "net_follows": "0",
      "url": "https://facebook.com/61596695504358/posts/pfbid02Wvb2Yevt9RNTveyU1gJoEMPrsNatCqQmFc6SJwoJNfyV8NvSDf1nZJWES5CJjMxyl/"
-    },
-    {
-     "caption": "Bakso aci legend Garut sejak 2002 🍜 Kalian tim bakso aci atau bakso biasa? Tulis di koment",
-     "published_wib": "25 Dec 13:00",
-     "views": 271,
-     "viewers": "188",
-     "engagements": "1",
-     "avg_watch": null,
-     "watch_time": null,
-     "net_follows": "0",
-     "url": "https://facebook.com/61596695504358/posts/pfbid0jdsBL63Z136jDa8DG4e3WHBtxwKCaijuCwZKSshsz5sjTy4Rm5YJHbFj8tvvzys9l/"
     }
    ],
    "status": "ok",
@@ -542,7 +542,7 @@
     {
      "caption": "Onsen egg dipecah di atas unagi dan smoked duck — yang biasanya nggak suka unagi pun sampa",
      "published_wib": "26 Dec 19:15",
-     "views": 22,
+     "views": 24,
      "viewers": "22",
      "engagements": "0",
      "avg_watch": "2s",
@@ -1957,6 +1957,44 @@
   },
   {
    "ts": "2026-12-27T09:17:21.627106+07:00",
+   "tbq": {
+    "views_28d": 7772,
+    "followers": 12
+   },
+   "mukbangin": {
+    "views_28d": 1782,
+    "followers": 3
+   },
+   "wild-ember": {
+    "views_28d": 556,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 207,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-27T09:23:03.699265+07:00",
+   "tbq": {
+    "views_28d": 7772,
+    "followers": 12
+   },
+   "mukbangin": {
+    "views_28d": 1782,
+    "followers": 3
+   },
+   "wild-ember": {
+    "views_28d": 556,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 207,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-27T11:07:42.250831+07:00",
    "tbq": {
     "views_28d": 7772,
     "followers": 12
