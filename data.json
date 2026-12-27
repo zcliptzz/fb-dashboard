@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-27T12:10:33.744325+07:00",
- "updated_label": "27 Dec 2026 12:10 WIB",
+ "updated_at": "2026-12-27T12:25:36.557877+07:00",
+ "updated_label": "27 Dec 2026 12:25 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -149,14 +149,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 340,
+     "value": 347,
      "prior": 1420,
      "change_pct": -76.0
     },
     "unique_viewers": {
-     "value": 288,
+     "value": 298,
      "prior": 1059,
-     "change_pct": -73.0
+     "change_pct": -72.0
     },
     "engagement": {
      "value": 3,
@@ -201,9 +201,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 5,
-      "follower_share": "1.51%",
-      "non_follower": 327,
-      "non_follower_share": "98.49%"
+      "follower_share": "1.44%",
+      "non_follower": 342,
+      "non_follower_share": "98.56%"
      }
     },
     "published_content_by_type": {
@@ -214,6 +214,17 @@
     }
    },
    "recent_posts": [
+    {
+     "caption": "Oseng domba Garut yang bikin nambah terus. 🐑 Kalau sepiring ini ditaruh di depan kalian — ",
+     "published_wib": "27 Dec 12:15",
+     "views": 36,
+     "viewers": "0",
+     "engagements": "0",
+     "avg_watch": "0s",
+     "watch_time": "0s",
+     "net_follows": "0",
+     "url": "https://facebook.com/reel/1547302744006509/"
+    },
     {
      "caption": "Mie ayam ini toppingnya brutal, seporsi penuh sampai meluber. 🍜 Kalau mangkuk ini ditaruh ",
      "published_wib": "27 Dec 10:00",
@@ -228,11 +239,11 @@
     {
      "caption": "Ayam goreng lengket itu menu andalan, tapi yang kukus malah keluar jadi juara. 🍗 Kalau kal",
      "published_wib": "27 Dec 07:30",
-     "views": 104,
-     "viewers": "80",
+     "views": 108,
+     "viewers": "88",
      "engagements": "0",
-     "avg_watch": "8s",
-     "watch_time": "12m 39s",
+     "avg_watch": "7s",
+     "watch_time": "12m 54s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/3667378276774256/"
     },
@@ -312,17 +323,6 @@
      "watch_time": null,
      "net_follows": "0",
      "url": "https://facebook.com/61596695504358/posts/pfbid0XtHXFEk73fbHwCrj2drNtYdyQvnMuzhRiUBjCwQFsfKpkE2iY3rtLyDApZBRv1iUl/"
-    },
-    {
-     "caption": "Sop daging yang katanya jualan sejak 1444 😲 Menu pertama yang kalian pesan apa? Tulis di k",
-     "published_wib": "25 Dec 13:01",
-     "views": 15,
-     "viewers": "9",
-     "engagements": "0",
-     "avg_watch": null,
-     "watch_time": null,
-     "net_follows": "0",
-     "url": "https://facebook.com/61596695504358/posts/pfbid02Wvb2Yevt9RNTveyU1gJoEMPrsNatCqQmFc6SJwoJNfyV8NvSDf1nZJWES5CJjMxyl/"
     }
    ],
    "status": "ok",
@@ -831,9 +831,9 @@
      "change_pct": null
     },
     "published_content": {
-     "value": 1,
+     "value": 2,
      "prior": 2,
-     "change_pct": -50.0
+     "change_pct": 0.0
     },
     "one_minute_video_views": {
      "breakdown": {
@@ -860,7 +860,8 @@
     },
     "published_content_by_type": {
      "breakdown": {
-      "story": 1
+      "story": 1,
+      "text": 1
      }
     }
    },
@@ -2084,6 +2085,25 @@
   },
   {
    "ts": "2026-12-27T12:10:33.744325+07:00",
+   "tbq": {
+    "views_28d": 7772,
+    "followers": 12
+   },
+   "mukbangin": {
+    "views_28d": 1782,
+    "followers": 3
+   },
+   "wild-ember": {
+    "views_28d": 556,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 207,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-27T12:25:36.557877+07:00",
    "tbq": {
     "views_28d": 7772,
     "followers": 12
