@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-27T12:55:40.590041+07:00",
- "updated_label": "27 Dec 2026 12:55 WIB",
+ "updated_at": "2026-12-27T13:12:15.135602+07:00",
+ "updated_label": "27 Dec 2026 13:12 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -10,8 +10,8 @@
    "niche": "Indonesia · volume + affiliate",
    "slots": [
     "07:30",
-    "12:15",
-    "20:15"
+    "10:00",
+    "12:15"
    ],
    "last_28d": {
     "views": {
@@ -149,14 +149,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 435,
+     "value": 514,
      "prior": 1420,
-     "change_pct": -69.0
+     "change_pct": -64.0
     },
     "unique_viewers": {
-     "value": 378,
+     "value": 451,
      "prior": 1059,
-     "change_pct": -64.0
+     "change_pct": -57.0
     },
     "engagement": {
      "value": 3,
@@ -164,9 +164,9 @@
      "change_pct": -50.0
     },
     "engagement_including_clicks": {
-     "value": 7,
+     "value": 9,
      "prior": 11,
-     "change_pct": -36.0
+     "change_pct": -18.0
     },
     "new_followers": {
      "value": 0,
@@ -187,8 +187,8 @@
      "breakdown": {
       "page_hosted_crosspost": "0",
       "page_hosted_share": "0",
-      "page_owned": "13",
-      "page_uploaded": "13",
+      "page_owned": "15",
+      "page_uploaded": "15",
       "page_uploaded_from_crossposts": "0",
       "page_uploaded_from_shares": "0"
      }
@@ -201,9 +201,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 5,
-      "follower_share": "1.00%",
-      "non_follower": 495,
-      "non_follower_share": "99.00%"
+      "follower_share": "0.97%",
+      "non_follower": 509,
+      "non_follower_share": "99.03%"
      }
     },
     "published_content_by_type": {
@@ -217,11 +217,11 @@
     {
      "caption": "Oseng domba Garut yang bikin nambah terus. 🐑 Kalau sepiring ini ditaruh di depan kalian — ",
      "published_wib": "27 Dec 12:15",
-     "views": 144,
+     "views": 152,
      "viewers": "0",
      "engagements": "0",
-     "avg_watch": "6s",
-     "watch_time": "8m 35s",
+     "avg_watch": "7s",
+     "watch_time": "16m 19s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1547302744006509/"
     },
@@ -239,11 +239,11 @@
     {
      "caption": "Ayam goreng lengket itu menu andalan, tapi yang kukus malah keluar jadi juara. 🍗 Kalau kal",
      "published_wib": "27 Dec 07:30",
-     "views": 122,
+     "views": 124,
      "viewers": "93",
      "engagements": "0",
      "avg_watch": "7s",
-     "watch_time": "13m 36s",
+     "watch_time": "14m 3s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/3667378276774256/"
     },
@@ -2142,6 +2142,25 @@
   },
   {
    "ts": "2026-12-27T12:55:40.590041+07:00",
+   "tbq": {
+    "views_28d": 7772,
+    "followers": 12
+   },
+   "mukbangin": {
+    "views_28d": 1782,
+    "followers": 3
+   },
+   "wild-ember": {
+    "views_28d": 556,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 207,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-27T13:12:15.135602+07:00",
    "tbq": {
     "views_28d": 7772,
     "followers": 12
