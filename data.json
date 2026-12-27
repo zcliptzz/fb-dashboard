@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-27T16:55:36.059287+07:00",
- "updated_label": "27 Dec 2026 16:55 WIB",
+ "updated_at": "2026-12-27T17:10:36.361816+07:00",
+ "updated_label": "27 Dec 2026 17:10 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -149,12 +149,12 @@
    },
    "last_1d": {
     "views": {
-     "value": 797,
+     "value": 803,
      "prior": 1420,
-     "change_pct": -44.0
+     "change_pct": -43.0
     },
     "unique_viewers": {
-     "value": 674,
+     "value": 682,
      "prior": 1059,
      "change_pct": -36.0
     },
@@ -164,9 +164,9 @@
      "change_pct": -56.0
     },
     "engagement_including_clicks": {
-     "value": 14,
+     "value": 15,
      "prior": 11,
-     "change_pct": 27.0
+     "change_pct": 36.0
     },
     "new_followers": {
      "value": 0,
@@ -201,9 +201,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 5,
-      "follower_share": "0.63%",
-      "non_follower": 792,
-      "non_follower_share": "99.37%"
+      "follower_share": "0.62%",
+      "non_follower": 797,
+      "non_follower_share": "99.38%"
      }
     },
     "published_content_by_type": {
@@ -221,7 +221,7 @@
      "viewers": "257",
      "engagements": "0",
      "avg_watch": "7s",
-     "watch_time": "30m 39s",
+     "watch_time": "30m 51s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1547302744006509/"
     },
@@ -239,8 +239,8 @@
     {
      "caption": "Ayam goreng lengket itu menu andalan, tapi yang kukus malah keluar jadi juara. 🍗 Kalau kal",
      "published_wib": "27 Dec 07:30",
-     "views": 193,
-     "viewers": "179",
+     "views": 194,
+     "viewers": "183",
      "engagements": "1",
      "avg_watch": "6s",
      "watch_time": "20m 27s",
@@ -283,7 +283,7 @@
     {
      "caption": "Kaki domba diasap 2 jam, karinya medok banget 🍖 Kuahnya dituang semua atau dicicil? Tulis ",
      "published_wib": "25 Dec 14:27",
-     "views": 65,
+     "views": 69,
      "viewers": "34",
      "engagements": "3",
      "avg_watch": null,
@@ -409,9 +409,9 @@
    },
    "last_7d": {
     "views": {
-     "value": 887,
+     "value": 991,
      "prior": 3,
-     "change_pct": 29467.0
+     "change_pct": 32933.0
     },
     "unique_viewers": {
      "value": 816,
@@ -429,9 +429,9 @@
      "change_pct": null
     },
     "new_followers": {
-     "value": 0,
+     "value": 1,
      "prior": 1,
-     "change_pct": -100.0
+     "change_pct": 0.0
     },
     "follower_count": {
      "value": 3,
@@ -439,7 +439,7 @@
      "change_pct": null
     },
     "published_content": {
-     "value": 30,
+     "value": 37,
      "prior": 0,
      "change_pct": null
     },
@@ -460,17 +460,17 @@
     },
     "views_by_follower_status": {
      "breakdown": {
-      "follower": 0,
-      "follower_share": "0.00%",
-      "non_follower": 887,
-      "non_follower_share": "100.00%"
+      "follower": 2,
+      "follower_share": "0.20%",
+      "non_follower": 989,
+      "non_follower_share": "99.80%"
      }
     },
     "published_content_by_type": {
      "breakdown": {
       "photo": 5,
-      "reel": 18,
-      "story": 7
+      "reel": 24,
+      "story": 8
      }
     }
    },
@@ -481,9 +481,9 @@
      "change_pct": -88.0
     },
     "unique_viewers": {
-     "value": 101,
+     "value": 102,
      "prior": 810,
-     "change_pct": -88.0
+     "change_pct": -87.0
     },
     "engagement": {
      "value": 0,
@@ -555,7 +555,7 @@
     {
      "caption": "Onsen egg dipecah di atas unagi dan smoked duck — yang biasanya nggak suka unagi pun sampa",
      "published_wib": "26 Dec 19:15",
-     "views": 24,
+     "views": 27,
      "viewers": "24",
      "engagements": "0",
      "avg_watch": "3s",
@@ -599,7 +599,7 @@
     {
      "caption": "Warung gurame ini justru takut viral 🐟 Kalau warung favorit kalian viral, senang atau kesa",
      "published_wib": "25 Dec 14:31",
-     "views": 11,
+     "views": 13,
      "viewers": "7",
      "engagements": "0",
      "avg_watch": null,
@@ -2239,6 +2239,25 @@
   },
   {
    "ts": "2026-12-27T16:55:36.059287+07:00",
+   "tbq": {
+    "views_28d": 7905,
+    "followers": 12
+   },
+   "mukbangin": {
+    "views_28d": 1782,
+    "followers": 3
+   },
+   "wild-ember": {
+    "views_28d": 64,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 209,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-27T17:10:36.361816+07:00",
    "tbq": {
     "views_28d": 7905,
     "followers": 12
