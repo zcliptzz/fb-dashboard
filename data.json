@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-27T19:40:39.371057+07:00",
- "updated_label": "27 Dec 2026 19:40 WIB",
+ "updated_at": "2026-12-27T19:55:35.615447+07:00",
+ "updated_label": "27 Dec 2026 19:55 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -149,14 +149,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 857,
+     "value": 858,
      "prior": 1420,
      "change_pct": -40.0
     },
     "unique_viewers": {
-     "value": 724,
+     "value": 727,
      "prior": 1059,
-     "change_pct": -32.0
+     "change_pct": -31.0
     },
     "engagement": {
      "value": 4,
@@ -201,9 +201,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 7,
-      "follower_share": "0.82%",
-      "non_follower": 850,
-      "non_follower_share": "99.18%"
+      "follower_share": "0.81%",
+      "non_follower": 857,
+      "non_follower_share": "99.19%"
      }
     },
     "published_content_by_type": {
@@ -217,8 +217,8 @@
     {
      "caption": "Oseng domba Garut yang bikin nambah terus. 🐑 Kalau sepiring ini ditaruh di depan kalian — ",
      "published_wib": "27 Dec 12:15",
-     "views": 283,
-     "viewers": "264",
+     "views": 285,
+     "viewers": "257",
      "engagements": "0",
      "avg_watch": "7s",
      "watch_time": "32m 56s",
@@ -231,8 +231,8 @@
      "views": 3,
      "viewers": "1",
      "engagements": "0",
-     "avg_watch": "2s",
-     "watch_time": "4s",
+     "avg_watch": "1s",
+     "watch_time": "5s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/4860280897583614/"
     },
@@ -240,7 +240,7 @@
      "caption": "Ayam goreng lengket itu menu andalan, tapi yang kukus malah keluar jadi juara. 🍗 Kalau kal",
      "published_wib": "27 Dec 07:30",
      "views": 199,
-     "viewers": "187",
+     "viewers": "183",
      "engagements": "1",
      "avg_watch": "7s",
      "watch_time": "23m 18s",
@@ -283,8 +283,8 @@
     {
      "caption": "Kaki domba diasap 2 jam, karinya medok banget 🍖 Kuahnya dituang semua atau dicicil? Tulis ",
      "published_wib": "25 Dec 14:27",
-     "views": 105,
-     "viewers": "50",
+     "views": 108,
+     "viewers": "34",
      "engagements": "3",
      "avg_watch": null,
      "watch_time": null,
@@ -481,7 +481,7 @@
      "change_pct": -87.0
     },
     "unique_viewers": {
-     "value": 104,
+     "value": 107,
      "prior": 810,
      "change_pct": -87.0
     },
@@ -555,7 +555,7 @@
     {
      "caption": "Warung gurame yang takut viral?! 😱🐟 Rasanya ternyata seenak itu, pantas selalu ramai! Kali",
      "published_wib": "27 Dec 13:15",
-     "views": 3,
+     "views": 4,
      "viewers": "2",
      "engagements": "0",
      "avg_watch": "6s",
@@ -616,7 +616,7 @@
      "avg_watch": null,
      "watch_time": null,
      "net_follows": "0",
-     "url": "https://facebook.com/61597003921606/posts/pfbid031zuAzp9oG5wTky5GGTxLA3kyX46Atsi8B1GZLTUxYDRrKCcLwn9uswgm55vS7uugl/"
+     "url": "https://facebook.com/61597003921606/posts/pfbid0wyJTWzxEb9qbELdsA81FV9tz68rSogdthuXgGZ1cBtfPdm1enysWfjR5VWWuoQpBl/"
     },
     {
      "caption": "Satu mangkuk isinya semua daging di bawah 100 ribu 🍚 Tim campur semua atau satu-satu? Tuli",
@@ -833,9 +833,9 @@
      "change_pct": null
     },
     "published_content": {
-     "value": 2,
+     "value": 5,
      "prior": 2,
-     "change_pct": 0.0
+     "change_pct": 150.0
     },
     "one_minute_video_views": {
      "breakdown": {
@@ -883,7 +883,7 @@
      "caption": "Fire, smoke, and patience — that's where the flavor begins. What would you cook first over",
      "published_wib": "27 Dec 12:00",
      "views": 5,
-     "viewers": "4",
+     "viewers": "0",
      "engagements": "0",
      "avg_watch": null,
      "watch_time": null,
@@ -905,7 +905,7 @@
      "caption": "",
      "published_wib": "26 Dec 02:31",
      "views": 3,
-     "viewers": "3",
+     "viewers": "2",
      "engagements": "0",
      "avg_watch": null,
      "watch_time": null,
@@ -2459,6 +2459,25 @@
   },
   {
    "ts": "2026-12-27T19:40:39.371057+07:00",
+   "tbq": {
+    "views_28d": 7905,
+    "followers": 12
+   },
+   "mukbangin": {
+    "views_28d": 1886,
+    "followers": 3
+   },
+   "wild-ember": {
+    "views_28d": 64,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 209,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-27T19:55:35.615447+07:00",
    "tbq": {
     "views_28d": 7905,
     "followers": 12
