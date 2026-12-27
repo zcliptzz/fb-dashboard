@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-27T20:33:36.572776+07:00",
- "updated_label": "27 Dec 2026 20:33 WIB",
+ "updated_at": "2026-12-27T23:49:53.764579+07:00",
+ "updated_label": "27 Dec 2026 23:49 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -149,14 +149,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 877,
+     "value": 971,
      "prior": 1420,
-     "change_pct": -38.0
+     "change_pct": -32.0
     },
     "unique_viewers": {
-     "value": 728,
+     "value": 786,
      "prior": 1059,
-     "change_pct": -31.0
+     "change_pct": -26.0
     },
     "engagement": {
      "value": 4,
@@ -164,9 +164,9 @@
      "change_pct": -56.0
     },
     "engagement_including_clicks": {
-     "value": 18,
+     "value": 25,
      "prior": 11,
-     "change_pct": 64.0
+     "change_pct": 127.0
     },
     "new_followers": {
      "value": 0,
@@ -201,9 +201,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 7,
-      "follower_share": "0.80%",
-      "non_follower": 870,
-      "non_follower_share": "99.20%"
+      "follower_share": "0.72%",
+      "non_follower": 964,
+      "non_follower_share": "99.28%"
      }
     },
     "published_content_by_type": {
@@ -217,11 +217,11 @@
     {
      "caption": "Oseng domba Garut yang bikin nambah terus. 🐑 Kalau sepiring ini ditaruh di depan kalian — ",
      "published_wib": "27 Dec 12:15",
-     "views": 287,
-     "viewers": "261",
+     "views": 298,
+     "viewers": "281",
      "engagements": "0",
      "avg_watch": "7s",
-     "watch_time": "33m 14s",
+     "watch_time": "34m 47s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1547302744006509/"
     },
@@ -229,7 +229,7 @@
      "caption": "Mie ayam ini toppingnya brutal, seporsi penuh sampai meluber. 🍜 Kalau mangkuk ini ditaruh ",
      "published_wib": "27 Dec 10:00",
      "views": 3,
-     "viewers": "1",
+     "viewers": "2",
      "engagements": "0",
      "avg_watch": "1s",
      "watch_time": "5s",
@@ -240,10 +240,10 @@
      "caption": "Ayam goreng lengket itu menu andalan, tapi yang kukus malah keluar jadi juara. 🍗 Kalau kal",
      "published_wib": "27 Dec 07:30",
      "views": 202,
-     "viewers": "185",
+     "viewers": "191",
      "engagements": "1",
      "avg_watch": "7s",
-     "watch_time": "23m 18s",
+     "watch_time": "23m 22s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/3667378276774256/"
     },
@@ -283,8 +283,8 @@
     {
      "caption": "Kaki domba diasap 2 jam, karinya medok banget 🍖 Kuahnya dituang semua atau dicicil? Tulis ",
      "published_wib": "25 Dec 14:27",
-     "views": 116,
-     "viewers": "42",
+     "views": 181,
+     "viewers": "109",
      "engagements": "3",
      "avg_watch": null,
      "watch_time": null,
@@ -300,7 +300,7 @@
      "avg_watch": null,
      "watch_time": null,
      "net_follows": "0",
-     "url": "https://facebook.com/61596695504358/posts/pfbid02fLRp6jh3LFtY1Ry7zWu49usJkvJ13aBUFR8KWXMPbYeTMKKorrqJpdbEtEWRb4aal/"
+     "url": "https://facebook.com/61596695504358/posts/pfbid0bJq6cvVUfEs7Upjcpn15gTPj9ZLB1WKpt63hJxoABNEL54FXnrhZejqqUVbuMkeEl/"
     },
     {
      "caption": "Cuanki komplit: bakso, tahu, sampai ceker 🍜 Yang kalian cari duluan apanya? Tulis di komen",
@@ -316,8 +316,8 @@
     {
      "caption": "Mie gomak 4 kilo dimasak sendiri 🍝 Tim mie gomak atau spaghetti? Tulis di komentar! Follow",
      "published_wib": "25 Dec 14:25",
-     "views": 17,
-     "viewers": "11",
+     "views": 25,
+     "viewers": "20",
      "engagements": "2",
      "avg_watch": null,
      "watch_time": null,
@@ -476,14 +476,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 119,
+     "value": 135,
      "prior": 882,
-     "change_pct": -87.0
+     "change_pct": -85.0
     },
     "unique_viewers": {
-     "value": 108,
+     "value": 122,
      "prior": 810,
-     "change_pct": -87.0
+     "change_pct": -85.0
     },
     "engagement": {
      "value": 0,
@@ -528,9 +528,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 2,
-      "follower_share": "1.68%",
-      "non_follower": 117,
-      "non_follower_share": "98.32%"
+      "follower_share": "1.48%",
+      "non_follower": 133,
+      "non_follower_share": "98.52%"
      }
     },
     "published_content_by_type": {
@@ -544,11 +544,11 @@
     {
      "caption": "Gurame cobeknya pedas nampol! 🌶️🐟 Dagingnya lembut, sambalnya bikin nambah nasi terus. Sia",
      "published_wib": "27 Dec 19:15",
-     "views": 4,
-     "viewers": "3",
+     "views": 18,
+     "viewers": "17",
      "engagements": "0",
-     "avg_watch": "1s",
-     "watch_time": "7s",
+     "avg_watch": "2s",
+     "watch_time": "47s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1176018971881385/"
     },
@@ -632,7 +632,7 @@
     {
      "caption": "Seafood platter di gang kecil Bandung, mejanya sampai nggak muat 🦀 Warung sekecil apa yang",
      "published_wib": "25 Dec 14:30",
-     "views": 14,
+     "views": 17,
      "viewers": "11",
      "engagements": "0",
      "avg_watch": null,
@@ -803,22 +803,22 @@
    },
    "last_1d": {
     "views": {
-     "value": 13,
+     "value": 18,
      "prior": 13,
-     "change_pct": 0.0
+     "change_pct": 38.0
     },
     "unique_viewers": {
-     "value": 5,
+     "value": 6,
      "prior": 3,
-     "change_pct": 67.0
+     "change_pct": 100.0
     },
     "engagement": {
-     "value": 1,
+     "value": 2,
      "prior": null,
      "change_pct": null
     },
     "engagement_including_clicks": {
-     "value": 1,
+     "value": 2,
      "prior": 0,
      "change_pct": null
     },
@@ -841,23 +841,23 @@
      "breakdown": {
       "page_hosted_crosspost": "0",
       "page_hosted_share": "0",
-      "page_owned": "0",
-      "page_uploaded": "0",
+      "page_owned": "1",
+      "page_uploaded": "1",
       "page_uploaded_from_crossposts": "0",
       "page_uploaded_from_shares": "0"
      }
     },
     "profile_visits": {
-     "value": 3,
+     "value": 5,
      "prior": 0,
      "change_pct": null
     },
     "views_by_follower_status": {
      "breakdown": {
-      "follower": 4,
-      "follower_share": "30.77%",
-      "non_follower": 9,
-      "non_follower_share": "69.23%"
+      "follower": 5,
+      "follower_share": "27.78%",
+      "non_follower": 13,
+      "non_follower_share": "72.22%"
      }
     },
     "published_content_by_type": {
@@ -872,19 +872,19 @@
     {
      "caption": "Garlic butter melting over steaks searing on a hot stone in the forest — no kitchen, no sh",
      "published_wib": "27 Dec 19:30",
-     "views": 0,
-     "viewers": "0",
-     "engagements": "0",
-     "avg_watch": "0s",
-     "watch_time": "0s",
+     "views": 2,
+     "viewers": "2",
+     "engagements": "1",
+     "avg_watch": "26s",
+     "watch_time": "52s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1155584243906603/"
     },
     {
      "caption": "Fire, smoke, and patience — that's where the flavor begins. What would you cook first over",
      "published_wib": "27 Dec 12:00",
-     "views": 5,
-     "viewers": "4",
+     "views": 6,
+     "viewers": "5",
      "engagements": "0",
      "avg_watch": null,
      "watch_time": null,
@@ -905,8 +905,8 @@
     {
      "caption": "",
      "published_wib": "26 Dec 02:31",
-     "views": 3,
-     "viewers": "3",
+     "views": 4,
+     "viewers": "4",
      "engagements": "0",
      "avg_watch": null,
      "watch_time": null,
@@ -2517,6 +2517,25 @@
   },
   {
    "ts": "2026-12-27T20:33:36.572776+07:00",
+   "tbq": {
+    "views_28d": 7905,
+    "followers": 12
+   },
+   "mukbangin": {
+    "views_28d": 1886,
+    "followers": 3
+   },
+   "wild-ember": {
+    "views_28d": 64,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 209,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-27T23:49:53.764579+07:00",
    "tbq": {
     "views_28d": 7905,
     "followers": 12
