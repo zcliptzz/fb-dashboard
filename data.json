@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T05:25:36.354726+07:00",
- "updated_label": "28 Dec 2026 05:25 WIB",
+ "updated_at": "2026-12-28T05:40:37.308891+07:00",
+ "updated_label": "28 Dec 2026 05:40 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -238,7 +238,7 @@
     {
      "caption": "Ayam goreng lengket itu menu andalan, tapi yang kukus malah keluar jadi juara. 🍗 Kalau kal",
      "published_wib": "27 Dec 07:30",
-     "views": 202,
+     "views": 203,
      "viewers": "191",
      "engagements": "1",
      "avg_watch": "7s",
@@ -3007,6 +3007,25 @@
   },
   {
    "ts": "2026-12-28T05:25:36.354726+07:00",
+   "tbq": {
+    "views_28d": 7905,
+    "followers": 12
+   },
+   "mukbangin": {
+    "views_28d": 1886,
+    "followers": 3
+   },
+   "wild-ember": {
+    "views_28d": 64,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 209,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-28T05:40:37.308891+07:00",
    "tbq": {
     "views_28d": 7905,
     "followers": 12
