@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T05:40:37.308891+07:00",
- "updated_label": "28 Dec 2026 05:40 WIB",
+ "updated_at": "2026-12-28T05:55:37.295677+07:00",
+ "updated_label": "28 Dec 2026 05:55 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -149,12 +149,12 @@
    },
    "last_1d": {
     "views": {
-     "value": 336,
+     "value": 339,
      "prior": 851,
-     "change_pct": -61.0
+     "change_pct": -60.0
     },
     "unique_viewers": {
-     "value": 219,
+     "value": 220,
      "prior": 709,
      "change_pct": -69.0
     },
@@ -201,9 +201,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 2,
-      "follower_share": "0.60%",
-      "non_follower": 334,
-      "non_follower_share": "99.40%"
+      "follower_share": "0.59%",
+      "non_follower": 338,
+      "non_follower_share": "99.41%"
      }
     },
     "published_content_by_type": {
@@ -242,7 +242,7 @@
      "viewers": "191",
      "engagements": "1",
      "avg_watch": "7s",
-     "watch_time": "23m 22s",
+     "watch_time": "23m 25s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/3667378276774256/"
     },
@@ -542,11 +542,11 @@
     {
      "caption": "Gurame cobeknya pedas nampol! 🌶️🐟 Dagingnya lembut, sambalnya bikin nambah nasi terus. Sia",
      "published_wib": "27 Dec 19:15",
-     "views": 18,
-     "viewers": "17",
+     "views": 19,
+     "viewers": "18",
      "engagements": "0",
-     "avg_watch": "2s",
-     "watch_time": "47s",
+     "avg_watch": "3s",
+     "watch_time": "56s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1176018971881385/"
     },
@@ -625,7 +625,7 @@
      "avg_watch": null,
      "watch_time": null,
      "net_follows": "0",
-     "url": "https://facebook.com/61597003921606/posts/pfbid0iai2xbPm7XZfvWsHPKghxBvp19hEFcNmJXSCwiNe9GjFDW9uJqL2jsabwN3UWpxPl/"
+     "url": "https://facebook.com/61597003921606/posts/pfbid02nS9k9GKay1QybnDQFAXH5Po3kTQQ81myCk1DedqYg8XNdFWjorcxa1hRN7Mwr7dRl/"
     },
     {
      "caption": "Seafood platter di gang kecil Bandung, mejanya sampai nggak muat 🦀 Warung sekecil apa yang",
@@ -3026,6 +3026,25 @@
   },
   {
    "ts": "2026-12-28T05:40:37.308891+07:00",
+   "tbq": {
+    "views_28d": 7905,
+    "followers": 12
+   },
+   "mukbangin": {
+    "views_28d": 1886,
+    "followers": 3
+   },
+   "wild-ember": {
+    "views_28d": 64,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 209,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-28T05:55:37.295677+07:00",
    "tbq": {
     "views_28d": 7905,
     "followers": 12
