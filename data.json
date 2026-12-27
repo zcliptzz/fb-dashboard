@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T00:10:37.142416+07:00",
- "updated_label": "28 Dec 2026 00:10 WIB",
+ "updated_at": "2026-12-28T00:25:38.997048+07:00",
+ "updated_label": "28 Dec 2026 00:25 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -149,12 +149,12 @@
    },
    "last_1d": {
     "views": {
-     "value": 321,
+     "value": 322,
      "prior": 851,
      "change_pct": -62.0
     },
     "unique_viewers": {
-     "value": 211,
+     "value": 213,
      "prior": 709,
      "change_pct": -70.0
     },
@@ -202,7 +202,7 @@
      "breakdown": {
       "follower": 2,
       "follower_share": "0.62%",
-      "non_follower": 319,
+      "non_follower": 320,
       "non_follower_share": "99.38%"
      }
     },
@@ -220,7 +220,7 @@
      "viewers": "284",
      "engagements": "0",
      "avg_watch": "7s",
-     "watch_time": "34m 54s",
+     "watch_time": "34m 56s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1547302744006509/"
     },
@@ -282,7 +282,7 @@
     {
      "caption": "Kaki domba diasap 2 jam, karinya medok banget 🍖 Kuahnya dituang semua atau dicicil? Tulis ",
      "published_wib": "25 Dec 14:27",
-     "views": 181,
+     "views": 182,
      "viewers": "110",
      "engagements": "3",
      "avg_watch": null,
@@ -315,7 +315,7 @@
     {
      "caption": "Mie gomak 4 kilo dimasak sendiri 🍝 Tim mie gomak atau spaghetti? Tulis di komentar! Follow",
      "published_wib": "25 Dec 14:25",
-     "views": 25,
+     "views": 27,
      "viewers": "21",
      "engagements": "2",
      "avg_watch": null,
@@ -647,7 +647,7 @@
      "avg_watch": null,
      "watch_time": null,
      "net_follows": "0",
-     "url": "https://facebook.com/61597003921606/posts/pfbid0C5BBwXnNu8YsDRQQF8RuQifaUieFqnknvmsMpNT2R47y2ikiLW6s7AeMHQRyk6xLl/"
+     "url": "https://facebook.com/61597003921606/posts/pfbid02FSfNZZ8zvya9K93gVoWak2ErTApPqHqzNfauQxCUcWTwKUGGaQfUFqhWVHxtTWrzl/"
     }
    ],
    "status": "ok",
@@ -2587,6 +2587,25 @@
   },
   {
    "ts": "2026-12-28T00:10:37.142416+07:00",
+   "tbq": {
+    "views_28d": 7905,
+    "followers": 12
+   },
+   "mukbangin": {
+    "views_28d": 1886,
+    "followers": 3
+   },
+   "wild-ember": {
+    "views_28d": 64,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 209,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-28T00:25:38.997048+07:00",
    "tbq": {
     "views_28d": 7905,
     "followers": 12
