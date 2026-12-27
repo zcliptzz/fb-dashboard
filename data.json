@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-27T18:10:49.036139+07:00",
- "updated_label": "27 Dec 2026 18:10 WIB",
+ "updated_at": "2026-12-27T18:25:42.599251+07:00",
+ "updated_label": "27 Dec 2026 18:25 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -149,14 +149,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 823,
+     "value": 831,
      "prior": 1420,
-     "change_pct": -42.0
+     "change_pct": -41.0
     },
     "unique_viewers": {
-     "value": 696,
+     "value": 709,
      "prior": 1059,
-     "change_pct": -34.0
+     "change_pct": -33.0
     },
     "engagement": {
      "value": 4,
@@ -187,8 +187,8 @@
      "breakdown": {
       "page_hosted_crosspost": "0",
       "page_hosted_share": "0",
-      "page_owned": "22",
-      "page_uploaded": "22",
+      "page_owned": "23",
+      "page_uploaded": "23",
       "page_uploaded_from_crossposts": "0",
       "page_uploaded_from_shares": "0"
      }
@@ -202,7 +202,7 @@
      "breakdown": {
       "follower": 7,
       "follower_share": "0.84%",
-      "non_follower": 822,
+      "non_follower": 829,
       "non_follower_share": "99.16%"
      }
     },
@@ -217,8 +217,8 @@
     {
      "caption": "Oseng domba Garut yang bikin nambah terus. 🐑 Kalau sepiring ini ditaruh di depan kalian — ",
      "published_wib": "27 Dec 12:15",
-     "views": 276,
-     "viewers": "257",
+     "views": 278,
+     "viewers": "264",
      "engagements": "0",
      "avg_watch": "7s",
      "watch_time": "32m 24s",
@@ -240,10 +240,10 @@
      "caption": "Ayam goreng lengket itu menu andalan, tapi yang kukus malah keluar jadi juara. 🍗 Kalau kal",
      "published_wib": "27 Dec 07:30",
      "views": 198,
-     "viewers": "183",
+     "viewers": "187",
      "engagements": "1",
-     "avg_watch": "6s",
-     "watch_time": "21m 45s",
+     "avg_watch": "7s",
+     "watch_time": "23m 17s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/3667378276774256/"
     },
@@ -283,8 +283,8 @@
     {
      "caption": "Kaki domba diasap 2 jam, karinya medok banget 🍖 Kuahnya dituang semua atau dicicil? Tulis ",
      "published_wib": "25 Dec 14:27",
-     "views": 84,
-     "viewers": "34",
+     "views": 90,
+     "viewers": "50",
      "engagements": "3",
      "avg_watch": null,
      "watch_time": null,
@@ -803,14 +803,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 9,
+     "value": 13,
      "prior": 13,
-     "change_pct": -31.0
+     "change_pct": 0.0
     },
     "unique_viewers": {
-     "value": 4,
+     "value": 5,
      "prior": 3,
-     "change_pct": 33.0
+     "change_pct": 67.0
     },
     "engagement": {
      "value": 1,
@@ -848,16 +848,16 @@
      }
     },
     "profile_visits": {
-     "value": 0,
+     "value": 3,
      "prior": 0,
      "change_pct": null
     },
     "views_by_follower_status": {
      "breakdown": {
-      "follower": 0,
-      "follower_share": "0.00%",
+      "follower": 4,
+      "follower_share": "30.77%",
       "non_follower": 9,
-      "non_follower_share": "100.00%"
+      "non_follower_share": "69.23%"
      }
     },
     "published_content_by_type": {
@@ -871,8 +871,8 @@
     {
      "caption": "Fire, smoke, and patience — that's where the flavor begins. What would you cook first over",
      "published_wib": "27 Dec 12:00",
-     "views": 3,
-     "viewers": "0",
+     "views": 5,
+     "viewers": "4",
      "engagements": "0",
      "avg_watch": null,
      "watch_time": null,
@@ -893,8 +893,8 @@
     {
      "caption": "",
      "published_wib": "26 Dec 02:31",
-     "views": 2,
-     "viewers": "2",
+     "views": 3,
+     "viewers": "3",
      "engagements": "0",
      "avg_watch": null,
      "watch_time": null,
@@ -2334,6 +2334,25 @@
   },
   {
    "ts": "2026-12-27T18:10:49.036139+07:00",
+   "tbq": {
+    "views_28d": 7905,
+    "followers": 12
+   },
+   "mukbangin": {
+    "views_28d": 1886,
+    "followers": 3
+   },
+   "wild-ember": {
+    "views_28d": 64,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 209,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-27T18:25:42.599251+07:00",
    "tbq": {
     "views_28d": 7905,
     "followers": 12
