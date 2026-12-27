@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T03:13:49.785459+07:00",
- "updated_label": "28 Dec 2026 03:13 WIB",
+ "updated_at": "2026-12-28T03:25:41.301567+07:00",
+ "updated_label": "28 Dec 2026 03:25 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -315,8 +315,8 @@
     {
      "caption": "Mie gomak 4 kilo dimasak sendiri 🍝 Tim mie gomak atau spaghetti? Tulis di komentar! Follow",
      "published_wib": "25 Dec 14:25",
-     "views": 35,
-     "viewers": "21",
+     "views": 36,
+     "viewers": "25",
      "engagements": "2",
      "avg_watch": null,
      "watch_time": null,
@@ -811,9 +811,9 @@
      "change_pct": 25.0
     },
     "engagement": {
-     "value": 1,
+     "value": 3,
      "prior": 1,
-     "change_pct": 0.0
+     "change_pct": 200.0
     },
     "engagement_including_clicks": {
      "value": 3,
@@ -870,7 +870,7 @@
      "published_wib": "27 Dec 19:30",
      "views": 2,
      "viewers": "2",
-     "engagements": "1",
+     "engagements": "2",
      "avg_watch": "26s",
      "watch_time": "52s",
      "net_follows": "0",
@@ -879,9 +879,9 @@
     {
      "caption": "Fire, smoke, and patience — that's where the flavor begins. What would you cook first over",
      "published_wib": "27 Dec 12:00",
-     "views": 6,
+     "views": 7,
      "viewers": "5",
-     "engagements": "0",
+     "engagements": "1",
      "avg_watch": null,
      "watch_time": null,
      "net_follows": "0",
@@ -901,7 +901,7 @@
     {
      "caption": "",
      "published_wib": "26 Dec 02:31",
-     "views": 4,
+     "views": 5,
      "viewers": "4",
      "engagements": "0",
      "avg_watch": null,
@@ -1054,9 +1054,9 @@
    },
    "last_1d": {
     "views": {
-     "value": 1,
+     "value": 3,
      "prior": 2,
-     "change_pct": -50.0
+     "change_pct": 50.0
     },
     "unique_viewers": {
      "value": 1,
@@ -1107,7 +1107,7 @@
      "breakdown": {
       "follower": 0,
       "follower_share": "0.00%",
-      "non_follower": 1,
+      "non_follower": 3,
       "non_follower_share": "100.00%"
      }
     },
@@ -2836,6 +2836,25 @@
   },
   {
    "ts": "2026-12-28T03:13:49.785459+07:00",
+   "tbq": {
+    "views_28d": 7905,
+    "followers": 12
+   },
+   "mukbangin": {
+    "views_28d": 1886,
+    "followers": 3
+   },
+   "wild-ember": {
+    "views_28d": 64,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 209,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-28T03:25:41.301567+07:00",
    "tbq": {
     "views_28d": 7905,
     "followers": 12
