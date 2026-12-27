@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-27T18:25:42.599251+07:00",
- "updated_label": "27 Dec 2026 18:25 WIB",
+ "updated_at": "2026-12-27T18:44:46.209052+07:00",
+ "updated_label": "27 Dec 2026 18:44 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -149,12 +149,12 @@
    },
    "last_1d": {
     "views": {
-     "value": 831,
+     "value": 838,
      "prior": 1420,
      "change_pct": -41.0
     },
     "unique_viewers": {
-     "value": 709,
+     "value": 713,
      "prior": 1059,
      "change_pct": -33.0
     },
@@ -201,9 +201,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 7,
-      "follower_share": "0.84%",
-      "non_follower": 829,
-      "non_follower_share": "99.16%"
+      "follower_share": "0.83%",
+      "non_follower": 835,
+      "non_follower_share": "99.17%"
      }
     },
     "published_content_by_type": {
@@ -217,11 +217,11 @@
     {
      "caption": "Oseng domba Garut yang bikin nambah terus. 🐑 Kalau sepiring ini ditaruh di depan kalian — ",
      "published_wib": "27 Dec 12:15",
-     "views": 278,
+     "views": 279,
      "viewers": "264",
      "engagements": "0",
      "avg_watch": "7s",
-     "watch_time": "32m 24s",
+     "watch_time": "32m 39s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1547302744006509/"
     },
@@ -283,7 +283,7 @@
     {
      "caption": "Kaki domba diasap 2 jam, karinya medok banget 🍖 Kuahnya dituang semua atau dicicil? Tulis ",
      "published_wib": "25 Dec 14:27",
-     "views": 90,
+     "views": 94,
      "viewers": "50",
      "engagements": "3",
      "avg_watch": null,
@@ -2353,6 +2353,25 @@
   },
   {
    "ts": "2026-12-27T18:25:42.599251+07:00",
+   "tbq": {
+    "views_28d": 7905,
+    "followers": 12
+   },
+   "mukbangin": {
+    "views_28d": 1886,
+    "followers": 3
+   },
+   "wild-ember": {
+    "views_28d": 64,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 209,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-27T18:44:46.209052+07:00",
    "tbq": {
     "views_28d": 7905,
     "followers": 12
