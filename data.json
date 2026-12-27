@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T02:40:43.604442+07:00",
- "updated_label": "28 Dec 2026 02:40 WIB",
+ "updated_at": "2026-12-28T02:55:39.147331+07:00",
+ "updated_label": "28 Dec 2026 02:55 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -316,7 +316,7 @@
      "caption": "Mie gomak 4 kilo dimasak sendiri 🍝 Tim mie gomak atau spaghetti? Tulis di komentar! Follow",
      "published_wib": "25 Dec 14:25",
      "views": 35,
-     "viewers": "21",
+     "viewers": "24",
      "engagements": "2",
      "avg_watch": null,
      "watch_time": null,
@@ -1059,9 +1059,9 @@
      "change_pct": -100.0
     },
     "unique_viewers": {
-     "value": 0,
+     "value": 1,
      "prior": 1,
-     "change_pct": -100.0
+     "change_pct": 0.0
     },
     "engagement": {
      "value": null,
@@ -2777,6 +2777,25 @@
   },
   {
    "ts": "2026-12-28T02:40:43.604442+07:00",
+   "tbq": {
+    "views_28d": 7905,
+    "followers": 12
+   },
+   "mukbangin": {
+    "views_28d": 1886,
+    "followers": 3
+   },
+   "wild-ember": {
+    "views_28d": 64,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 209,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-28T02:55:39.147331+07:00",
    "tbq": {
     "views_28d": 7905,
     "followers": 12
