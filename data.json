@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-27T18:44:46.209052+07:00",
- "updated_label": "27 Dec 2026 18:44 WIB",
+ "updated_at": "2026-12-27T18:55:51.953388+07:00",
+ "updated_label": "27 Dec 2026 18:55 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -149,7 +149,7 @@
    },
    "last_1d": {
     "views": {
-     "value": 838,
+     "value": 842,
      "prior": 1420,
      "change_pct": -41.0
     },
@@ -202,7 +202,7 @@
      "breakdown": {
       "follower": 7,
       "follower_share": "0.83%",
-      "non_follower": 835,
+      "non_follower": 838,
       "non_follower_share": "99.17%"
      }
     },
@@ -217,8 +217,8 @@
     {
      "caption": "Oseng domba Garut yang bikin nambah terus. 🐑 Kalau sepiring ini ditaruh di depan kalian — ",
      "published_wib": "27 Dec 12:15",
-     "views": 279,
-     "viewers": "264",
+     "views": 282,
+     "viewers": "261",
      "engagements": "0",
      "avg_watch": "7s",
      "watch_time": "32m 39s",
@@ -240,7 +240,7 @@
      "caption": "Ayam goreng lengket itu menu andalan, tapi yang kukus malah keluar jadi juara. 🍗 Kalau kal",
      "published_wib": "27 Dec 07:30",
      "views": 198,
-     "viewers": "187",
+     "viewers": "185",
      "engagements": "1",
      "avg_watch": "7s",
      "watch_time": "23m 17s",
@@ -283,8 +283,8 @@
     {
      "caption": "Kaki domba diasap 2 jam, karinya medok banget 🍖 Kuahnya dituang semua atau dicicil? Tulis ",
      "published_wib": "25 Dec 14:27",
-     "views": 94,
-     "viewers": "50",
+     "views": 98,
+     "viewers": "42",
      "engagements": "3",
      "avg_watch": null,
      "watch_time": null,
@@ -317,7 +317,7 @@
      "caption": "Mie gomak 4 kilo dimasak sendiri 🍝 Tim mie gomak atau spaghetti? Tulis di komentar! Follow",
      "published_wib": "25 Dec 14:25",
      "views": 15,
-     "viewers": "10",
+     "viewers": "11",
      "engagements": "2",
      "avg_watch": null,
      "watch_time": null,
@@ -872,7 +872,7 @@
      "caption": "Fire, smoke, and patience — that's where the flavor begins. What would you cook first over",
      "published_wib": "27 Dec 12:00",
      "views": 5,
-     "viewers": "4",
+     "viewers": "0",
      "engagements": "0",
      "avg_watch": null,
      "watch_time": null,
@@ -894,7 +894,7 @@
      "caption": "",
      "published_wib": "26 Dec 02:31",
      "views": 3,
-     "viewers": "3",
+     "viewers": "2",
      "engagements": "0",
      "avg_watch": null,
      "watch_time": null,
@@ -2372,6 +2372,25 @@
   },
   {
    "ts": "2026-12-27T18:44:46.209052+07:00",
+   "tbq": {
+    "views_28d": 7905,
+    "followers": 12
+   },
+   "mukbangin": {
+    "views_28d": 1886,
+    "followers": 3
+   },
+   "wild-ember": {
+    "views_28d": 64,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 209,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-27T18:55:51.953388+07:00",
    "tbq": {
     "views_28d": 7905,
     "followers": 12
