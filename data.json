@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-27T11:56:34.643665+07:00",
- "updated_label": "27 Dec 2026 11:56 WIB",
+ "updated_at": "2026-12-27T12:10:33.744325+07:00",
+ "updated_label": "27 Dec 2026 12:10 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -149,9 +149,9 @@
    },
    "last_1d": {
     "views": {
-     "value": 327,
+     "value": 340,
      "prior": 1420,
-     "change_pct": -77.0
+     "change_pct": -76.0
     },
     "unique_viewers": {
      "value": 288,
@@ -164,9 +164,9 @@
      "change_pct": -50.0
     },
     "engagement_including_clicks": {
-     "value": 5,
+     "value": 6,
      "prior": 11,
-     "change_pct": -55.0
+     "change_pct": -45.0
     },
     "new_followers": {
      "value": 0,
@@ -201,9 +201,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 5,
-      "follower_share": "1.53%",
-      "non_follower": 322,
-      "non_follower_share": "98.47%"
+      "follower_share": "1.51%",
+      "non_follower": 327,
+      "non_follower_share": "98.49%"
      }
     },
     "published_content_by_type": {
@@ -228,11 +228,11 @@
     {
      "caption": "Ayam goreng lengket itu menu andalan, tapi yang kukus malah keluar jadi juara. 🍗 Kalau kal",
      "published_wib": "27 Dec 07:30",
-     "views": 95,
+     "views": 104,
      "viewers": "80",
      "engagements": "0",
      "avg_watch": "8s",
-     "watch_time": "11m 8s",
+     "watch_time": "12m 39s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/3667378276774256/"
     },
@@ -535,7 +535,8 @@
     },
     "published_content_by_type": {
      "breakdown": {
-      "reel": 3
+      "reel": 3,
+      "story": 1
      }
     }
    },
@@ -864,6 +865,17 @@
     }
    },
    "recent_posts": [
+    {
+     "caption": "Fire, smoke, and patience — that's where the flavor begins. What would you cook first over",
+     "published_wib": "27 Dec 12:00",
+     "views": 0,
+     "viewers": "0",
+     "engagements": "0",
+     "avg_watch": null,
+     "watch_time": null,
+     "net_follows": "0",
+     "url": "https://facebook.com/61596586633710/posts/pfbid0UD7AaPrw2ZLRWumckjHkJEgV52noWWKyMYnzB8DnbwxdSfxe63c8b2khos9iKGvsl/"
+    },
     {
      "caption": "",
      "published_wib": "26 Dec 02:32",
@@ -2053,6 +2065,25 @@
   },
   {
    "ts": "2026-12-27T11:56:34.643665+07:00",
+   "tbq": {
+    "views_28d": 7772,
+    "followers": 12
+   },
+   "mukbangin": {
+    "views_28d": 1782,
+    "followers": 3
+   },
+   "wild-ember": {
+    "views_28d": 556,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 207,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-27T12:10:33.744325+07:00",
    "tbq": {
     "views_28d": 7772,
     "followers": 12
