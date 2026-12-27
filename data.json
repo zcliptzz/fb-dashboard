@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-27T12:41:36.228872+07:00",
- "updated_label": "27 Dec 2026 12:41 WIB",
+ "updated_at": "2026-12-27T12:55:40.590041+07:00",
+ "updated_label": "27 Dec 2026 12:55 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -149,14 +149,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 361,
+     "value": 435,
      "prior": 1420,
-     "change_pct": -75.0
+     "change_pct": -69.0
     },
     "unique_viewers": {
-     "value": 307,
+     "value": 378,
      "prior": 1059,
-     "change_pct": -71.0
+     "change_pct": -64.0
     },
     "engagement": {
      "value": 3,
@@ -187,8 +187,8 @@
      "breakdown": {
       "page_hosted_crosspost": "0",
       "page_hosted_share": "0",
-      "page_owned": "12",
-      "page_uploaded": "12",
+      "page_owned": "13",
+      "page_uploaded": "13",
       "page_uploaded_from_crossposts": "0",
       "page_uploaded_from_shares": "0"
      }
@@ -201,14 +201,14 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 5,
-      "follower_share": "1.39%",
-      "non_follower": 356,
-      "non_follower_share": "98.61%"
+      "follower_share": "1.00%",
+      "non_follower": 495,
+      "non_follower_share": "99.00%"
      }
     },
     "published_content_by_type": {
      "breakdown": {
-      "reel": 6,
+      "reel": 9,
       "story": 1
      }
     }
@@ -217,11 +217,11 @@
     {
      "caption": "Oseng domba Garut yang bikin nambah terus. 🐑 Kalau sepiring ini ditaruh di depan kalian — ",
      "published_wib": "27 Dec 12:15",
-     "views": 133,
+     "views": 144,
      "viewers": "0",
      "engagements": "0",
      "avg_watch": "6s",
-     "watch_time": "33s",
+     "watch_time": "8m 35s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1547302744006509/"
     },
@@ -239,11 +239,11 @@
     {
      "caption": "Ayam goreng lengket itu menu andalan, tapi yang kukus malah keluar jadi juara. 🍗 Kalau kal",
      "published_wib": "27 Dec 07:30",
-     "views": 116,
+     "views": 122,
      "viewers": "93",
      "engagements": "0",
      "avg_watch": "7s",
-     "watch_time": "13m 5s",
+     "watch_time": "13m 36s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/3667378276774256/"
     },
@@ -283,7 +283,7 @@
     {
      "caption": "Kaki domba diasap 2 jam, karinya medok banget 🍖 Kuahnya dituang semua atau dicicil? Tulis ",
      "published_wib": "25 Dec 14:27",
-     "views": 15,
+     "views": 17,
      "viewers": "5",
      "engagements": "0",
      "avg_watch": null,
@@ -2123,6 +2123,25 @@
   },
   {
    "ts": "2026-12-27T12:41:36.228872+07:00",
+   "tbq": {
+    "views_28d": 7772,
+    "followers": 12
+   },
+   "mukbangin": {
+    "views_28d": 1782,
+    "followers": 3
+   },
+   "wild-ember": {
+    "views_28d": 556,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 207,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-27T12:55:40.590041+07:00",
    "tbq": {
     "views_28d": 7772,
     "followers": 12
