@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-27T17:33:53.211748+07:00",
- "updated_label": "27 Dec 2026 17:33 WIB",
+ "updated_at": "2026-12-27T17:40:42.649800+07:00",
+ "updated_label": "27 Dec 2026 17:40 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -149,9 +149,9 @@
    },
    "last_1d": {
     "views": {
-     "value": 811,
+     "value": 817,
      "prior": 1420,
-     "change_pct": -43.0
+     "change_pct": -42.0
     },
     "unique_viewers": {
      "value": 693,
@@ -200,10 +200,10 @@
     },
     "views_by_follower_status": {
      "breakdown": {
-      "follower": 5,
-      "follower_share": "0.61%",
+      "follower": 6,
+      "follower_share": "0.73%",
       "non_follower": 811,
-      "non_follower_share": "99.39%"
+      "non_follower_share": "99.27%"
      }
     },
     "published_content_by_type": {
@@ -217,8 +217,8 @@
     {
      "caption": "Oseng domba Garut yang bikin nambah terus. 🐑 Kalau sepiring ini ditaruh di depan kalian — ",
      "published_wib": "27 Dec 12:15",
-     "views": 272,
-     "viewers": "257",
+     "views": 274,
+     "viewers": "260",
      "engagements": "0",
      "avg_watch": "7s",
      "watch_time": "30m 51s",
@@ -240,7 +240,7 @@
      "caption": "Ayam goreng lengket itu menu andalan, tapi yang kukus malah keluar jadi juara. 🍗 Kalau kal",
      "published_wib": "27 Dec 07:30",
      "views": 195,
-     "viewers": "183",
+     "viewers": "185",
      "engagements": "1",
      "avg_watch": "6s",
      "watch_time": "20m 47s",
@@ -284,7 +284,7 @@
      "caption": "Kaki domba diasap 2 jam, karinya medok banget 🍖 Kuahnya dituang semua atau dicicil? Tulis ",
      "published_wib": "25 Dec 14:27",
      "views": 77,
-     "viewers": "34",
+     "viewers": "42",
      "engagements": "3",
      "avg_watch": null,
      "watch_time": null,
@@ -317,7 +317,7 @@
      "caption": "Mie gomak 4 kilo dimasak sendiri 🍝 Tim mie gomak atau spaghetti? Tulis di komentar! Follow",
      "published_wib": "25 Dec 14:25",
      "views": 15,
-     "viewers": "10",
+     "viewers": "11",
      "engagements": "2",
      "avg_watch": null,
      "watch_time": null,
@@ -528,9 +528,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 2,
-      "follower_share": "1.82%",
-      "non_follower": 108,
-      "non_follower_share": "98.18%"
+      "follower_share": "1.79%",
+      "non_follower": 110,
+      "non_follower_share": "98.21%"
      }
     },
     "published_content_by_type": {
@@ -808,9 +808,9 @@
      "change_pct": -31.0
     },
     "unique_viewers": {
-     "value": 3,
+     "value": 4,
      "prior": 3,
-     "change_pct": 0.0
+     "change_pct": 33.0
     },
     "engagement": {
      "value": 1,
@@ -2277,6 +2277,25 @@
   },
   {
    "ts": "2026-12-27T17:33:53.211748+07:00",
+   "tbq": {
+    "views_28d": 7905,
+    "followers": 12
+   },
+   "mukbangin": {
+    "views_28d": 1782,
+    "followers": 3
+   },
+   "wild-ember": {
+    "views_28d": 64,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 209,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-27T17:40:42.649800+07:00",
    "tbq": {
     "views_28d": 7905,
     "followers": 12
