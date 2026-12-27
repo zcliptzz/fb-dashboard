@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T01:25:40.221036+07:00",
- "updated_label": "28 Dec 2026 01:25 WIB",
+ "updated_at": "2026-12-28T01:40:57.288146+07:00",
+ "updated_label": "28 Dec 2026 01:40 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -149,7 +149,7 @@
    },
    "last_1d": {
     "views": {
-     "value": 330,
+     "value": 332,
      "prior": 851,
      "change_pct": -61.0
     },
@@ -201,9 +201,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 2,
-      "follower_share": "0.61%",
-      "non_follower": 328,
-      "non_follower_share": "99.39%"
+      "follower_share": "0.60%",
+      "non_follower": 330,
+      "non_follower_share": "99.40%"
      }
     },
     "published_content_by_type": {
@@ -216,7 +216,7 @@
     {
      "caption": "Oseng domba Garut yang bikin nambah terus. 🐑 Kalau sepiring ini ditaruh di depan kalian — ",
      "published_wib": "27 Dec 12:15",
-     "views": 299,
+     "views": 301,
      "viewers": "284",
      "engagements": "0",
      "avg_watch": "7s",
@@ -315,8 +315,8 @@
     {
      "caption": "Mie gomak 4 kilo dimasak sendiri 🍝 Tim mie gomak atau spaghetti? Tulis di komentar! Follow",
      "published_wib": "25 Dec 14:25",
-     "views": 33,
-     "viewers": "21",
+     "views": 35,
+     "viewers": "24",
      "engagements": "2",
      "avg_watch": null,
      "watch_time": null,
@@ -475,12 +475,12 @@
    },
    "last_1d": {
     "views": {
-     "value": 32,
+     "value": 33,
      "prior": 579,
      "change_pct": -94.0
     },
     "unique_viewers": {
-     "value": 26,
+     "value": 27,
      "prior": 535,
      "change_pct": -95.0
     },
@@ -528,7 +528,7 @@
      "breakdown": {
       "follower": 0,
       "follower_share": "0.00%",
-      "non_follower": 32,
+      "non_follower": 33,
       "non_follower_share": "100.00%"
      }
     },
@@ -2682,6 +2682,25 @@
   },
   {
    "ts": "2026-12-28T01:25:40.221036+07:00",
+   "tbq": {
+    "views_28d": 7905,
+    "followers": 12
+   },
+   "mukbangin": {
+    "views_28d": 1886,
+    "followers": 3
+   },
+   "wild-ember": {
+    "views_28d": 64,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 209,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-28T01:40:57.288146+07:00",
    "tbq": {
     "views_28d": 7905,
     "followers": 12
