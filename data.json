@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T02:25:35.085009+07:00",
- "updated_label": "28 Dec 2026 02:25 WIB",
+ "updated_at": "2026-12-28T02:40:43.604442+07:00",
+ "updated_label": "28 Dec 2026 02:40 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -2758,6 +2758,25 @@
   },
   {
    "ts": "2026-12-28T02:25:35.085009+07:00",
+   "tbq": {
+    "views_28d": 7905,
+    "followers": 12
+   },
+   "mukbangin": {
+    "views_28d": 1886,
+    "followers": 3
+   },
+   "wild-ember": {
+    "views_28d": 64,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 209,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-28T02:40:43.604442+07:00",
    "tbq": {
     "views_28d": 7905,
     "followers": 12
