@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T05:55:37.295677+07:00",
- "updated_label": "28 Dec 2026 05:55 WIB",
+ "updated_at": "2026-12-28T06:10:47.099354+07:00",
+ "updated_label": "28 Dec 2026 06:10 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -149,7 +149,7 @@
    },
    "last_1d": {
     "views": {
-     "value": 339,
+     "value": 340,
      "prior": 851,
      "change_pct": -60.0
     },
@@ -239,7 +239,7 @@
      "caption": "Ayam goreng lengket itu menu andalan, tapi yang kukus malah keluar jadi juara. 🍗 Kalau kal",
      "published_wib": "27 Dec 07:30",
      "views": 203,
-     "viewers": "191",
+     "viewers": "192",
      "engagements": "1",
      "avg_watch": "7s",
      "watch_time": "23m 25s",
@@ -282,7 +282,7 @@
     {
      "caption": "Kaki domba diasap 2 jam, karinya medok banget 🍖 Kuahnya dituang semua atau dicicil? Tulis ",
      "published_wib": "25 Dec 14:27",
-     "views": 182,
+     "views": 183,
      "viewers": "110",
      "engagements": "3",
      "avg_watch": null,
@@ -315,7 +315,7 @@
     {
      "caption": "Mie gomak 4 kilo dimasak sendiri 🍝 Tim mie gomak atau spaghetti? Tulis di komentar! Follow",
      "published_wib": "25 Dec 14:25",
-     "views": 36,
+     "views": 37,
      "viewers": "25",
      "engagements": "2",
      "avg_watch": null,
@@ -3045,6 +3045,25 @@
   },
   {
    "ts": "2026-12-28T05:55:37.295677+07:00",
+   "tbq": {
+    "views_28d": 7905,
+    "followers": 12
+   },
+   "mukbangin": {
+    "views_28d": 1886,
+    "followers": 3
+   },
+   "wild-ember": {
+    "views_28d": 64,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 209,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-28T06:10:47.099354+07:00",
    "tbq": {
     "views_28d": 7905,
     "followers": 12
