@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T16:25:56.921504+07:00",
- "updated_label": "28 Dec 2026 16:25 WIB",
+ "updated_at": "2026-12-28T16:44:01.197652+07:00",
+ "updated_label": "28 Dec 2026 16:44 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -15,7 +15,7 @@
    ],
    "last_28d": {
     "views": {
-     "value": 8115,
+     "value": 8116,
      "prior": 1604,
      "change_pct": 406.0
     },
@@ -82,9 +82,9 @@
    },
    "last_7d": {
     "views": {
-     "value": 3657,
+     "value": 3658,
      "prior": 82,
-     "change_pct": 4360.0
+     "change_pct": 4361.0
     },
     "unique_viewers": {
      "value": 2844,
@@ -149,14 +149,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 1021,
+     "value": 1045,
      "prior": 851,
-     "change_pct": 20.0
+     "change_pct": 23.0
     },
     "unique_viewers": {
-     "value": 838,
+     "value": 861,
      "prior": 709,
-     "change_pct": 18.0
+     "change_pct": 21.0
     },
     "engagement": {
      "value": 7,
@@ -201,9 +201,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 6,
-      "follower_share": "0.59%",
-      "non_follower": 1015,
-      "non_follower_share": "99.41%"
+      "follower_share": "0.58%",
+      "non_follower": 1030,
+      "non_follower_share": "99.42%"
      }
     },
     "published_content_by_type": {
@@ -238,11 +238,11 @@
     {
      "caption": "Cobain natto yang lengket banget! 😋 Part 1",
      "published_wib": "28 Dec 07:30",
-     "views": 645,
+     "views": 659,
      "viewers": "376",
      "engagements": "6",
      "avg_watch": "13s",
-     "watch_time": "2h 12m 7s",
+     "watch_time": "2h 14m 14s",
      "net_follows": "1",
      "url": "https://facebook.com/reel/1851395579416222/"
     },
@@ -475,12 +475,12 @@
    },
    "last_1d": {
     "views": {
-     "value": 193,
+     "value": 194,
      "prior": 579,
-     "change_pct": -67.0
+     "change_pct": -66.0
     },
     "unique_viewers": {
-     "value": 182,
+     "value": 183,
      "prior": 535,
      "change_pct": -66.0
     },
@@ -528,7 +528,7 @@
      "breakdown": {
       "follower": 1,
       "follower_share": "0.52%",
-      "non_follower": 192,
+      "non_follower": 193,
       "non_follower_share": "99.48%"
      }
     },
@@ -543,11 +543,11 @@
     {
      "caption": "Ep3: Owner gurame cobek ini kesal karena viral, tapi paket 60rb-nya bikin penasaran!",
      "published_wib": "28 Dec 12:15",
-     "views": 158,
-     "viewers": "146",
+     "views": 161,
+     "viewers": "156",
      "engagements": "1",
      "avg_watch": "6s",
-     "watch_time": "17m 53s",
+     "watch_time": "18m",
      "net_follows": "1",
      "url": "https://facebook.com/reel/1711756433656582/"
     },
@@ -3810,6 +3810,25 @@
    "ts": "2026-12-28T16:25:56.921504+07:00",
    "tbq": {
     "views_28d": 8115,
+    "followers": 14
+   },
+   "mukbangin": {
+    "views_28d": 1886,
+    "followers": 4
+   },
+   "wild-ember": {
+    "views_28d": 71,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 212,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-28T16:44:01.197652+07:00",
+   "tbq": {
+    "views_28d": 8116,
     "followers": 14
    },
    "mukbangin": {
