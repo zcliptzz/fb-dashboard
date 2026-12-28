@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T08:55:38.167827+07:00",
- "updated_label": "28 Dec 2026 08:55 WIB",
+ "updated_at": "2026-12-28T09:10:38.986849+07:00",
+ "updated_label": "28 Dec 2026 09:10 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -149,9 +149,9 @@
    },
    "last_1d": {
     "views": {
-     "value": 578,
+     "value": 595,
      "prior": 851,
-     "change_pct": -32.0
+     "change_pct": -30.0
     },
     "unique_viewers": {
      "value": 441,
@@ -159,9 +159,9 @@
      "change_pct": -38.0
     },
     "engagement": {
-     "value": 1,
+     "value": 3,
      "prior": 11,
-     "change_pct": -91.0
+     "change_pct": -73.0
     },
     "engagement_including_clicks": {
      "value": 16,
@@ -187,8 +187,8 @@
      "breakdown": {
       "page_hosted_crosspost": "0",
       "page_hosted_share": "0",
-      "page_owned": "15",
-      "page_uploaded": "15",
+      "page_owned": "16",
+      "page_uploaded": "16",
       "page_uploaded_from_crossposts": "0",
       "page_uploaded_from_shares": "0"
      }
@@ -201,9 +201,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 3,
-      "follower_share": "0.51%",
-      "non_follower": 591,
-      "non_follower_share": "99.49%"
+      "follower_share": "0.50%",
+      "non_follower": 592,
+      "non_follower_share": "99.50%"
      }
     },
     "published_content_by_type": {
@@ -216,18 +216,18 @@
     {
      "caption": "Cobain natto yang lengket banget! 😋 Part 1",
      "published_wib": "28 Dec 07:30",
-     "views": 252,
-     "viewers": "0",
-     "engagements": "0",
-     "avg_watch": "10s",
-     "watch_time": "38m 45s",
+     "views": 253,
+     "viewers": "235",
+     "engagements": "2",
+     "avg_watch": "11s",
+     "watch_time": "43m 37s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1851395579416222/"
     },
     {
      "caption": "Oseng domba Garut yang bikin nambah terus. 🐑 Kalau sepiring ini ditaruh di depan kalian — ",
      "published_wib": "27 Dec 12:15",
-     "views": 303,
+     "views": 304,
      "viewers": "285",
      "engagements": "0",
      "avg_watch": "7s",
@@ -3273,6 +3273,25 @@
   },
   {
    "ts": "2026-12-28T08:55:38.167827+07:00",
+   "tbq": {
+    "views_28d": 7905,
+    "followers": 12
+   },
+   "mukbangin": {
+    "views_28d": 1886,
+    "followers": 3
+   },
+   "wild-ember": {
+    "views_28d": 64,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 209,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-28T09:10:38.986849+07:00",
    "tbq": {
     "views_28d": 7905,
     "followers": 12
