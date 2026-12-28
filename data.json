@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T07:55:33.419298+07:00",
- "updated_label": "28 Dec 2026 07:55 WIB",
+ "updated_at": "2026-12-28T08:10:32.874896+07:00",
+ "updated_label": "28 Dec 2026 08:10 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -149,14 +149,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 341,
+     "value": 440,
      "prior": 851,
-     "change_pct": -60.0
+     "change_pct": -48.0
     },
     "unique_viewers": {
-     "value": 238,
+     "value": 302,
      "prior": 709,
-     "change_pct": -66.0
+     "change_pct": -57.0
     },
     "engagement": {
      "value": 1,
@@ -164,9 +164,9 @@
      "change_pct": -91.0
     },
     "engagement_including_clicks": {
-     "value": 14,
+     "value": 15,
      "prior": 12,
-     "change_pct": 17.0
+     "change_pct": 25.0
     },
     "new_followers": {
      "value": 0,
@@ -187,47 +187,47 @@
      "breakdown": {
       "page_hosted_crosspost": "0",
       "page_hosted_share": "0",
-      "page_owned": "5",
-      "page_uploaded": "5",
+      "page_owned": "7",
+      "page_uploaded": "7",
       "page_uploaded_from_crossposts": "0",
       "page_uploaded_from_shares": "0"
      }
     },
     "profile_visits": {
-     "value": 4,
+     "value": 7,
      "prior": 4,
-     "change_pct": 0.0
+     "change_pct": 75.0
     },
     "views_by_follower_status": {
      "breakdown": {
       "follower": 2,
-      "follower_share": "0.49%",
-      "non_follower": 407,
-      "non_follower_share": "99.51%"
+      "follower_share": "0.45%",
+      "non_follower": 438,
+      "non_follower_share": "99.55%"
      }
     },
     "published_content_by_type": {
-     "breakdown": {
-      "reel": 3
-     }
+     "value": null,
+     "prior": null,
+     "change_pct": null
     }
    },
    "recent_posts": [
     {
      "caption": "Cobain natto yang lengket banget! 😋 Part 1",
      "published_wib": "28 Dec 07:30",
-     "views": 99,
+     "views": 149,
      "viewers": "0",
      "engagements": "0",
-     "avg_watch": "8s",
-     "watch_time": "8m 33s",
+     "avg_watch": "7s",
+     "watch_time": "12m 11s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1851395579416222/"
     },
     {
      "caption": "Oseng domba Garut yang bikin nambah terus. 🐑 Kalau sepiring ini ditaruh di depan kalian — ",
      "published_wib": "27 Dec 12:15",
-     "views": 301,
+     "views": 303,
      "viewers": "284",
      "engagements": "0",
      "avg_watch": "7s",
@@ -3197,6 +3197,25 @@
   },
   {
    "ts": "2026-12-28T07:55:33.419298+07:00",
+   "tbq": {
+    "views_28d": 7905,
+    "followers": 12
+   },
+   "mukbangin": {
+    "views_28d": 1886,
+    "followers": 3
+   },
+   "wild-ember": {
+    "views_28d": 64,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 209,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-28T08:10:32.874896+07:00",
    "tbq": {
     "views_28d": 7905,
     "followers": 12
