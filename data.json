@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-29T01:43:54.877733+07:00",
- "updated_label": "29 Dec 2026 01:43 WIB",
+ "updated_at": "2026-12-29T01:55:35.839800+07:00",
+ "updated_label": "29 Dec 2026 01:55 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -201,9 +201,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 2,
-      "follower_share": "1.09%",
-      "non_follower": 182,
-      "non_follower_share": "98.91%"
+      "follower_share": "1.08%",
+      "non_follower": 183,
+      "non_follower_share": "98.92%"
      }
     },
     "published_content_by_type": {
@@ -475,14 +475,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 220,
+     "value": 226,
      "prior": 293,
-     "change_pct": -25.0
+     "change_pct": -23.0
     },
     "unique_viewers": {
-     "value": 206,
+     "value": 211,
      "prior": 278,
-     "change_pct": -26.0
+     "change_pct": -24.0
     },
     "engagement": {
      "value": 1,
@@ -528,7 +528,7 @@
      "breakdown": {
       "follower": 0,
       "follower_share": "0.00%",
-      "non_follower": 220,
+      "non_follower": 226,
       "non_follower_share": "100.00%"
      }
     },
@@ -4387,6 +4387,25 @@
   },
   {
    "ts": "2026-12-29T01:43:54.877733+07:00",
+   "tbq": {
+    "views_28d": 8116,
+    "followers": 14
+   },
+   "mukbangin": {
+    "views_28d": 2024,
+    "followers": 4
+   },
+   "wild-ember": {
+    "views_28d": 71,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 212,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-29T01:55:35.839800+07:00",
    "tbq": {
     "views_28d": 8116,
     "followers": 14
