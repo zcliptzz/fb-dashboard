@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-29T00:10:44.788322+07:00",
- "updated_label": "29 Dec 2026 00:10 WIB",
+ "updated_at": "2026-12-29T00:25:41.631044+07:00",
+ "updated_label": "29 Dec 2026 00:25 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -149,12 +149,12 @@
    },
    "last_1d": {
     "views": {
-     "value": 179,
+     "value": 182,
      "prior": 1645,
      "change_pct": -89.0
     },
     "unique_viewers": {
-     "value": 168,
+     "value": 170,
      "prior": 1368,
      "change_pct": -88.0
     },
@@ -201,9 +201,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 2,
-      "follower_share": "1.11%",
-      "non_follower": 178,
-      "non_follower_share": "98.89%"
+      "follower_share": "1.10%",
+      "non_follower": 180,
+      "non_follower_share": "98.90%"
      }
     },
     "published_content_by_type": {
@@ -253,7 +253,7 @@
      "viewers": "696",
      "engagements": "10",
      "avg_watch": "12s",
-     "watch_time": "2h 33m 56s",
+     "watch_time": "2h 33m 58s",
      "net_follows": "1",
      "url": "https://facebook.com/reel/1851395579416222/"
     },
@@ -475,14 +475,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 175,
+     "value": 179,
      "prior": 293,
-     "change_pct": -40.0
+     "change_pct": -39.0
     },
     "unique_viewers": {
-     "value": 160,
+     "value": 174,
      "prior": 278,
-     "change_pct": -42.0
+     "change_pct": -37.0
     },
     "engagement": {
      "value": 1,
@@ -528,7 +528,7 @@
      "breakdown": {
       "follower": 0,
       "follower_share": "0.00%",
-      "non_follower": 175,
+      "non_follower": 179,
       "non_follower_share": "100.00%"
      }
     },
@@ -872,7 +872,7 @@
      "caption": "Pressed chicken over open fire 🔥 Crispy skin, smoky flavor, and pure outdoor cooking satis",
      "published_wib": "28 Dec 19:30",
      "views": 210,
-     "viewers": "0",
+     "viewers": "198",
      "engagements": "2",
      "avg_watch": "10s",
      "watch_time": "36m 14s",
@@ -4273,6 +4273,25 @@
   },
   {
    "ts": "2026-12-29T00:10:44.788322+07:00",
+   "tbq": {
+    "views_28d": 8116,
+    "followers": 14
+   },
+   "mukbangin": {
+    "views_28d": 2024,
+    "followers": 4
+   },
+   "wild-ember": {
+    "views_28d": 71,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 212,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-29T00:25:41.631044+07:00",
    "tbq": {
     "views_28d": 8116,
     "followers": 14
