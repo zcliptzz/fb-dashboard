@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T21:40:38.275608+07:00",
- "updated_label": "28 Dec 2026 21:40 WIB",
+ "updated_at": "2026-12-28T21:55:41.563979+07:00",
+ "updated_label": "28 Dec 2026 21:55 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -154,9 +154,9 @@
      "change_pct": 36.0
     },
     "unique_viewers": {
-     "value": 958,
+     "value": 964,
      "prior": 709,
-     "change_pct": 35.0
+     "change_pct": 36.0
     },
     "engagement": {
      "value": 11,
@@ -201,9 +201,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 7,
-      "follower_share": "0.61%",
-      "non_follower": 1146,
-      "non_follower_share": "99.39%"
+      "follower_share": "0.60%",
+      "non_follower": 1151,
+      "non_follower_share": "99.40%"
      }
     },
     "published_content_by_type": {
@@ -229,7 +229,7 @@
      "caption": "Mukbang bareng Aldo, porsinya nggak main-main! 😋 Part 1. Kalau kalian, sanggup habisin sep",
      "published_wib": "28 Dec 12:15",
      "views": 9,
-     "viewers": "8",
+     "viewers": "9",
      "engagements": "0",
      "avg_watch": "17s",
      "watch_time": "2m 36s",
@@ -250,11 +250,11 @@
     {
      "caption": "Cobain natto yang lengket banget! 😋 Part 1",
      "published_wib": "28 Dec 07:30",
-     "views": 755,
-     "viewers": "690",
+     "views": 757,
+     "viewers": "640",
      "engagements": "10",
      "avg_watch": "12s",
-     "watch_time": "2h 30m 28s",
+     "watch_time": "2h 31m 38s",
      "net_follows": "1",
      "url": "https://facebook.com/reel/1851395579416222/"
     },
@@ -476,12 +476,12 @@
    },
    "last_1d": {
     "views": {
-     "value": 199,
+     "value": 205,
      "prior": 579,
-     "change_pct": -66.0
+     "change_pct": -65.0
     },
     "unique_viewers": {
-     "value": 186,
+     "value": 188,
      "prior": 535,
      "change_pct": -65.0
     },
@@ -528,9 +528,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 1,
-      "follower_share": "0.51%",
-      "non_follower": 197,
-      "non_follower_share": "99.49%"
+      "follower_share": "0.50%",
+      "non_follower": 198,
+      "non_follower_share": "99.50%"
      }
     },
     "published_content_by_type": {
@@ -545,11 +545,11 @@
     {
      "caption": "Mukbangin S5 Recut — Episode 1 Momen makannya bikin ikut lapar! Tonton sampai habis ya Kre",
      "published_wib": "28 Dec 19:15",
-     "views": 0,
+     "views": 19,
      "viewers": "0",
      "engagements": "0",
-     "avg_watch": "0s",
-     "watch_time": "0s",
+     "avg_watch": "2s",
+     "watch_time": "2s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1494642072833654/"
     },
@@ -567,11 +567,11 @@
     {
      "caption": "Ep3: Owner gurame cobek ini kesal karena viral, tapi paket 60rb-nya bikin penasaran!",
      "published_wib": "28 Dec 12:15",
-     "views": 163,
+     "views": 165,
      "viewers": "158",
      "engagements": "1",
      "avg_watch": "6s",
-     "watch_time": "18m 9s",
+     "watch_time": "18m 19s",
      "net_follows": "1",
      "url": "https://facebook.com/reel/1711756433656582/"
     },
@@ -806,19 +806,19 @@
    },
    "last_1d": {
     "views": {
-     "value": 23,
+     "value": 27,
      "prior": 19,
-     "change_pct": 21.0
+     "change_pct": 42.0
     },
     "unique_viewers": {
-     "value": 7,
+     "value": 9,
      "prior": 4,
-     "change_pct": 75.0
+     "change_pct": 125.0
     },
     "engagement": {
-     "value": 4,
+     "value": 3,
      "prior": 1,
-     "change_pct": 300.0
+     "change_pct": 200.0
     },
     "engagement_including_clicks": {
      "value": 5,
@@ -858,9 +858,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 9,
-      "follower_share": "39.13%",
-      "non_follower": 14,
-      "non_follower_share": "60.87%"
+      "follower_share": "33.33%",
+      "non_follower": 18,
+      "non_follower_share": "66.67%"
      }
     },
     "published_content_by_type": {
@@ -873,18 +873,18 @@
     {
      "caption": "Pressed chicken over open fire 🔥 Crispy skin, smoky flavor, and pure outdoor cooking satis",
      "published_wib": "28 Dec 19:30",
-     "views": 70,
-     "viewers": "2",
-     "engagements": "1",
-     "avg_watch": "9s",
-     "watch_time": "49s",
+     "views": 205,
+     "viewers": "0",
+     "engagements": "0",
+     "avg_watch": "7s",
+     "watch_time": "1m 7s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1882408183108177/"
     },
     {
      "caption": "Garlic butter melting over steaks searing on a hot stone in the forest — no kitchen, no sh",
      "published_wib": "27 Dec 19:30",
-     "views": 4,
+     "views": 5,
      "viewers": "3",
      "engagements": "2",
      "avg_watch": "17s",
@@ -4182,6 +4182,25 @@
   },
   {
    "ts": "2026-12-28T21:40:38.275608+07:00",
+   "tbq": {
+    "views_28d": 8116,
+    "followers": 14
+   },
+   "mukbangin": {
+    "views_28d": 2024,
+    "followers": 4
+   },
+   "wild-ember": {
+    "views_28d": 71,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 212,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-28T21:55:41.563979+07:00",
    "tbq": {
     "views_28d": 8116,
     "followers": 14
