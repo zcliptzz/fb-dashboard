@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T07:40:36.044133+07:00",
- "updated_label": "28 Dec 2026 07:40 WIB",
+ "updated_at": "2026-12-28T07:55:33.419298+07:00",
+ "updated_label": "28 Dec 2026 07:55 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -154,9 +154,9 @@
      "change_pct": -60.0
     },
     "unique_viewers": {
-     "value": 221,
+     "value": 238,
      "prior": 709,
-     "change_pct": -69.0
+     "change_pct": -66.0
     },
     "engagement": {
      "value": 1,
@@ -179,9 +179,9 @@
      "change_pct": null
     },
     "published_content": {
-     "value": 0,
+     "value": 3,
      "prior": 24,
-     "change_pct": -100.0
+     "change_pct": -88.0
     },
     "one_minute_video_views": {
      "breakdown": {
@@ -201,26 +201,26 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 2,
-      "follower_share": "0.59%",
-      "non_follower": 339,
-      "non_follower_share": "99.41%"
+      "follower_share": "0.49%",
+      "non_follower": 407,
+      "non_follower_share": "99.51%"
      }
     },
     "published_content_by_type": {
-     "value": null,
-     "prior": null,
-     "change_pct": null
+     "breakdown": {
+      "reel": 3
+     }
     }
    },
    "recent_posts": [
     {
      "caption": "Cobain natto yang lengket banget! 😋 Part 1",
      "published_wib": "28 Dec 07:30",
-     "views": 57,
+     "views": 99,
      "viewers": "0",
      "engagements": "0",
-     "avg_watch": "0s",
-     "watch_time": "0s",
+     "avg_watch": "8s",
+     "watch_time": "8m 33s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1851395579416222/"
     },
@@ -3178,6 +3178,25 @@
   },
   {
    "ts": "2026-12-28T07:40:36.044133+07:00",
+   "tbq": {
+    "views_28d": 7905,
+    "followers": 12
+   },
+   "mukbangin": {
+    "views_28d": 1886,
+    "followers": 3
+   },
+   "wild-ember": {
+    "views_28d": 64,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 209,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-28T07:55:33.419298+07:00",
    "tbq": {
     "views_28d": 7905,
     "followers": 12
