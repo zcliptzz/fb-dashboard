@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T17:56:16.483792+07:00",
- "updated_label": "28 Dec 2026 17:56 WIB",
+ "updated_at": "2026-12-28T18:10:40.830976+07:00",
+ "updated_label": "28 Dec 2026 18:10 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -149,9 +149,9 @@
    },
    "last_1d": {
     "views": {
-     "value": 1085,
+     "value": 1094,
      "prior": 851,
-     "change_pct": 27.0
+     "change_pct": 29.0
     },
     "unique_viewers": {
      "value": 900,
@@ -202,7 +202,7 @@
      "breakdown": {
       "follower": 7,
       "follower_share": "0.64%",
-      "non_follower": 1080,
+      "non_follower": 1087,
       "non_follower_share": "99.36%"
      }
     },
@@ -217,8 +217,8 @@
     {
      "caption": "Dua mangkuk seafood segede ini di satu meja 🦀 Kalian mulai dari kepiting atau lobsternya d",
      "published_wib": "28 Dec 16:44",
-     "views": 0,
-     "viewers": "0",
+     "views": 1,
+     "viewers": "1",
      "engagements": "0",
      "avg_watch": null,
      "watch_time": null,
@@ -240,7 +240,7 @@
      "caption": "🍜 Mukbang Tokpoki Pedas Nagih! Tokpokinya kenyal, sausnya pedas manis, sekali suap langsun",
      "published_wib": "28 Dec 10:00",
      "views": 30,
-     "viewers": "30",
+     "viewers": "29",
      "engagements": "0",
      "avg_watch": "3s",
      "watch_time": "1m 35s",
@@ -250,11 +250,11 @@
     {
      "caption": "Cobain natto yang lengket banget! 😋 Part 1",
      "published_wib": "28 Dec 07:30",
-     "views": 695,
-     "viewers": "638",
+     "views": 700,
+     "viewers": "640",
      "engagements": "10",
-     "avg_watch": "13s",
-     "watch_time": "2h 20m 41s",
+     "avg_watch": "12s",
+     "watch_time": "2h 21m 4s",
      "net_follows": "1",
      "url": "https://facebook.com/reel/1851395579416222/"
     },
@@ -476,14 +476,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 196,
+     "value": 197,
      "prior": 579,
      "change_pct": -66.0
     },
     "unique_viewers": {
-     "value": 184,
+     "value": 185,
      "prior": 535,
-     "change_pct": -66.0
+     "change_pct": -65.0
     },
     "engagement": {
      "value": 1,
@@ -529,7 +529,7 @@
      "breakdown": {
       "follower": 1,
       "follower_share": "0.51%",
-      "non_follower": 195,
+      "non_follower": 196,
       "non_follower_share": "99.49%"
      }
     },
@@ -3924,6 +3924,25 @@
   },
   {
    "ts": "2026-12-28T17:56:16.483792+07:00",
+   "tbq": {
+    "views_28d": 8116,
+    "followers": 14
+   },
+   "mukbangin": {
+    "views_28d": 1886,
+    "followers": 4
+   },
+   "wild-ember": {
+    "views_28d": 71,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 212,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-28T18:10:40.830976+07:00",
    "tbq": {
     "views_28d": 8116,
     "followers": 14
