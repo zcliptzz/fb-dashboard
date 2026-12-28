@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T09:55:36.685699+07:00",
- "updated_label": "28 Dec 2026 09:55 WIB",
+ "updated_at": "2026-12-28T10:10:36.619691+07:00",
+ "updated_label": "28 Dec 2026 10:10 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -149,12 +149,12 @@
    },
    "last_1d": {
     "views": {
-     "value": 604,
+     "value": 605,
      "prior": 851,
      "change_pct": -29.0
     },
     "unique_viewers": {
-     "value": 445,
+     "value": 449,
      "prior": 709,
      "change_pct": -37.0
     },
@@ -214,13 +214,24 @@
    },
    "recent_posts": [
     {
+     "caption": "🍜 Mukbang Tokpoki Pedas Nagih! Tokpokinya kenyal, sausnya pedas manis, sekali suap langsun",
+     "published_wib": "28 Dec 10:00",
+     "views": 0,
+     "viewers": "0",
+     "engagements": "0",
+     "avg_watch": "0s",
+     "watch_time": "0s",
+     "net_follows": "0",
+     "url": "https://facebook.com/reel/1713638737224355/"
+    },
+    {
      "caption": "Cobain natto yang lengket banget! 😋 Part 1",
      "published_wib": "28 Dec 07:30",
-     "views": 259,
-     "viewers": "235",
+     "views": 263,
+     "viewers": "141",
      "engagements": "2",
      "avg_watch": "11s",
-     "watch_time": "45m 3s",
+     "watch_time": "45m 5s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1851395579416222/"
     },
@@ -228,7 +239,7 @@
      "caption": "Oseng domba Garut yang bikin nambah terus. 🐑 Kalau sepiring ini ditaruh di depan kalian — ",
      "published_wib": "27 Dec 12:15",
      "views": 304,
-     "viewers": "285",
+     "viewers": "286",
      "engagements": "0",
      "avg_watch": "7s",
      "watch_time": "35m 6s",
@@ -311,17 +322,6 @@
      "watch_time": null,
      "net_follows": "0",
      "url": "https://facebook.com/61596695504358/posts/pfbid0bJq6cvVUfEs7Upjcpn15gTPj9ZLB1WKpt63hJxoABNEL54FXnrhZejqqUVbuMkeEl/"
-    },
-    {
-     "caption": "Cuanki komplit: bakso, tahu, sampai ceker 🍜 Yang kalian cari duluan apanya? Tulis di komen",
-     "published_wib": "25 Dec 14:26",
-     "views": 2,
-     "viewers": "1",
-     "engagements": "0",
-     "avg_watch": null,
-     "watch_time": null,
-     "net_follows": "0",
-     "url": "https://facebook.com/61596695504358/posts/pfbid02EDZpMcoiZZQRci1kT7LDmmDZ35jnCj8oyLoCfXT5G8WSDZTSoLr6s6cMpAGNioKRl/"
     }
    ],
    "status": "ok",
@@ -3349,6 +3349,25 @@
   },
   {
    "ts": "2026-12-28T09:55:36.685699+07:00",
+   "tbq": {
+    "views_28d": 7905,
+    "followers": 12
+   },
+   "mukbangin": {
+    "views_28d": 1886,
+    "followers": 3
+   },
+   "wild-ember": {
+    "views_28d": 64,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 209,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-28T10:10:36.619691+07:00",
    "tbq": {
     "views_28d": 7905,
     "followers": 12
