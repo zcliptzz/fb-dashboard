@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T20:54:39.798173+07:00",
- "updated_label": "28 Dec 2026 20:54 WIB",
+ "updated_at": "2026-12-28T20:59:14.089354+07:00",
+ "updated_label": "28 Dec 2026 20:59 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -250,7 +250,7 @@
     {
      "caption": "Cobain natto yang lengket banget! 😋 Part 1",
      "published_wib": "28 Dec 07:30",
-     "views": 743,
+     "views": 744,
      "viewers": "640",
      "engagements": "10",
      "avg_watch": "12s",
@@ -4106,6 +4106,25 @@
   },
   {
    "ts": "2026-12-28T20:54:39.798173+07:00",
+   "tbq": {
+    "views_28d": 8116,
+    "followers": 14
+   },
+   "mukbangin": {
+    "views_28d": 2024,
+    "followers": 4
+   },
+   "wild-ember": {
+    "views_28d": 71,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 212,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-28T20:59:14.089354+07:00",
    "tbq": {
     "views_28d": 8116,
     "followers": 14
