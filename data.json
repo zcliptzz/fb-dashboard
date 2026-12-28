@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T12:40:40.884130+07:00",
- "updated_label": "28 Dec 2026 12:40 WIB",
+ "updated_at": "2026-12-28T12:55:46.982867+07:00",
+ "updated_label": "28 Dec 2026 12:55 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -154,14 +154,14 @@
      "change_pct": -17.0
     },
     "unique_viewers": {
-     "value": 533,
+     "value": 546,
      "prior": 709,
-     "change_pct": -25.0
+     "change_pct": -23.0
     },
     "engagement": {
-     "value": 5,
+     "value": 3,
      "prior": 11,
-     "change_pct": -55.0
+     "change_pct": -73.0
     },
     "engagement_including_clicks": {
      "value": 18,
@@ -202,13 +202,13 @@
      "breakdown": {
       "follower": 4,
       "follower_share": "0.57%",
-      "non_follower": 700,
+      "non_follower": 703,
       "non_follower_share": "99.43%"
      }
     },
     "published_content_by_type": {
      "breakdown": {
-      "reel": 6
+      "reel": 9
      }
     }
    },
@@ -216,7 +216,7 @@
     {
      "caption": "Mukbang bareng Aldo, porsinya nggak main-main! 😋 Part 1. Kalau kalian, sanggup habisin sep",
      "published_wib": "28 Dec 12:15",
-     "views": 4,
+     "views": 5,
      "viewers": "0",
      "engagements": "0",
      "avg_watch": "0s",
@@ -227,22 +227,22 @@
     {
      "caption": "🍜 Mukbang Tokpoki Pedas Nagih! Tokpokinya kenyal, sausnya pedas manis, sekali suap langsun",
      "published_wib": "28 Dec 10:00",
-     "views": 24,
-     "viewers": "12",
+     "views": 26,
+     "viewers": "20",
      "engagements": "0",
      "avg_watch": "2s",
-     "watch_time": "50s",
+     "watch_time": "53s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1713638737224355/"
     },
     {
      "caption": "Cobain natto yang lengket banget! 😋 Part 1",
      "published_wib": "28 Dec 07:30",
-     "views": 337,
-     "viewers": "288",
-     "engagements": "4",
+     "views": 345,
+     "viewers": "258",
+     "engagements": "2",
      "avg_watch": "12s",
-     "watch_time": "1h 3m 48s",
+     "watch_time": "1h 3m 52s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1851395579416222/"
     },
@@ -316,7 +316,7 @@
      "caption": "Kaki domba diasap 2 jam, karinya medok banget 🍖 Kuahnya dituang semua atau dicicil? Tulis ",
      "published_wib": "25 Dec 14:27",
      "views": 185,
-     "viewers": "112",
+     "viewers": "111",
      "engagements": "3",
      "avg_watch": null,
      "watch_time": null,
@@ -480,7 +480,7 @@
      "change_pct": -94.0
     },
     "unique_viewers": {
-     "value": 27,
+     "value": 28,
      "prior": 535,
      "change_pct": -95.0
     },
@@ -528,13 +528,13 @@
      "breakdown": {
       "follower": 0,
       "follower_share": "0.00%",
-      "non_follower": 33,
+      "non_follower": 34,
       "non_follower_share": "100.00%"
      }
     },
     "published_content_by_type": {
      "breakdown": {
-      "reel": 3,
+      "reel": 4,
       "story": 1
      }
     }
@@ -3559,6 +3559,25 @@
   },
   {
    "ts": "2026-12-28T12:40:40.884130+07:00",
+   "tbq": {
+    "views_28d": 7905,
+    "followers": 12
+   },
+   "mukbangin": {
+    "views_28d": 1886,
+    "followers": 3
+   },
+   "wild-ember": {
+    "views_28d": 64,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 209,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-28T12:55:46.982867+07:00",
    "tbq": {
     "views_28d": 7905,
     "followers": 12
