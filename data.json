@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T18:10:40.830976+07:00",
- "updated_label": "28 Dec 2026 18:10 WIB",
+ "updated_at": "2026-12-28T18:25:36.214391+07:00",
+ "updated_label": "28 Dec 2026 18:25 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -149,12 +149,12 @@
    },
    "last_1d": {
     "views": {
-     "value": 1094,
+     "value": 1100,
      "prior": 851,
      "change_pct": 29.0
     },
     "unique_viewers": {
-     "value": 900,
+     "value": 903,
      "prior": 709,
      "change_pct": 27.0
     },
@@ -202,7 +202,7 @@
      "breakdown": {
       "follower": 7,
       "follower_share": "0.64%",
-      "non_follower": 1087,
+      "non_follower": 1093,
       "non_follower_share": "99.36%"
      }
     },
@@ -228,7 +228,7 @@
     {
      "caption": "Mukbang bareng Aldo, porsinya nggak main-main! 😋 Part 1. Kalau kalian, sanggup habisin sep",
      "published_wib": "28 Dec 12:15",
-     "views": 7,
+     "views": 8,
      "viewers": "7",
      "engagements": "0",
      "avg_watch": "21s",
@@ -240,7 +240,7 @@
      "caption": "🍜 Mukbang Tokpoki Pedas Nagih! Tokpokinya kenyal, sausnya pedas manis, sekali suap langsun",
      "published_wib": "28 Dec 10:00",
      "views": 30,
-     "viewers": "29",
+     "viewers": "30",
      "engagements": "0",
      "avg_watch": "3s",
      "watch_time": "1m 35s",
@@ -250,11 +250,11 @@
     {
      "caption": "Cobain natto yang lengket banget! 😋 Part 1",
      "published_wib": "28 Dec 07:30",
-     "views": 700,
-     "viewers": "640",
+     "views": 701,
+     "viewers": "628",
      "engagements": "10",
      "avg_watch": "12s",
-     "watch_time": "2h 21m 4s",
+     "watch_time": "2h 22m 26s",
      "net_follows": "1",
      "url": "https://facebook.com/reel/1851395579416222/"
     },
@@ -284,7 +284,7 @@
      "caption": "Ayam goreng lengket itu menu andalan, tapi yang kukus malah keluar jadi juara. 🍗 Kalau kal",
      "published_wib": "27 Dec 07:30",
      "views": 206,
-     "viewers": "194",
+     "viewers": "195",
      "engagements": "1",
      "avg_watch": "7s",
      "watch_time": "23m 30s",
@@ -3943,6 +3943,25 @@
   },
   {
    "ts": "2026-12-28T18:10:40.830976+07:00",
+   "tbq": {
+    "views_28d": 8116,
+    "followers": 14
+   },
+   "mukbangin": {
+    "views_28d": 1886,
+    "followers": 4
+   },
+   "wild-ember": {
+    "views_28d": 71,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 212,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-28T18:25:36.214391+07:00",
    "tbq": {
     "views_28d": 8116,
     "followers": 14
