@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T19:40:35.762171+07:00",
- "updated_label": "28 Dec 2026 19:40 WIB",
+ "updated_at": "2026-12-28T19:55:27.883321+07:00",
+ "updated_label": "28 Dec 2026 19:55 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -149,14 +149,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 1119,
+     "value": 1122,
      "prior": 851,
-     "change_pct": 31.0
+     "change_pct": 32.0
     },
     "unique_viewers": {
-     "value": 923,
+     "value": 928,
      "prior": 709,
-     "change_pct": 30.0
+     "change_pct": 31.0
     },
     "engagement": {
      "value": 11,
@@ -201,9 +201,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 7,
-      "follower_share": "0.63%",
-      "non_follower": 1112,
-      "non_follower_share": "99.37%"
+      "follower_share": "0.62%",
+      "non_follower": 1120,
+      "non_follower_share": "99.38%"
      }
     },
     "published_content_by_type": {
@@ -250,11 +250,11 @@
     {
      "caption": "Cobain natto yang lengket banget! 😋 Part 1",
      "published_wib": "28 Dec 07:30",
-     "views": 721,
-     "viewers": "628",
+     "views": 730,
+     "viewers": "640",
      "engagements": "10",
      "avg_watch": "12s",
-     "watch_time": "2h 26m 49s",
+     "watch_time": "2h 27m 3s",
      "net_follows": "1",
      "url": "https://facebook.com/reel/1851395579416222/"
     },
@@ -650,7 +650,7 @@
      "avg_watch": null,
      "watch_time": null,
      "net_follows": "0",
-     "url": "https://facebook.com/61597003921606/posts/pfbid0wyJTWzxEb9qbELdsA81FV9tz68rSogdthuXgGZ1cBtfPdm1enysWfjR5VWWuoQpBl/"
+     "url": "https://facebook.com/61597003921606/posts/pfbid031pkAhft4SYZnweh2W3swqrBZgXzcis5GCTpP9qgvKorW1Ms34BbY23zg1CpKGQQTl/"
     }
    ],
    "status": "ok",
@@ -4068,6 +4068,25 @@
   },
   {
    "ts": "2026-12-28T19:40:35.762171+07:00",
+   "tbq": {
+    "views_28d": 8116,
+    "followers": 14
+   },
+   "mukbangin": {
+    "views_28d": 2024,
+    "followers": 4
+   },
+   "wild-ember": {
+    "views_28d": 71,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 212,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-28T19:55:27.883321+07:00",
    "tbq": {
     "views_28d": 8116,
     "followers": 14
