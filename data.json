@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T18:40:47.806233+07:00",
- "updated_label": "28 Dec 2026 18:40 WIB",
+ "updated_at": "2026-12-28T18:55:41.637338+07:00",
+ "updated_label": "28 Dec 2026 18:55 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -149,14 +149,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 1102,
+     "value": 1103,
      "prior": 851,
-     "change_pct": 29.0
+     "change_pct": 30.0
     },
     "unique_viewers": {
-     "value": 907,
+     "value": 912,
      "prior": 709,
-     "change_pct": 28.0
+     "change_pct": 29.0
     },
     "engagement": {
      "value": 11,
@@ -202,7 +202,7 @@
      "breakdown": {
       "follower": 7,
       "follower_share": "0.63%",
-      "non_follower": 1096,
+      "non_follower": 1100,
       "non_follower_share": "99.37%"
      }
     },
@@ -240,7 +240,7 @@
      "caption": "🍜 Mukbang Tokpoki Pedas Nagih! Tokpokinya kenyal, sausnya pedas manis, sekali suap langsun",
      "published_wib": "28 Dec 10:00",
      "views": 30,
-     "viewers": "29",
+     "viewers": "30",
      "engagements": "0",
      "avg_watch": "3s",
      "watch_time": "1m 35s",
@@ -250,8 +250,8 @@
     {
      "caption": "Cobain natto yang lengket banget! 😋 Part 1",
      "published_wib": "28 Dec 07:30",
-     "views": 705,
-     "viewers": "640",
+     "views": 708,
+     "viewers": "649",
      "engagements": "10",
      "avg_watch": "12s",
      "watch_time": "2h 22m 31s",
@@ -284,7 +284,7 @@
      "caption": "Ayam goreng lengket itu menu andalan, tapi yang kukus malah keluar jadi juara. 🍗 Kalau kal",
      "published_wib": "27 Dec 07:30",
      "views": 206,
-     "viewers": "194",
+     "viewers": "195",
      "engagements": "1",
      "avg_watch": "7s",
      "watch_time": "23m 30s",
@@ -3981,6 +3981,25 @@
   },
   {
    "ts": "2026-12-28T18:40:47.806233+07:00",
+   "tbq": {
+    "views_28d": 8116,
+    "followers": 14
+   },
+   "mukbangin": {
+    "views_28d": 2024,
+    "followers": 4
+   },
+   "wild-ember": {
+    "views_28d": 71,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 212,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-28T18:55:41.637338+07:00",
    "tbq": {
     "views_28d": 8116,
     "followers": 14
