@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T17:11:09.721733+07:00",
- "updated_label": "28 Dec 2026 17:11 WIB",
+ "updated_at": "2026-12-28T17:30:03.004546+07:00",
+ "updated_label": "28 Dec 2026 17:30 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -149,19 +149,19 @@
    },
    "last_1d": {
     "views": {
-     "value": 1067,
+     "value": 1076,
      "prior": 851,
-     "change_pct": 25.0
+     "change_pct": 26.0
     },
     "unique_viewers": {
-     "value": 876,
+     "value": 889,
      "prior": 709,
-     "change_pct": 24.0
+     "change_pct": 25.0
     },
     "engagement": {
-     "value": 7,
+     "value": 11,
      "prior": 11,
-     "change_pct": -36.0
+     "change_pct": 0.0
     },
     "engagement_including_clicks": {
      "value": 24,
@@ -202,12 +202,13 @@
      "breakdown": {
       "follower": 6,
       "follower_share": "0.56%",
-      "non_follower": 1061,
+      "non_follower": 1070,
       "non_follower_share": "99.44%"
      }
     },
     "published_content_by_type": {
      "breakdown": {
+      "photo": 1,
       "reel": 9
      }
     }
@@ -228,7 +229,7 @@
      "caption": "Mukbang bareng Aldo, porsinya nggak main-main! 😋 Part 1. Kalau kalian, sanggup habisin sep",
      "published_wib": "28 Dec 12:15",
      "views": 7,
-     "viewers": "6",
+     "viewers": "7",
      "engagements": "0",
      "avg_watch": "21s",
      "watch_time": "2m 31s",
@@ -239,7 +240,7 @@
      "caption": "🍜 Mukbang Tokpoki Pedas Nagih! Tokpokinya kenyal, sausnya pedas manis, sekali suap langsun",
      "published_wib": "28 Dec 10:00",
      "views": 30,
-     "viewers": "28",
+     "viewers": "30",
      "engagements": "0",
      "avg_watch": "3s",
      "watch_time": "1m 35s",
@@ -249,11 +250,11 @@
     {
      "caption": "Cobain natto yang lengket banget! 😋 Part 1",
      "published_wib": "28 Dec 07:30",
-     "views": 679,
-     "viewers": "411",
-     "engagements": "6",
-     "avg_watch": "13s",
-     "watch_time": "2h 17m 51s",
+     "views": 686,
+     "viewers": "628",
+     "engagements": "10",
+     "avg_watch": "12s",
+     "watch_time": "2h 18m 30s",
      "net_follows": "1",
      "url": "https://facebook.com/reel/1851395579416222/"
     },
@@ -282,11 +283,11 @@
     {
      "caption": "Ayam goreng lengket itu menu andalan, tapi yang kukus malah keluar jadi juara. 🍗 Kalau kal",
      "published_wib": "27 Dec 07:30",
-     "views": 205,
+     "views": 206,
      "viewers": "194",
      "engagements": "1",
      "avg_watch": "7s",
-     "watch_time": "23m 27s",
+     "watch_time": "23m 30s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/3667378276774256/"
     },
@@ -475,12 +476,12 @@
    },
    "last_1d": {
     "views": {
-     "value": 195,
+     "value": 196,
      "prior": 579,
      "change_pct": -66.0
     },
     "unique_viewers": {
-     "value": 183,
+     "value": 184,
      "prior": 535,
      "change_pct": -66.0
     },
@@ -528,7 +529,7 @@
      "breakdown": {
       "follower": 1,
       "follower_share": "0.51%",
-      "non_follower": 194,
+      "non_follower": 195,
       "non_follower_share": "99.49%"
      }
     },
@@ -3866,6 +3867,25 @@
   },
   {
    "ts": "2026-12-28T17:11:09.721733+07:00",
+   "tbq": {
+    "views_28d": 8116,
+    "followers": 14
+   },
+   "mukbangin": {
+    "views_28d": 1886,
+    "followers": 4
+   },
+   "wild-ember": {
+    "views_28d": 71,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 212,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-28T17:30:03.004546+07:00",
    "tbq": {
     "views_28d": 8116,
     "followers": 14
