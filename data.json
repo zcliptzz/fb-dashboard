@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T20:59:14.089354+07:00",
- "updated_label": "28 Dec 2026 20:59 WIB",
+ "updated_at": "2026-12-28T21:10:39.334937+07:00",
+ "updated_label": "28 Dec 2026 21:10 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -149,12 +149,12 @@
    },
    "last_1d": {
     "views": {
-     "value": 1144,
+     "value": 1147,
      "prior": 851,
-     "change_pct": 34.0
+     "change_pct": 35.0
     },
     "unique_viewers": {
-     "value": 950,
+     "value": 953,
      "prior": 709,
      "change_pct": 34.0
     },
@@ -202,7 +202,7 @@
      "breakdown": {
       "follower": 7,
       "follower_share": "0.61%",
-      "non_follower": 1137,
+      "non_follower": 1139,
       "non_follower_share": "99.39%"
      }
     },
@@ -229,10 +229,10 @@
      "caption": "Mukbang bareng Aldo, porsinya nggak main-main! 😋 Part 1. Kalau kalian, sanggup habisin sep",
      "published_wib": "28 Dec 12:15",
      "views": 9,
-     "viewers": "7",
+     "viewers": "8",
      "engagements": "0",
-     "avg_watch": "19s",
-     "watch_time": "2m 32s",
+     "avg_watch": "17s",
+     "watch_time": "2m 36s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/2184722652135146/"
     },
@@ -250,11 +250,11 @@
     {
      "caption": "Cobain natto yang lengket banget! 😋 Part 1",
      "published_wib": "28 Dec 07:30",
-     "views": 744,
-     "viewers": "640",
+     "views": 747,
+     "viewers": "687",
      "engagements": "10",
      "avg_watch": "12s",
-     "watch_time": "2h 29m 13s",
+     "watch_time": "2h 29m 22s",
      "net_follows": "1",
      "url": "https://facebook.com/reel/1851395579416222/"
     },
@@ -476,7 +476,7 @@
    },
    "last_1d": {
     "views": {
-     "value": 197,
+     "value": 198,
      "prior": 579,
      "change_pct": -66.0
     },
@@ -529,7 +529,7 @@
      "breakdown": {
       "follower": 1,
       "follower_share": "0.51%",
-      "non_follower": 196,
+      "non_follower": 197,
       "non_follower_share": "99.49%"
      }
     },
@@ -816,14 +816,14 @@
      "change_pct": 50.0
     },
     "engagement": {
-     "value": 3,
+     "value": 4,
      "prior": 1,
-     "change_pct": 200.0
+     "change_pct": 300.0
     },
     "engagement_including_clicks": {
-     "value": 3,
+     "value": 5,
      "prior": 1,
-     "change_pct": 200.0
+     "change_pct": 400.0
     },
     "new_followers": {
      "value": 0,
@@ -851,7 +851,7 @@
      }
     },
     "profile_visits": {
-     "value": 5,
+     "value": 8,
      "prior": 0,
      "change_pct": null
     },
@@ -873,9 +873,9 @@
     {
      "caption": "Pressed chicken over open fire 🔥 Crispy skin, smoky flavor, and pure outdoor cooking satis",
      "published_wib": "28 Dec 19:30",
-     "views": 4,
+     "views": 5,
      "viewers": "0",
-     "engagements": "0",
+     "engagements": "1",
      "avg_watch": "0s",
      "watch_time": "0s",
      "net_follows": "0",
@@ -4125,6 +4125,25 @@
   },
   {
    "ts": "2026-12-28T20:59:14.089354+07:00",
+   "tbq": {
+    "views_28d": 8116,
+    "followers": 14
+   },
+   "mukbangin": {
+    "views_28d": 2024,
+    "followers": 4
+   },
+   "wild-ember": {
+    "views_28d": 71,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 212,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-28T21:10:39.334937+07:00",
    "tbq": {
     "views_28d": 8116,
     "followers": 14
