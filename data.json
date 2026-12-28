@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T14:10:47.482853+07:00",
- "updated_label": "28 Dec 2026 14:10 WIB",
+ "updated_at": "2026-12-28T14:25:45.176914+07:00",
+ "updated_label": "28 Dec 2026 14:25 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -154,9 +154,9 @@
      "change_pct": -1.0
     },
     "unique_viewers": {
-     "value": 640,
+     "value": 674,
      "prior": 709,
-     "change_pct": -10.0
+     "change_pct": -5.0
     },
     "engagement": {
      "value": 7,
@@ -201,9 +201,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 5,
-      "follower_share": "0.60%",
-      "non_follower": 835,
-      "non_follower_share": "99.40%"
+      "follower_share": "0.58%",
+      "non_follower": 860,
+      "non_follower_share": "99.42%"
      }
     },
     "published_content_by_type": {
@@ -217,7 +217,7 @@
      "caption": "Mukbang bareng Aldo, porsinya nggak main-main! 😋 Part 1. Kalau kalian, sanggup habisin sep",
      "published_wib": "28 Dec 12:15",
      "views": 6,
-     "viewers": "6",
+     "viewers": "0",
      "engagements": "0",
      "avg_watch": "24s",
      "watch_time": "2m 29s",
@@ -228,7 +228,7 @@
      "caption": "🍜 Mukbang Tokpoki Pedas Nagih! Tokpokinya kenyal, sausnya pedas manis, sekali suap langsun",
      "published_wib": "28 Dec 10:00",
      "views": 28,
-     "viewers": "28",
+     "viewers": "12",
      "engagements": "0",
      "avg_watch": "3s",
      "watch_time": "1m 33s",
@@ -238,8 +238,8 @@
     {
      "caption": "Cobain natto yang lengket banget! 😋 Part 1",
      "published_wib": "28 Dec 07:30",
-     "views": 483,
-     "viewers": "411",
+     "views": 525,
+     "viewers": "376",
      "engagements": "6",
      "avg_watch": "11s",
      "watch_time": "1h 26m 9s",
@@ -3673,6 +3673,25 @@
   },
   {
    "ts": "2026-12-28T14:10:47.482853+07:00",
+   "tbq": {
+    "views_28d": 7905,
+    "followers": 13
+   },
+   "mukbangin": {
+    "views_28d": 1886,
+    "followers": 3
+   },
+   "wild-ember": {
+    "views_28d": 64,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 209,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-28T14:25:45.176914+07:00",
    "tbq": {
     "views_28d": 7905,
     "followers": 13
