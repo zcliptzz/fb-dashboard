@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-29T00:55:36.953310+07:00",
- "updated_label": "29 Dec 2026 00:55 WIB",
+ "updated_at": "2026-12-29T01:10:47.257590+07:00",
+ "updated_label": "29 Dec 2026 01:10 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -149,7 +149,7 @@
    },
    "last_1d": {
     "views": {
-     "value": 182,
+     "value": 183,
      "prior": 1645,
      "change_pct": -89.0
     },
@@ -249,11 +249,11 @@
     {
      "caption": "Cobain natto yang lengket banget! 😋 Part 1",
      "published_wib": "28 Dec 07:30",
-     "views": 769,
-     "viewers": "690",
+     "views": 770,
+     "viewers": "709",
      "engagements": "10",
      "avg_watch": "12s",
-     "watch_time": "2h 33m 58s",
+     "watch_time": "2h 34m 29s",
      "net_follows": "1",
      "url": "https://facebook.com/reel/1851395579416222/"
     },
@@ -475,14 +475,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 195,
+     "value": 203,
      "prior": 293,
-     "change_pct": -33.0
+     "change_pct": -31.0
     },
     "unique_viewers": {
-     "value": 182,
+     "value": 187,
      "prior": 278,
-     "change_pct": -35.0
+     "change_pct": -33.0
     },
     "engagement": {
      "value": 1,
@@ -513,8 +513,8 @@
      "breakdown": {
       "page_hosted_crosspost": "0",
       "page_hosted_share": "0",
-      "page_owned": "6",
-      "page_uploaded": "6",
+      "page_owned": "7",
+      "page_uploaded": "7",
       "page_uploaded_from_crossposts": "0",
       "page_uploaded_from_shares": "0"
      }
@@ -528,7 +528,7 @@
      "breakdown": {
       "follower": 0,
       "follower_share": "0.00%",
-      "non_follower": 195,
+      "non_follower": 203,
       "non_follower_share": "100.00%"
      }
     },
@@ -543,11 +543,11 @@
     {
      "caption": "Mukbangin S5 Recut — Episode 1 Momen makannya bikin ikut lapar! Tonton sampai habis ya Kre",
      "published_wib": "28 Dec 19:15",
-     "views": 117,
-     "viewers": "89",
+     "views": 142,
+     "viewers": "126",
      "engagements": "0",
      "avg_watch": "4s",
-     "watch_time": "8m",
+     "watch_time": "10m 33s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1494642072833654/"
     },
@@ -565,11 +565,11 @@
     {
      "caption": "Ep3: Owner gurame cobek ini kesal karena viral, tapi paket 60rb-nya bikin penasaran!",
      "published_wib": "28 Dec 12:15",
-     "views": 220,
-     "viewers": "210",
+     "views": 226,
+     "viewers": "211",
      "engagements": "1",
      "avg_watch": "13s",
-     "watch_time": "47m 37s",
+     "watch_time": "47m 48s",
      "net_follows": "1",
      "url": "https://facebook.com/reel/1711756433656582/"
     },
@@ -4330,6 +4330,25 @@
   },
   {
    "ts": "2026-12-29T00:55:36.953310+07:00",
+   "tbq": {
+    "views_28d": 8116,
+    "followers": 14
+   },
+   "mukbangin": {
+    "views_28d": 2024,
+    "followers": 4
+   },
+   "wild-ember": {
+    "views_28d": 71,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 212,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-29T01:10:47.257590+07:00",
    "tbq": {
     "views_28d": 8116,
     "followers": 14
