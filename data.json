@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T11:25:35.978361+07:00",
- "updated_label": "28 Dec 2026 11:25 WIB",
+ "updated_at": "2026-12-28T11:40:36.885707+07:00",
+ "updated_label": "28 Dec 2026 11:40 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -149,9 +149,9 @@
    },
    "last_1d": {
     "views": {
-     "value": 648,
+     "value": 662,
      "prior": 851,
-     "change_pct": -24.0
+     "change_pct": -22.0
     },
     "unique_viewers": {
      "value": 506,
@@ -164,9 +164,9 @@
      "change_pct": -73.0
     },
     "engagement_including_clicks": {
-     "value": 16,
+     "value": 17,
      "prior": 12,
-     "change_pct": 33.0
+     "change_pct": 42.0
     },
     "new_followers": {
      "value": 0,
@@ -200,10 +200,10 @@
     },
     "views_by_follower_status": {
      "breakdown": {
-      "follower": 3,
-      "follower_share": "0.46%",
-      "non_follower": 645,
-      "non_follower_share": "99.54%"
+      "follower": 4,
+      "follower_share": "0.61%",
+      "non_follower": 655,
+      "non_follower_share": "99.39%"
      }
     },
     "published_content_by_type": {
@@ -216,22 +216,22 @@
     {
      "caption": "🍜 Mukbang Tokpoki Pedas Nagih! Tokpokinya kenyal, sausnya pedas manis, sekali suap langsun",
      "published_wib": "28 Dec 10:00",
-     "views": 10,
-     "viewers": "7",
+     "views": 12,
+     "viewers": "9",
      "engagements": "0",
      "avg_watch": "1s",
-     "watch_time": "13s",
+     "watch_time": "17s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1713638737224355/"
     },
     {
      "caption": "Cobain natto yang lengket banget! 😋 Part 1",
      "published_wib": "28 Dec 07:30",
-     "views": 302,
+     "views": 310,
      "viewers": "258",
      "engagements": "2",
      "avg_watch": "11s",
-     "watch_time": "53m 12s",
+     "watch_time": "55m 14s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1851395579416222/"
     },
@@ -297,8 +297,8 @@
      "viewers": "2",
      "engagements": "0",
      "avg_watch": "19s",
-     "watch_time": null,
-     "net_follows": null,
+     "watch_time": "58s",
+     "net_follows": "0",
      "url": "https://facebook.com/reel/2250000409230988/"
     },
     {
@@ -505,9 +505,9 @@
      "change_pct": null
     },
     "published_content": {
-     "value": null,
-     "prior": null,
-     "change_pct": null
+     "value": 4,
+     "prior": 22,
+     "change_pct": -82.0
     },
     "one_minute_video_views": {
      "breakdown": {
@@ -604,7 +604,7 @@
      "avg_watch": null,
      "watch_time": null,
      "net_follows": "0",
-     "url": "https://facebook.com/61597003921606/posts/pfbid0iFpDjXpkWLy4YscXZgMKhCA8DqXhNQZnAAgBWWLmKt5m1uZP9TjXMUyoEykd3esel/"
+     "url": "https://facebook.com/61597003921606/posts/pfbid02n7FvvCkaMjMLPAMvezadtG66Nw9ioafpZ6FirmvJ74cTjgYkLJsj6JGygxovGDRRl/"
     },
     {
      "caption": "Warung gurame ini justru takut viral 🐟 Kalau warung favorit kalian viral, senang atau kesa",
@@ -765,8 +765,8 @@
      "change_pct": null
     },
     "published_content": {
-     "value": null,
-     "prior": null,
+     "value": 5,
+     "prior": 0,
      "change_pct": null
     },
     "one_minute_video_views": {
@@ -785,9 +785,12 @@
      "change_pct": null
     },
     "views_by_follower_status": {
-     "value": null,
-     "prior": null,
-     "change_pct": null
+     "breakdown": {
+      "follower": 3,
+      "follower_share": "10.00%",
+      "non_follower": 27,
+      "non_follower_share": "90.00%"
+     }
     },
     "published_content_by_type": {
      "breakdown": {
@@ -904,7 +907,7 @@
      "engagements": "0",
      "avg_watch": null,
      "watch_time": null,
-     "net_follows": null,
+     "net_follows": "0",
      "url": "https://facebook.com/photo.php?fbid=122118881505552887&set=a.122105693835552887&type=3"
     }
    ],
@@ -3461,6 +3464,25 @@
   },
   {
    "ts": "2026-12-28T11:25:35.978361+07:00",
+   "tbq": {
+    "views_28d": 7905,
+    "followers": 12
+   },
+   "mukbangin": {
+    "views_28d": 1886,
+    "followers": 3
+   },
+   "wild-ember": {
+    "views_28d": 64,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 209,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-28T11:40:36.885707+07:00",
    "tbq": {
     "views_28d": 7905,
     "followers": 12
