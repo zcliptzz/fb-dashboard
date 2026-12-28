@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T07:25:35.345612+07:00",
- "updated_label": "28 Dec 2026 07:25 WIB",
+ "updated_at": "2026-12-28T07:40:36.044133+07:00",
+ "updated_label": "28 Dec 2026 07:40 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -214,6 +214,17 @@
    },
    "recent_posts": [
     {
+     "caption": "Cobain natto yang lengket banget! 😋 Part 1",
+     "published_wib": "28 Dec 07:30",
+     "views": 57,
+     "viewers": "0",
+     "engagements": "0",
+     "avg_watch": "0s",
+     "watch_time": "0s",
+     "net_follows": "0",
+     "url": "https://facebook.com/reel/1851395579416222/"
+    },
+    {
      "caption": "Oseng domba Garut yang bikin nambah terus. 🐑 Kalau sepiring ini ditaruh di depan kalian — ",
      "published_wib": "27 Dec 12:15",
      "views": 301,
@@ -239,7 +250,7 @@
      "caption": "Ayam goreng lengket itu menu andalan, tapi yang kukus malah keluar jadi juara. 🍗 Kalau kal",
      "published_wib": "27 Dec 07:30",
      "views": 203,
-     "viewers": "191",
+     "viewers": "192",
      "engagements": "1",
      "avg_watch": "7s",
      "watch_time": "23m 25s",
@@ -311,17 +322,6 @@
      "watch_time": null,
      "net_follows": "0",
      "url": "https://facebook.com/61596695504358/posts/pfbid0AN87AwstiA6q1NuPb3zsVnruVqmvHWJVobaEkqHQg1XK2Yhpje6VYh6DeTRJydU1l/"
-    },
-    {
-     "caption": "Mie gomak 4 kilo dimasak sendiri 🍝 Tim mie gomak atau spaghetti? Tulis di komentar! Follow",
-     "published_wib": "25 Dec 14:25",
-     "views": 37,
-     "viewers": "25",
-     "engagements": "2",
-     "avg_watch": null,
-     "watch_time": null,
-     "net_follows": "0",
-     "url": "https://facebook.com/61596695504358/posts/pfbid02bjjERufvu2i63LueegU3f4cAWJnawAnVFQ2DVnbc8kBszuF5pS8JcjYuV1i1h3x5l/"
     }
    ],
    "status": "ok",
@@ -3159,6 +3159,25 @@
   },
   {
    "ts": "2026-12-28T07:25:35.345612+07:00",
+   "tbq": {
+    "views_28d": 7905,
+    "followers": 12
+   },
+   "mukbangin": {
+    "views_28d": 1886,
+    "followers": 3
+   },
+   "wild-ember": {
+    "views_28d": 64,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 209,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-28T07:40:36.044133+07:00",
    "tbq": {
     "views_28d": 7905,
     "followers": 12
