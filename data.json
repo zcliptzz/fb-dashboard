@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-29T01:55:35.839800+07:00",
- "updated_label": "29 Dec 2026 01:55 WIB",
+ "updated_at": "2026-12-29T02:10:48.532412+07:00",
+ "updated_label": "29 Dec 2026 02:10 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -475,14 +475,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 226,
+     "value": 230,
      "prior": 293,
-     "change_pct": -23.0
+     "change_pct": -22.0
     },
     "unique_viewers": {
-     "value": 211,
+     "value": 217,
      "prior": 278,
-     "change_pct": -24.0
+     "change_pct": -22.0
     },
     "engagement": {
      "value": 1,
@@ -528,7 +528,7 @@
      "breakdown": {
       "follower": 0,
       "follower_share": "0.00%",
-      "non_follower": 226,
+      "non_follower": 230,
       "non_follower_share": "100.00%"
      }
     },
@@ -543,11 +543,11 @@
     {
      "caption": "Mukbangin S5 Recut — Episode 1 Momen makannya bikin ikut lapar! Tonton sampai habis ya Kre",
      "published_wib": "28 Dec 19:15",
-     "views": 142,
+     "views": 162,
      "viewers": "126",
      "engagements": "0",
      "avg_watch": "4s",
-     "watch_time": "10m 33s",
+     "watch_time": "11m 47s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1494642072833654/"
     },
@@ -565,11 +565,11 @@
     {
      "caption": "Ep3: Owner gurame cobek ini kesal karena viral, tapi paket 60rb-nya bikin penasaran!",
      "published_wib": "28 Dec 12:15",
-     "views": 226,
+     "views": 229,
      "viewers": "211",
      "engagements": "1",
      "avg_watch": "13s",
-     "watch_time": "47m 48s",
+     "watch_time": "49m 42s",
      "net_follows": "1",
      "url": "https://facebook.com/reel/1711756433656582/"
     },
@@ -4406,6 +4406,25 @@
   },
   {
    "ts": "2026-12-29T01:55:35.839800+07:00",
+   "tbq": {
+    "views_28d": 8116,
+    "followers": 14
+   },
+   "mukbangin": {
+    "views_28d": 2024,
+    "followers": 4
+   },
+   "wild-ember": {
+    "views_28d": 71,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 212,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-29T02:10:48.532412+07:00",
    "tbq": {
     "views_28d": 8116,
     "followers": 14
