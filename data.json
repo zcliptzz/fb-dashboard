@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T19:25:39.755345+07:00",
- "updated_label": "28 Dec 2026 19:25 WIB",
+ "updated_at": "2026-12-28T19:40:35.762171+07:00",
+ "updated_label": "28 Dec 2026 19:40 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -149,12 +149,12 @@
    },
    "last_1d": {
     "views": {
-     "value": 1114,
+     "value": 1119,
      "prior": 851,
      "change_pct": 31.0
     },
     "unique_viewers": {
-     "value": 920,
+     "value": 923,
      "prior": 709,
      "change_pct": 30.0
     },
@@ -187,8 +187,8 @@
      "breakdown": {
       "page_hosted_crosspost": "0",
       "page_hosted_share": "0",
-      "page_owned": "45",
-      "page_uploaded": "45",
+      "page_owned": "46",
+      "page_uploaded": "46",
       "page_uploaded_from_crossposts": "0",
       "page_uploaded_from_shares": "0"
      }
@@ -202,7 +202,7 @@
      "breakdown": {
       "follower": 7,
       "follower_share": "0.63%",
-      "non_follower": 1110,
+      "non_follower": 1112,
       "non_follower_share": "99.37%"
      }
     },
@@ -250,11 +250,11 @@
     {
      "caption": "Cobain natto yang lengket banget! 😋 Part 1",
      "published_wib": "28 Dec 07:30",
-     "views": 717,
-     "viewers": "640",
+     "views": 721,
+     "viewers": "628",
      "engagements": "10",
      "avg_watch": "12s",
-     "watch_time": "2h 24m 33s",
+     "watch_time": "2h 26m 49s",
      "net_follows": "1",
      "url": "https://facebook.com/reel/1851395579416222/"
     },
@@ -284,7 +284,7 @@
      "caption": "Ayam goreng lengket itu menu andalan, tapi yang kukus malah keluar jadi juara. 🍗 Kalau kal",
      "published_wib": "27 Dec 07:30",
      "views": 206,
-     "viewers": "194",
+     "viewers": "195",
      "engagements": "1",
      "avg_watch": "7s",
      "watch_time": "23m 30s",
@@ -506,9 +506,9 @@
      "change_pct": null
     },
     "published_content": {
-     "value": 6,
+     "value": 9,
      "prior": 22,
-     "change_pct": -73.0
+     "change_pct": -59.0
     },
     "one_minute_video_views": {
      "breakdown": {
@@ -870,6 +870,17 @@
     }
    },
    "recent_posts": [
+    {
+     "caption": "Pressed chicken over open fire 🔥 Crispy skin, smoky flavor, and pure outdoor cooking satis",
+     "published_wib": "28 Dec 19:30",
+     "views": 0,
+     "viewers": "0",
+     "engagements": "0",
+     "avg_watch": "0s",
+     "watch_time": "0s",
+     "net_follows": "0",
+     "url": "https://facebook.com/reel/1882408183108177/"
+    },
     {
      "caption": "Garlic butter melting over steaks searing on a hot stone in the forest — no kitchen, no sh",
      "published_wib": "27 Dec 19:30",
@@ -4038,6 +4049,25 @@
   },
   {
    "ts": "2026-12-28T19:25:39.755345+07:00",
+   "tbq": {
+    "views_28d": 8116,
+    "followers": 14
+   },
+   "mukbangin": {
+    "views_28d": 2024,
+    "followers": 4
+   },
+   "wild-ember": {
+    "views_28d": 71,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 212,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-28T19:40:35.762171+07:00",
    "tbq": {
     "views_28d": 8116,
     "followers": 14
