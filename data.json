@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T11:11:02.163455+07:00",
- "updated_label": "28 Dec 2026 11:11 WIB",
+ "updated_at": "2026-12-28T11:25:35.978361+07:00",
+ "updated_label": "28 Dec 2026 11:25 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -154,9 +154,9 @@
      "change_pct": -24.0
     },
     "unique_viewers": {
-     "value": 476,
+     "value": 506,
      "prior": 709,
-     "change_pct": -33.0
+     "change_pct": -29.0
     },
     "engagement": {
      "value": 3,
@@ -201,9 +201,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 3,
-      "follower_share": "0.47%",
-      "non_follower": 635,
-      "non_follower_share": "99.53%"
+      "follower_share": "0.46%",
+      "non_follower": 645,
+      "non_follower_share": "99.54%"
      }
     },
     "published_content_by_type": {
@@ -217,7 +217,7 @@
      "caption": "🍜 Mukbang Tokpoki Pedas Nagih! Tokpokinya kenyal, sausnya pedas manis, sekali suap langsun",
      "published_wib": "28 Dec 10:00",
      "views": 10,
-     "viewers": "0",
+     "viewers": "7",
      "engagements": "0",
      "avg_watch": "1s",
      "watch_time": "13s",
@@ -227,7 +227,7 @@
     {
      "caption": "Cobain natto yang lengket banget! 😋 Part 1",
      "published_wib": "28 Dec 07:30",
-     "views": 298,
+     "views": 302,
      "viewers": "258",
      "engagements": "2",
      "avg_watch": "11s",
@@ -297,8 +297,8 @@
      "viewers": "2",
      "engagements": "0",
      "avg_watch": "19s",
-     "watch_time": "58s",
-     "net_follows": "0",
+     "watch_time": null,
+     "net_follows": null,
      "url": "https://facebook.com/reel/2250000409230988/"
     },
     {
@@ -505,9 +505,9 @@
      "change_pct": null
     },
     "published_content": {
-     "value": 4,
-     "prior": 22,
-     "change_pct": -82.0
+     "value": null,
+     "prior": null,
+     "change_pct": null
     },
     "one_minute_video_views": {
      "breakdown": {
@@ -765,8 +765,8 @@
      "change_pct": null
     },
     "published_content": {
-     "value": 5,
-     "prior": 0,
+     "value": null,
+     "prior": null,
      "change_pct": null
     },
     "one_minute_video_views": {
@@ -785,12 +785,9 @@
      "change_pct": null
     },
     "views_by_follower_status": {
-     "breakdown": {
-      "follower": 3,
-      "follower_share": "10.00%",
-      "non_follower": 27,
-      "non_follower_share": "90.00%"
-     }
+     "value": null,
+     "prior": null,
+     "change_pct": null
     },
     "published_content_by_type": {
      "breakdown": {
@@ -907,7 +904,7 @@
      "engagements": "0",
      "avg_watch": null,
      "watch_time": null,
-     "net_follows": "0",
+     "net_follows": null,
      "url": "https://facebook.com/photo.php?fbid=122118881505552887&set=a.122105693835552887&type=3"
     }
    ],
@@ -3445,6 +3442,25 @@
   },
   {
    "ts": "2026-12-28T11:11:02.163455+07:00",
+   "tbq": {
+    "views_28d": 7905,
+    "followers": 12
+   },
+   "mukbangin": {
+    "views_28d": 1886,
+    "followers": 3
+   },
+   "wild-ember": {
+    "views_28d": 64,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 209,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-28T11:25:35.978361+07:00",
    "tbq": {
     "views_28d": 7905,
     "followers": 12
