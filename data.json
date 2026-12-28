@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T13:55:38.131747+07:00",
- "updated_label": "28 Dec 2026 13:55 WIB",
+ "updated_at": "2026-12-28T14:10:47.482853+07:00",
+ "updated_label": "28 Dec 2026 14:10 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -149,9 +149,9 @@
    },
    "last_1d": {
     "views": {
-     "value": 790,
+     "value": 840,
      "prior": 851,
-     "change_pct": -7.0
+     "change_pct": -1.0
     },
     "unique_viewers": {
      "value": 640,
@@ -187,8 +187,8 @@
      "breakdown": {
       "page_hosted_crosspost": "0",
       "page_hosted_share": "0",
-      "page_owned": "26",
-      "page_uploaded": "26",
+      "page_owned": "28",
+      "page_uploaded": "28",
       "page_uploaded_from_crossposts": "0",
       "page_uploaded_from_shares": "0"
      }
@@ -201,9 +201,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 5,
-      "follower_share": "0.62%",
-      "non_follower": 808,
-      "non_follower_share": "99.38%"
+      "follower_share": "0.60%",
+      "non_follower": 835,
+      "non_follower_share": "99.40%"
      }
     },
     "published_content_by_type": {
@@ -217,7 +217,7 @@
      "caption": "Mukbang bareng Aldo, porsinya nggak main-main! 😋 Part 1. Kalau kalian, sanggup habisin sep",
      "published_wib": "28 Dec 12:15",
      "views": 6,
-     "viewers": "0",
+     "viewers": "6",
      "engagements": "0",
      "avg_watch": "24s",
      "watch_time": "2m 29s",
@@ -228,7 +228,7 @@
      "caption": "🍜 Mukbang Tokpoki Pedas Nagih! Tokpokinya kenyal, sausnya pedas manis, sekali suap langsun",
      "published_wib": "28 Dec 10:00",
      "views": 28,
-     "viewers": "12",
+     "viewers": "28",
      "engagements": "0",
      "avg_watch": "3s",
      "watch_time": "1m 33s",
@@ -238,11 +238,11 @@
     {
      "caption": "Cobain natto yang lengket banget! 😋 Part 1",
      "published_wib": "28 Dec 07:30",
-     "views": 452,
-     "viewers": "376",
+     "views": 483,
+     "viewers": "411",
      "engagements": "6",
-     "avg_watch": "12s",
-     "watch_time": "1h 17m 46s",
+     "avg_watch": "11s",
+     "watch_time": "1h 26m 9s",
      "net_follows": "1",
      "url": "https://facebook.com/reel/1851395579416222/"
     },
@@ -321,7 +321,7 @@
      "avg_watch": null,
      "watch_time": null,
      "net_follows": "0",
-     "url": "https://facebook.com/61596695504358/posts/pfbid02Pr4papt4QJACV2hojCozFvBwKBNxDgWDvhQo5tyC8FU9X1GZ2Hmb9F8T1obCk9PLl/"
+     "url": "https://facebook.com/61596695504358/posts/pfbid0KpU771gVjYAZvARoYdhrkn2r3AwR3YkDUpxNmYoz4gg8mEVJRSHQUt7PvXz27Zwdl/"
     }
    ],
    "status": "ok",
@@ -870,7 +870,7 @@
      "caption": "Garlic butter melting over steaks searing on a hot stone in the forest — no kitchen, no sh",
      "published_wib": "27 Dec 19:30",
      "views": 4,
-     "viewers": "2",
+     "viewers": "3",
      "engagements": "2",
      "avg_watch": "17s",
      "watch_time": "53s",
@@ -3654,6 +3654,25 @@
   },
   {
    "ts": "2026-12-28T13:55:38.131747+07:00",
+   "tbq": {
+    "views_28d": 7905,
+    "followers": 13
+   },
+   "mukbangin": {
+    "views_28d": 1886,
+    "followers": 3
+   },
+   "wild-ember": {
+    "views_28d": 64,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 209,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-28T14:10:47.482853+07:00",
    "tbq": {
     "views_28d": 7905,
     "followers": 13
