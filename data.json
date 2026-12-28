@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T17:30:03.004546+07:00",
- "updated_label": "28 Dec 2026 17:30 WIB",
+ "updated_at": "2026-12-28T17:40:40.148125+07:00",
+ "updated_label": "28 Dec 2026 17:40 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -149,14 +149,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 1076,
+     "value": 1079,
      "prior": 851,
-     "change_pct": 26.0
+     "change_pct": 27.0
     },
     "unique_viewers": {
-     "value": 889,
+     "value": 896,
      "prior": 709,
-     "change_pct": 25.0
+     "change_pct": 26.0
     },
     "engagement": {
      "value": 11,
@@ -202,7 +202,7 @@
      "breakdown": {
       "follower": 6,
       "follower_share": "0.56%",
-      "non_follower": 1070,
+      "non_follower": 1073,
       "non_follower_share": "99.44%"
      }
     },
@@ -250,11 +250,11 @@
     {
      "caption": "Cobain natto yang lengket banget! 😋 Part 1",
      "published_wib": "28 Dec 07:30",
-     "views": 686,
+     "views": 689,
      "viewers": "628",
      "engagements": "10",
      "avg_watch": "12s",
-     "watch_time": "2h 18m 30s",
+     "watch_time": "2h 19m 11s",
      "net_follows": "1",
      "url": "https://facebook.com/reel/1851395579416222/"
     },
@@ -3886,6 +3886,25 @@
   },
   {
    "ts": "2026-12-28T17:30:03.004546+07:00",
+   "tbq": {
+    "views_28d": 8116,
+    "followers": 14
+   },
+   "mukbangin": {
+    "views_28d": 1886,
+    "followers": 4
+   },
+   "wild-ember": {
+    "views_28d": 71,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 212,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-28T17:40:40.148125+07:00",
    "tbq": {
     "views_28d": 8116,
     "followers": 14
