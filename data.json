@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-29T22:40:35.301639+07:00",
- "updated_label": "29 Dec 2026 22:40 WIB",
+ "updated_at": "2026-12-29T22:50:26.802302+07:00",
+ "updated_label": "29 Dec 2026 22:50 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -481,9 +481,9 @@
      "change_pct": 60.0
     },
     "unique_viewers": {
-     "value": 377,
+     "value": 456,
      "prior": 278,
-     "change_pct": 36.0
+     "change_pct": 64.0
     },
     "engagement": {
      "value": 2,
@@ -806,14 +806,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 408,
+     "value": 414,
      "prior": 23,
-     "change_pct": 1674.0
+     "change_pct": 1700.0
     },
     "unique_viewers": {
-     "value": 393,
+     "value": 398,
      "prior": 7,
-     "change_pct": 5514.0
+     "change_pct": 5586.0
     },
     "engagement": {
      "value": 6,
@@ -844,8 +844,8 @@
      "breakdown": {
       "page_hosted_crosspost": "0",
       "page_hosted_share": "0",
-      "page_owned": "8",
-      "page_uploaded": "8",
+      "page_owned": "9",
+      "page_uploaded": "9",
       "page_uploaded_from_crossposts": "0",
       "page_uploaded_from_shares": "0"
      }
@@ -858,9 +858,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 4,
-      "follower_share": "0.98%",
-      "non_follower": 404,
-      "non_follower_share": "99.02%"
+      "follower_share": "0.97%",
+      "non_follower": 410,
+      "non_follower_share": "99.03%"
      }
     },
     "published_content_by_type": {
@@ -874,10 +874,10 @@
      "caption": "Pressed chicken, episode 2 — pressed over the embers until the skin turns deep golden and ",
      "published_wib": "29 Dec 19:30",
      "views": 202,
-     "viewers": "193",
+     "viewers": "195",
      "engagements": "4",
-     "avg_watch": "5s",
-     "watch_time": "18m 58s",
+     "avg_watch": "6s",
+     "watch_time": "21m 15s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/3798478440316204/"
     },
@@ -4894,6 +4894,25 @@
   },
   {
    "ts": "2026-12-29T22:40:35.301639+07:00",
+   "tbq": {
+    "views_28d": 7866,
+    "followers": 14
+   },
+   "mukbangin": {
+    "views_28d": 2173,
+    "followers": 4
+   },
+   "wild-ember": {
+    "views_28d": 281,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 212,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-29T22:50:26.802302+07:00",
    "tbq": {
     "views_28d": 7866,
     "followers": 14
