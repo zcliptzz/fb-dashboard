@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-29T11:40:36.664464+07:00",
- "updated_label": "29 Dec 2026 11:40 WIB",
+ "updated_at": "2026-12-29T11:55:33.724984+07:00",
+ "updated_label": "29 Dec 2026 11:55 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -154,7 +154,7 @@
      "change_pct": -73.0
     },
     "unique_viewers": {
-     "value": 404,
+     "value": 409,
      "prior": 1368,
      "change_pct": -70.0
     },
@@ -201,9 +201,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 6,
-      "follower_share": "1.38%",
-      "non_follower": 428,
-      "non_follower_share": "98.62%"
+      "follower_share": "1.36%",
+      "non_follower": 436,
+      "non_follower_share": "98.64%"
      }
     },
     "published_content_by_type": {
@@ -217,22 +217,22 @@
     {
      "caption": "Puyuh goreng sambal ini kecil-kecil tapi rasanya nendang banget. 🍗 Kalau sepiring ini dita",
      "published_wib": "29 Dec 10:00",
-     "views": 65,
+     "views": 69,
      "viewers": "51",
      "engagements": "0",
-     "avg_watch": "5s",
-     "watch_time": "5m 25s",
+     "avg_watch": "6s",
+     "watch_time": "6m 23s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1518207007124259/"
     },
     {
      "caption": "Lanjut cobain natto, lengketnya makin menjadi! 😋 Part 2. Kalian berani coba natto nggak ni",
      "published_wib": "29 Dec 07:30",
-     "views": 185,
+     "views": 188,
      "viewers": "144",
      "engagements": "3",
      "avg_watch": "7s",
-     "watch_time": "23m 31s",
+     "watch_time": "24m 4s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1947389626247352/"
     },
@@ -476,14 +476,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 291,
+     "value": 293,
      "prior": 293,
-     "change_pct": -1.0
+     "change_pct": 0.0
     },
     "unique_viewers": {
-     "value": 273,
+     "value": 275,
      "prior": 278,
-     "change_pct": -2.0
+     "change_pct": -1.0
     },
     "engagement": {
      "value": 1,
@@ -571,7 +571,7 @@
      "viewers": "227",
      "engagements": "1",
      "avg_watch": "13s",
-     "watch_time": "50m 40s",
+     "watch_time": "50m 44s",
      "net_follows": "1",
      "url": "https://facebook.com/reel/1711756433656582/"
     },
@@ -4598,6 +4598,25 @@
   },
   {
    "ts": "2026-12-29T11:40:36.664464+07:00",
+   "tbq": {
+    "views_28d": 8117,
+    "followers": 14
+   },
+   "mukbangin": {
+    "views_28d": 2024,
+    "followers": 4
+   },
+   "wild-ember": {
+    "views_28d": 71,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 212,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-29T11:55:33.724984+07:00",
    "tbq": {
     "views_28d": 8117,
     "followers": 14
