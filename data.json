@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-29T12:10:38.091588+07:00",
- "updated_label": "29 Dec 2026 12:10 WIB",
+ "updated_at": "2026-12-29T12:25:33.444852+07:00",
+ "updated_label": "29 Dec 2026 12:25 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -149,14 +149,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 443,
+     "value": 448,
      "prior": 1646,
      "change_pct": -73.0
     },
     "unique_viewers": {
-     "value": 414,
+     "value": 419,
      "prior": 1368,
-     "change_pct": -70.0
+     "change_pct": -69.0
     },
     "engagement": {
      "value": 13,
@@ -187,8 +187,8 @@
      "breakdown": {
       "page_hosted_crosspost": "0",
       "page_hosted_share": "0",
-      "page_owned": "11",
-      "page_uploaded": "11",
+      "page_owned": "12",
+      "page_uploaded": "12",
       "page_uploaded_from_crossposts": "0",
       "page_uploaded_from_shares": "0"
      }
@@ -201,9 +201,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 6,
-      "follower_share": "1.35%",
-      "non_follower": 437,
-      "non_follower_share": "98.65%"
+      "follower_share": "1.33%",
+      "non_follower": 445,
+      "non_follower_share": "98.67%"
      }
     },
     "published_content_by_type": {
@@ -215,13 +215,24 @@
    },
    "recent_posts": [
     {
+     "caption": "Mukbang bareng Aldo lanjut lagi, makannya makin lahap! 😋 Part 2. Menurut kalian siapa yang",
+     "published_wib": "29 Dec 12:15",
+     "views": 0,
+     "viewers": "0",
+     "engagements": "0",
+     "avg_watch": "0s",
+     "watch_time": "0s",
+     "net_follows": "0",
+     "url": "https://facebook.com/reel/977825365266500/"
+    },
+    {
      "caption": "Puyuh goreng sambal ini kecil-kecil tapi rasanya nendang banget. 🍗 Kalau sepiring ini dita",
      "published_wib": "29 Dec 10:00",
-     "views": 71,
-     "viewers": "60",
+     "views": 75,
+     "viewers": "51",
      "engagements": "0",
      "avg_watch": "6s",
-     "watch_time": "6m 23s",
+     "watch_time": "6m 27s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1518207007124259/"
     },
@@ -229,10 +240,10 @@
      "caption": "Lanjut cobain natto, lengketnya makin menjadi! 😋 Part 2. Kalian berani coba natto nggak ni",
      "published_wib": "29 Dec 07:30",
      "views": 191,
-     "viewers": "181",
+     "viewers": "144",
      "engagements": "3",
      "avg_watch": "8s",
-     "watch_time": "25m 1s",
+     "watch_time": "25m 13s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1947389626247352/"
     },
@@ -312,17 +323,6 @@
      "watch_time": "23m 30s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/3667378276774256/"
-    },
-    {
-     "caption": "10 ayam goreng Chickster, waktunya cuma 10 menit. 🍗 Menurut kalian Tanboy Kun berhasil hab",
-     "published_wib": "26 Dec 20:15",
-     "views": 30,
-     "viewers": "25",
-     "engagements": "1",
-     "avg_watch": "18s",
-     "watch_time": "8m 10s",
-     "net_follows": "0",
-     "url": "https://facebook.com/reel/29966792459622757/"
     }
    ],
    "status": "ok",
@@ -481,19 +481,19 @@
      "change_pct": 1.0
     },
     "unique_viewers": {
-     "value": 277,
+     "value": 278,
      "prior": 278,
      "change_pct": 0.0
     },
     "engagement": {
-     "value": 2,
+     "value": 1,
      "prior": 0,
      "change_pct": null
     },
     "engagement_including_clicks": {
-     "value": 0,
+     "value": 1,
      "prior": 1,
-     "change_pct": -100.0
+     "change_pct": 0.0
     },
     "new_followers": {
      "value": 0,
@@ -529,7 +529,7 @@
      "breakdown": {
       "follower": 0,
       "follower_share": "0.00%",
-      "non_follower": 293,
+      "non_follower": 295,
       "non_follower_share": "100.00%"
      }
     },
@@ -542,6 +542,17 @@
     }
    },
    "recent_posts": [
+    {
+     "caption": "Mukbangin S5 Recut — Episode 2 Isi perut dulu, baru lanjut jalan! Ekspresi makannya jangan",
+     "published_wib": "29 Dec 12:15",
+     "views": 0,
+     "viewers": "0",
+     "engagements": "0",
+     "avg_watch": "0s",
+     "watch_time": "0s",
+     "net_follows": "0",
+     "url": "https://facebook.com/reel/1507657561567057/"
+    },
     {
      "caption": "Mukbangin S5 Recut — Episode 1 Momen makannya bikin ikut lapar! Tonton sampai habis ya Kre",
      "published_wib": "28 Dec 19:15",
@@ -640,17 +651,6 @@
      "watch_time": null,
      "net_follows": "0",
      "url": "https://facebook.com/61597003921606/posts/pfbid0i5fDSPZ1gpBrubw8sybnzMEvd8s52XeXMxiLvCDXiFb8rLok9QNfe1TRg72eisRGl/"
-    },
-    {
-     "caption": "Warung gurame ini justru takut viral 🐟 Kalau warung favorit kalian viral, senang atau kesa",
-     "published_wib": "25 Dec 14:31",
-     "views": 13,
-     "viewers": "8",
-     "engagements": "0",
-     "avg_watch": null,
-     "watch_time": null,
-     "net_follows": "0",
-     "url": "https://facebook.com/61597003921606/posts/pfbid031pkAhft4SYZnweh2W3swqrBZgXzcis5GCTpP9qgvKorW1Ms34BbY23zg1CpKGQQTl/"
     }
    ],
    "status": "ok",
@@ -4636,6 +4636,25 @@
   },
   {
    "ts": "2026-12-29T12:10:38.091588+07:00",
+   "tbq": {
+    "views_28d": 8117,
+    "followers": 14
+   },
+   "mukbangin": {
+    "views_28d": 2024,
+    "followers": 4
+   },
+   "wild-ember": {
+    "views_28d": 71,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 212,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-29T12:25:33.444852+07:00",
    "tbq": {
     "views_28d": 8117,
     "followers": 14
