@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-29T02:10:48.532412+07:00",
- "updated_label": "29 Dec 2026 02:10 WIB",
+ "updated_at": "2026-12-29T06:32:54.124134+07:00",
+ "updated_label": "29 Dec 2026 06:32 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -15,7 +15,7 @@
    ],
    "last_28d": {
     "views": {
-     "value": 8116,
+     "value": 8117,
      "prior": 1604,
      "change_pct": 406.0
     },
@@ -68,7 +68,7 @@
      "breakdown": {
       "follower": 62,
       "follower_share": "0.76%",
-      "non_follower": 8054,
+      "non_follower": 8055,
       "non_follower_share": "99.24%"
      }
     },
@@ -82,9 +82,9 @@
    },
    "last_7d": {
     "views": {
-     "value": 3658,
+     "value": 3659,
      "prior": 82,
-     "change_pct": 4361.0
+     "change_pct": 4362.0
     },
     "unique_viewers": {
      "value": 2844,
@@ -135,7 +135,7 @@
      "breakdown": {
       "follower": 18,
       "follower_share": "0.49%",
-      "non_follower": 3640,
+      "non_follower": 3641,
       "non_follower_share": "99.51%"
      }
     },
@@ -149,12 +149,12 @@
    },
    "last_1d": {
     "views": {
-     "value": 185,
-     "prior": 1645,
+     "value": 187,
+     "prior": 1646,
      "change_pct": -89.0
     },
     "unique_viewers": {
-     "value": 173,
+     "value": 175,
      "prior": 1368,
      "change_pct": -87.0
     },
@@ -201,9 +201,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 2,
-      "follower_share": "1.08%",
-      "non_follower": 183,
-      "non_follower_share": "98.92%"
+      "follower_share": "1.07%",
+      "non_follower": 185,
+      "non_follower_share": "98.93%"
      }
     },
     "published_content_by_type": {
@@ -249,11 +249,11 @@
     {
      "caption": "Cobain natto yang lengket banget! 😋 Part 1",
      "published_wib": "28 Dec 07:30",
-     "views": 771,
-     "viewers": "709",
+     "views": 772,
+     "viewers": "713",
      "engagements": "10",
      "avg_watch": "12s",
-     "watch_time": "2h 35m 59s",
+     "watch_time": "2h 36m 3s",
      "net_follows": "1",
      "url": "https://facebook.com/reel/1851395579416222/"
     },
@@ -475,14 +475,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 230,
+     "value": 283,
      "prior": 293,
-     "change_pct": -22.0
+     "change_pct": -3.0
     },
     "unique_viewers": {
-     "value": 217,
+     "value": 269,
      "prior": 278,
-     "change_pct": -22.0
+     "change_pct": -3.0
     },
     "engagement": {
      "value": 1,
@@ -513,8 +513,8 @@
      "breakdown": {
       "page_hosted_crosspost": "0",
       "page_hosted_share": "0",
-      "page_owned": "7",
-      "page_uploaded": "7",
+      "page_owned": "10",
+      "page_uploaded": "10",
       "page_uploaded_from_crossposts": "0",
       "page_uploaded_from_shares": "0"
      }
@@ -528,7 +528,7 @@
      "breakdown": {
       "follower": 0,
       "follower_share": "0.00%",
-      "non_follower": 230,
+      "non_follower": 283,
       "non_follower_share": "100.00%"
      }
     },
@@ -543,11 +543,11 @@
     {
      "caption": "Mukbangin S5 Recut — Episode 1 Momen makannya bikin ikut lapar! Tonton sampai habis ya Kre",
      "published_wib": "28 Dec 19:15",
-     "views": 162,
-     "viewers": "126",
+     "views": 205,
+     "viewers": "198",
      "engagements": "0",
-     "avg_watch": "4s",
-     "watch_time": "11m 47s",
+     "avg_watch": "5s",
+     "watch_time": "19m 45s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1494642072833654/"
     },
@@ -565,11 +565,11 @@
     {
      "caption": "Ep3: Owner gurame cobek ini kesal karena viral, tapi paket 60rb-nya bikin penasaran!",
      "published_wib": "28 Dec 12:15",
-     "views": 229,
-     "viewers": "211",
+     "views": 233,
+     "viewers": "222",
      "engagements": "1",
      "avg_watch": "13s",
-     "watch_time": "49m 42s",
+     "watch_time": "49m 52s",
      "net_follows": "1",
      "url": "https://facebook.com/reel/1711756433656582/"
     },
@@ -4427,6 +4427,82 @@
    "ts": "2026-12-29T02:10:48.532412+07:00",
    "tbq": {
     "views_28d": 8116,
+    "followers": 14
+   },
+   "mukbangin": {
+    "views_28d": 2024,
+    "followers": 4
+   },
+   "wild-ember": {
+    "views_28d": 71,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 212,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-29T02:32:30.516215+07:00",
+   "tbq": {
+    "views_28d": 8116,
+    "followers": 14
+   },
+   "mukbangin": {
+    "views_28d": 2024,
+    "followers": 4
+   },
+   "wild-ember": {
+    "views_28d": 71,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 212,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-29T04:30:46.424057+07:00",
+   "tbq": {
+    "views_28d": 8117,
+    "followers": 14
+   },
+   "mukbangin": {
+    "views_28d": 2024,
+    "followers": 4
+   },
+   "wild-ember": {
+    "views_28d": 71,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 212,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-29T06:25:45.856462+07:00",
+   "tbq": {
+    "views_28d": 8117,
+    "followers": 14
+   },
+   "mukbangin": {
+    "views_28d": 2024,
+    "followers": 4
+   },
+   "wild-ember": {
+    "views_28d": 71,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 212,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-29T06:32:54.124134+07:00",
+   "tbq": {
+    "views_28d": 8117,
     "followers": 14
    },
    "mukbangin": {
