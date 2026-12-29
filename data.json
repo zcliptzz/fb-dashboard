@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-29T11:55:33.724984+07:00",
- "updated_label": "29 Dec 2026 11:55 WIB",
+ "updated_at": "2026-12-29T12:10:38.091588+07:00",
+ "updated_label": "29 Dec 2026 12:10 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -149,12 +149,12 @@
    },
    "last_1d": {
     "views": {
-     "value": 438,
+     "value": 443,
      "prior": 1646,
      "change_pct": -73.0
     },
     "unique_viewers": {
-     "value": 409,
+     "value": 414,
      "prior": 1368,
      "change_pct": -70.0
     },
@@ -164,9 +164,9 @@
      "change_pct": 225.0
     },
     "engagement_including_clicks": {
-     "value": 4,
+     "value": 5,
      "prior": 34,
-     "change_pct": -88.0
+     "change_pct": -85.0
     },
     "new_followers": {
      "value": 1,
@@ -201,9 +201,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 6,
-      "follower_share": "1.36%",
-      "non_follower": 436,
-      "non_follower_share": "98.64%"
+      "follower_share": "1.35%",
+      "non_follower": 437,
+      "non_follower_share": "98.65%"
      }
     },
     "published_content_by_type": {
@@ -217,8 +217,8 @@
     {
      "caption": "Puyuh goreng sambal ini kecil-kecil tapi rasanya nendang banget. 🍗 Kalau sepiring ini dita",
      "published_wib": "29 Dec 10:00",
-     "views": 69,
-     "viewers": "51",
+     "views": 71,
+     "viewers": "60",
      "engagements": "0",
      "avg_watch": "6s",
      "watch_time": "6m 23s",
@@ -228,11 +228,11 @@
     {
      "caption": "Lanjut cobain natto, lengketnya makin menjadi! 😋 Part 2. Kalian berani coba natto nggak ni",
      "published_wib": "29 Dec 07:30",
-     "views": 188,
-     "viewers": "144",
+     "views": 191,
+     "viewers": "181",
      "engagements": "3",
-     "avg_watch": "7s",
-     "watch_time": "24m 4s",
+     "avg_watch": "8s",
+     "watch_time": "25m 1s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1947389626247352/"
     },
@@ -476,17 +476,17 @@
    },
    "last_1d": {
     "views": {
-     "value": 293,
+     "value": 295,
      "prior": 293,
-     "change_pct": 0.0
+     "change_pct": 1.0
     },
     "unique_viewers": {
-     "value": 275,
+     "value": 277,
      "prior": 278,
-     "change_pct": -1.0
+     "change_pct": 0.0
     },
     "engagement": {
-     "value": 1,
+     "value": 2,
      "prior": 0,
      "change_pct": null
     },
@@ -529,7 +529,7 @@
      "breakdown": {
       "follower": 0,
       "follower_share": "0.00%",
-      "non_follower": 291,
+      "non_follower": 293,
       "non_follower_share": "100.00%"
      }
     },
@@ -4617,6 +4617,25 @@
   },
   {
    "ts": "2026-12-29T11:55:33.724984+07:00",
+   "tbq": {
+    "views_28d": 8117,
+    "followers": 14
+   },
+   "mukbangin": {
+    "views_28d": 2024,
+    "followers": 4
+   },
+   "wild-ember": {
+    "views_28d": 71,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 212,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-29T12:10:38.091588+07:00",
    "tbq": {
     "views_28d": 8117,
     "followers": 14
