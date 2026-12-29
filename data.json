@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-29T12:25:33.444852+07:00",
- "updated_label": "29 Dec 2026 12:25 WIB",
+ "updated_at": "2026-12-29T12:40:21.704473+07:00",
+ "updated_label": "29 Dec 2026 12:40 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -149,9 +149,9 @@
    },
    "last_1d": {
     "views": {
-     "value": 448,
+     "value": 453,
      "prior": 1646,
-     "change_pct": -73.0
+     "change_pct": -72.0
     },
     "unique_viewers": {
      "value": 419,
@@ -201,9 +201,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 6,
-      "follower_share": "1.33%",
-      "non_follower": 445,
-      "non_follower_share": "98.67%"
+      "follower_share": "1.32%",
+      "non_follower": 447,
+      "non_follower_share": "98.68%"
      }
     },
     "published_content_by_type": {
@@ -228,11 +228,11 @@
     {
      "caption": "Puyuh goreng sambal ini kecil-kecil tapi rasanya nendang banget. 🍗 Kalau sepiring ini dita",
      "published_wib": "29 Dec 10:00",
-     "views": 75,
+     "views": 78,
      "viewers": "51",
      "engagements": "0",
      "avg_watch": "6s",
-     "watch_time": "6m 27s",
+     "watch_time": "6m 32s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1518207007124259/"
     },
@@ -476,12 +476,12 @@
    },
    "last_1d": {
     "views": {
-     "value": 295,
+     "value": 300,
      "prior": 293,
-     "change_pct": 1.0
+     "change_pct": 2.0
     },
     "unique_viewers": {
-     "value": 278,
+     "value": 279,
      "prior": 278,
      "change_pct": 0.0
     },
@@ -506,9 +506,9 @@
      "change_pct": null
     },
     "published_content": {
-     "value": 5,
+     "value": 8,
      "prior": 12,
-     "change_pct": -58.0
+     "change_pct": -33.0
     },
     "one_minute_video_views": {
      "breakdown": {
@@ -529,14 +529,14 @@
      "breakdown": {
       "follower": 0,
       "follower_share": "0.00%",
-      "non_follower": 295,
+      "non_follower": 296,
       "non_follower_share": "100.00%"
      }
     },
     "published_content_by_type": {
      "breakdown": {
       "photo": 1,
-      "reel": 3,
+      "reel": 6,
       "story": 1
      }
     }
@@ -4655,6 +4655,25 @@
   },
   {
    "ts": "2026-12-29T12:25:33.444852+07:00",
+   "tbq": {
+    "views_28d": 8117,
+    "followers": 14
+   },
+   "mukbangin": {
+    "views_28d": 2024,
+    "followers": 4
+   },
+   "wild-ember": {
+    "views_28d": 71,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 212,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-29T12:40:21.704473+07:00",
    "tbq": {
     "views_28d": 8117,
     "followers": 14
