@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-29T17:47:39.734279+07:00",
- "updated_label": "29 Dec 2026 17:47 WIB",
+ "updated_at": "2026-12-29T21:56:56.074541+07:00",
+ "updated_label": "29 Dec 2026 21:56 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -149,14 +149,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 555,
+     "value": 568,
      "prior": 1646,
-     "change_pct": -66.0
+     "change_pct": -65.0
     },
     "unique_viewers": {
-     "value": 504,
+     "value": 517,
      "prior": 1368,
-     "change_pct": -63.0
+     "change_pct": -62.0
     },
     "engagement": {
      "value": 14,
@@ -201,9 +201,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 6,
-      "follower_share": "1.08%",
-      "non_follower": 549,
-      "non_follower_share": "98.92%"
+      "follower_share": "1.06%",
+      "non_follower": 562,
+      "non_follower_share": "98.94%"
      }
     },
     "published_content_by_type": {
@@ -217,11 +217,11 @@
     {
      "caption": "Mukbang bareng Aldo lanjut lagi, makannya makin lahap! 😋 Part 2. Menurut kalian siapa yang",
      "published_wib": "29 Dec 12:15",
-     "views": 8,
-     "viewers": "8",
+     "views": 15,
+     "viewers": "15",
      "engagements": "0",
-     "avg_watch": "3s",
-     "watch_time": "28s",
+     "avg_watch": "4s",
+     "watch_time": "1m 12s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/977825365266500/"
     },
@@ -250,22 +250,22 @@
     {
      "caption": "Dua mangkuk seafood segede ini di satu meja 🦀 Kalian mulai dari kepiting atau lobsternya d",
      "published_wib": "28 Dec 16:44",
-     "views": 1,
-     "viewers": "1",
+     "views": 2,
+     "viewers": "2",
      "engagements": "0",
      "avg_watch": null,
      "watch_time": null,
      "net_follows": "0",
-     "url": "https://facebook.com/61596695504358/posts/pfbid0sKE3H38ga7cjQwNeh5MCPXq3gxRs9DBNqpoGANE1emQAthCCLXzjvy8vKsne3Mdol/"
+     "url": "https://facebook.com/61596695504358/posts/pfbid02wAfkTi4WRR3QPjawa76KPXQw6uuHDXqAjfhsoUafcS8Jy31CpUa6AM1Um36VbFanl/"
     },
     {
      "caption": "Mukbang bareng Aldo, porsinya nggak main-main! 😋 Part 1. Kalau kalian, sanggup habisin sep",
      "published_wib": "28 Dec 12:15",
-     "views": 10,
-     "viewers": "10",
+     "views": 11,
+     "viewers": "11",
      "engagements": "0",
      "avg_watch": "15s",
-     "watch_time": "2m 38s",
+     "watch_time": "2m 45s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/2184722652135146/"
     },
@@ -305,11 +305,11 @@
     {
      "caption": "Mie ayam ini toppingnya brutal, seporsi penuh sampai meluber. 🍜 Kalau mangkuk ini ditaruh ",
      "published_wib": "27 Dec 10:00",
-     "views": 4,
-     "viewers": "3",
+     "views": 5,
+     "viewers": "4",
      "engagements": "0",
      "avg_watch": "1s",
-     "watch_time": "6s",
+     "watch_time": "7s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/4860280897583614/"
     },
@@ -409,9 +409,9 @@
    },
    "last_7d": {
     "views": {
-     "value": 1180,
+     "value": 1484,
      "prior": 2,
-     "change_pct": 58900.0
+     "change_pct": 74100.0
     },
     "unique_viewers": {
      "value": 1374,
@@ -419,7 +419,7 @@
      "change_pct": 68600.0
     },
     "engagement": {
-     "value": 4,
+     "value": 7,
      "prior": null,
      "change_pct": null
     },
@@ -439,7 +439,7 @@
      "change_pct": null
     },
     "published_content": {
-     "value": 42,
+     "value": 50,
      "prior": 0,
      "change_pct": null
     },
@@ -461,29 +461,29 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 3,
-      "follower_share": "0.25%",
-      "non_follower": 1177,
-      "non_follower_share": "99.75%"
+      "follower_share": "0.20%",
+      "non_follower": 1481,
+      "non_follower_share": "99.80%"
      }
     },
     "published_content_by_type": {
      "breakdown": {
-      "photo": 5,
-      "reel": 28,
-      "story": 9
+      "photo": 6,
+      "reel": 34,
+      "story": 10
      }
     }
    },
    "last_1d": {
     "views": {
-     "value": 314,
+     "value": 324,
      "prior": 293,
-     "change_pct": 7.0
+     "change_pct": 11.0
     },
     "unique_viewers": {
-     "value": 296,
+     "value": 300,
      "prior": 278,
-     "change_pct": 6.0
+     "change_pct": 8.0
     },
     "engagement": {
      "value": 2,
@@ -506,16 +506,16 @@
      "change_pct": null
     },
     "published_content": {
-     "value": 8,
+     "value": 11,
      "prior": 12,
-     "change_pct": -33.0
+     "change_pct": -8.0
     },
     "one_minute_video_views": {
      "breakdown": {
       "page_hosted_crosspost": "0",
       "page_hosted_share": "0",
-      "page_owned": "10",
-      "page_uploaded": "10",
+      "page_owned": "12",
+      "page_uploaded": "12",
       "page_uploaded_from_crossposts": "0",
       "page_uploaded_from_shares": "0"
      }
@@ -529,19 +529,30 @@
      "breakdown": {
       "follower": 0,
       "follower_share": "0.00%",
-      "non_follower": 314,
+      "non_follower": 324,
       "non_follower_share": "100.00%"
      }
     },
     "published_content_by_type": {
      "breakdown": {
       "photo": 1,
-      "reel": 6,
+      "reel": 9,
       "story": 1
      }
     }
    },
    "recent_posts": [
+    {
+     "caption": "Mukbangin S5 Recut — Episode 3 Menu andalan yang satu ini memang menggoda banget! Siapa ya",
+     "published_wib": "29 Dec 19:15",
+     "views": 0,
+     "viewers": "0",
+     "engagements": "0",
+     "avg_watch": "0s",
+     "watch_time": "0s",
+     "net_follows": "0",
+     "url": "https://facebook.com/reel/1247149337741758/"
+    },
     {
      "caption": "Mukbangin S5 Recut — Episode 2 Isi perut dulu, baru lanjut jalan! Ekspresi makannya jangan",
      "published_wib": "29 Dec 12:15",
@@ -578,32 +589,32 @@
     {
      "caption": "Ep3: Owner gurame cobek ini kesal karena viral, tapi paket 60rb-nya bikin penasaran!",
      "published_wib": "28 Dec 12:15",
-     "views": 249,
-     "viewers": "227",
-     "engagements": "1",
+     "views": 252,
+     "viewers": "241",
+     "engagements": "2",
      "avg_watch": "12s",
-     "watch_time": "51m 33s",
+     "watch_time": "51m 37s",
      "net_follows": "1",
      "url": "https://facebook.com/reel/1711756433656582/"
     },
     {
      "caption": "Gurame cobeknya pedas nampol! 🌶️🐟 Dagingnya lembut, sambalnya bikin nambah nasi terus. Sia",
      "published_wib": "27 Dec 19:15",
-     "views": 20,
-     "viewers": "19",
+     "views": 21,
+     "viewers": "20",
      "engagements": "0",
-     "avg_watch": "3s",
-     "watch_time": "57s",
+     "avg_watch": "2s",
+     "watch_time": "58s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1176018971881385/"
     },
     {
      "caption": "Warung gurame yang takut viral?! 😱🐟 Rasanya ternyata seenak itu, pantas selalu ramai! Kali",
      "published_wib": "27 Dec 13:15",
-     "views": 4,
-     "viewers": "3",
+     "views": 5,
+     "viewers": "4",
      "engagements": "0",
-     "avg_watch": "8s",
+     "avg_watch": "6s",
      "watch_time": "24s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1903440304336204/"
@@ -622,9 +633,9 @@
     {
      "caption": "Karubi steak medium rare disajikan di batu yang masih panas membara, dicocol saus garlic d",
      "published_wib": "26 Dec 13:15",
-     "views": 115,
+     "views": 116,
      "viewers": "110",
-     "engagements": "0",
+     "engagements": "1",
      "avg_watch": "5s",
      "watch_time": "9m 24s",
      "net_follows": "1",
@@ -640,17 +651,6 @@
      "watch_time": "48m 21s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1177216174893302/"
-    },
-    {
-     "caption": "Udang saus Padang + pepes, porsinya nggak main-main 🦐 Kalian tim saus Padang atau saus men",
-     "published_wib": "25 Dec 14:32",
-     "views": 12,
-     "viewers": "6",
-     "engagements": "0",
-     "avg_watch": null,
-     "watch_time": null,
-     "net_follows": "0",
-     "url": "https://facebook.com/61597003921606/posts/pfbid0i5fDSPZ1gpBrubw8sybnzMEvd8s52XeXMxiLvCDXiFb8rLok9QNfe1TRg72eisRGl/"
     }
    ],
    "status": "ok",
@@ -836,9 +836,9 @@
      "change_pct": null
     },
     "published_content": {
-     "value": 3,
+     "value": 6,
      "prior": 5,
-     "change_pct": -40.0
+     "change_pct": 20.0
     },
     "one_minute_video_views": {
      "breakdown": {
@@ -865,11 +865,22 @@
     },
     "published_content_by_type": {
      "breakdown": {
-      "reel": 3
+      "reel": 6
      }
     }
    },
    "recent_posts": [
+    {
+     "caption": "Pressed chicken, episode 2 — pressed over the embers until the skin turns deep golden and ",
+     "published_wib": "29 Dec 19:30",
+     "views": 33,
+     "viewers": "0",
+     "engagements": "0",
+     "avg_watch": "0s",
+     "watch_time": "0s",
+     "net_follows": "0",
+     "url": "https://facebook.com/reel/3798478440316204/"
+    },
     {
      "caption": "Pressed chicken over open fire 🔥 Crispy skin, smoky flavor, and pure outdoor cooking satis",
      "published_wib": "28 Dec 19:30",
@@ -4807,6 +4818,25 @@
   },
   {
    "ts": "2026-12-29T17:47:39.734279+07:00",
+   "tbq": {
+    "views_28d": 7866,
+    "followers": 14
+   },
+   "mukbangin": {
+    "views_28d": 2173,
+    "followers": 4
+   },
+   "wild-ember": {
+    "views_28d": 281,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 212,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-29T21:56:56.074541+07:00",
    "tbq": {
     "views_28d": 7866,
     "followers": 14
