@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-31T05:25:36.814988+07:00",
- "updated_label": "31 Dec 2026 05:25 WIB",
+ "updated_at": "2026-12-31T05:40:37.546261+07:00",
+ "updated_label": "31 Dec 2026 05:40 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -149,7 +149,7 @@
    },
    "last_1d": {
     "views": {
-     "value": 292,
+     "value": 294,
      "prior": 652,
      "change_pct": -55.0
     },
@@ -201,9 +201,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 4,
-      "follower_share": "1.37%",
-      "non_follower": 289,
-      "non_follower_share": "98.63%"
+      "follower_share": "1.36%",
+      "non_follower": 290,
+      "non_follower_share": "98.64%"
      }
     },
     "published_content_by_type": {
@@ -219,7 +219,7 @@
      "caption": "Di hari terakhir tahun ini, menu pedas apa yang paling berkesan buat kalian? Ceritakan di ",
      "published_wib": "31 Dec 02:50",
      "views": 4,
-     "viewers": "2",
+     "viewers": "0",
      "engagements": "0",
      "avg_watch": null,
      "watch_time": null,
@@ -241,10 +241,10 @@
      "caption": "Part terakhir mukbang bareng Aldo, sampai akhir tetap lahap! 😋 Part 3. Kalau porsi segini,",
      "published_wib": "30 Dec 12:15",
      "views": 224,
-     "viewers": "204",
+     "viewers": "201",
      "engagements": "2",
      "avg_watch": "15s",
-     "watch_time": "51m 57s",
+     "watch_time": "52m 35s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1202422352253373/"
     },
@@ -557,30 +557,30 @@
     {
      "caption": "Mukbangin — Episode 2",
      "published_wib": "30 Dec 19:15",
-     "views": 168,
-     "viewers": "151",
+     "views": 197,
+     "viewers": "190",
      "engagements": "2",
-     "avg_watch": "5s",
-     "watch_time": "13m 28s",
+     "avg_watch": "4s",
+     "watch_time": "15m 43s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1899724647698287/"
     },
     {
      "caption": "Mukbangin — Episode 1",
      "published_wib": "30 Dec 12:15",
-     "views": 356,
-     "viewers": "341",
+     "views": 364,
+     "viewers": "348",
      "engagements": "2",
-     "avg_watch": "9s",
-     "watch_time": "55m 26s",
+     "avg_watch": "10s",
+     "watch_time": "59m 53s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1165622039690372/"
     },
     {
      "caption": "Burger segede ini, sekali gigit langsung penuh! Dagingnya tebal, kejunya meluber, rotinya ",
      "published_wib": "29 Dec 22:01",
-     "views": 2,
-     "viewers": "2",
+     "views": 5,
+     "viewers": "3",
      "engagements": "0",
      "avg_watch": null,
      "watch_time": null,
@@ -623,8 +623,8 @@
     {
      "caption": "Gurame cobek yang nggak bau lumpur, sambalnya nampol 🐟 Kalian tim gurame cobek atau gurame",
      "published_wib": "28 Dec 16:47",
-     "views": 2,
-     "viewers": "1",
+     "views": 5,
+     "viewers": "2",
      "engagements": "0",
      "avg_watch": null,
      "watch_time": null,
@@ -5719,6 +5719,25 @@
   },
   {
    "ts": "2026-12-31T05:25:36.814988+07:00",
+   "tbq": {
+    "views_28d": 7539,
+    "followers": 15
+   },
+   "mukbangin": {
+    "views_28d": 2301,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 490,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 213,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-31T05:40:37.546261+07:00",
    "tbq": {
     "views_28d": 7539,
     "followers": 15
