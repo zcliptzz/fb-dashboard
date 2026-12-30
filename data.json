@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-31T06:10:21.844534+07:00",
- "updated_label": "31 Dec 2026 06:10 WIB",
+ "updated_at": "2026-12-31T06:25:42.104966+07:00",
+ "updated_label": "31 Dec 2026 06:25 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -68,7 +68,7 @@
      "breakdown": {
       "follower": 60,
       "follower_share": "0.80%",
-      "non_follower": 7479,
+      "non_follower": 7480,
       "non_follower_share": "99.20%"
      }
     },
@@ -135,7 +135,7 @@
      "breakdown": {
       "follower": 24,
       "follower_share": "0.64%",
-      "non_follower": 3744,
+      "non_follower": 3745,
       "non_follower_share": "99.36%"
      }
     },
@@ -219,7 +219,7 @@
      "caption": "Di hari terakhir tahun ini, menu pedas apa yang paling berkesan buat kalian? Ceritakan di ",
      "published_wib": "31 Dec 02:50",
      "views": 4,
-     "viewers": "0",
+     "viewers": "2",
      "engagements": "0",
      "avg_watch": null,
      "watch_time": null,
@@ -240,7 +240,7 @@
     {
      "caption": "Part terakhir mukbang bareng Aldo, sampai akhir tetap lahap! 😋 Part 3. Kalau porsi segini,",
      "published_wib": "30 Dec 12:15",
-     "views": 224,
+     "views": 225,
      "viewers": "205",
      "engagements": "2",
      "avg_watch": "15s",
@@ -477,12 +477,12 @@
    },
    "last_1d": {
     "views": {
-     "value": 350,
+     "value": 351,
      "prior": 724,
      "change_pct": -52.0
     },
     "unique_viewers": {
-     "value": 333,
+     "value": 334,
      "prior": 689,
      "change_pct": -52.0
     },
@@ -530,7 +530,7 @@
      "breakdown": {
       "follower": 0,
       "follower_share": "0.00%",
-      "non_follower": 350,
+      "non_follower": 351,
       "non_follower_share": "100.00%"
      }
     },
@@ -5776,6 +5776,25 @@
   },
   {
    "ts": "2026-12-31T06:10:21.844534+07:00",
+   "tbq": {
+    "views_28d": 7539,
+    "followers": 15
+   },
+   "mukbangin": {
+    "views_28d": 2301,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 490,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 213,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-31T06:25:42.104966+07:00",
    "tbq": {
     "views_28d": 7539,
     "followers": 15
