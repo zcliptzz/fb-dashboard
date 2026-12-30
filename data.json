@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-31T04:40:45.960998+07:00",
- "updated_label": "31 Dec 2026 04:40 WIB",
+ "updated_at": "2026-12-31T04:55:32.237848+07:00",
+ "updated_label": "31 Dec 2026 04:55 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -240,7 +240,7 @@
     {
      "caption": "Part terakhir mukbang bareng Aldo, sampai akhir tetap lahap! 😋 Part 3. Kalau porsi segini,",
      "published_wib": "30 Dec 12:15",
-     "views": 221,
+     "views": 222,
      "viewers": "202",
      "engagements": "2",
      "avg_watch": "15s",
@@ -5662,6 +5662,25 @@
   },
   {
    "ts": "2026-12-31T04:40:45.960998+07:00",
+   "tbq": {
+    "views_28d": 7539,
+    "followers": 15
+   },
+   "mukbangin": {
+    "views_28d": 2301,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 490,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 213,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-31T04:55:32.237848+07:00",
    "tbq": {
     "views_28d": 7539,
     "followers": 15
