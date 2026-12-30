@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-31T05:40:37.546261+07:00",
- "updated_label": "31 Dec 2026 05:40 WIB",
+ "updated_at": "2026-12-31T05:55:35.935770+07:00",
+ "updated_label": "31 Dec 2026 05:55 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -154,7 +154,7 @@
      "change_pct": -55.0
     },
     "unique_viewers": {
-     "value": 234,
+     "value": 235,
      "prior": 573,
      "change_pct": -59.0
     },
@@ -219,7 +219,7 @@
      "caption": "Di hari terakhir tahun ini, menu pedas apa yang paling berkesan buat kalian? Ceritakan di ",
      "published_wib": "31 Dec 02:50",
      "views": 4,
-     "viewers": "0",
+     "viewers": "2",
      "engagements": "0",
      "avg_watch": null,
      "watch_time": null,
@@ -241,7 +241,7 @@
      "caption": "Part terakhir mukbang bareng Aldo, sampai akhir tetap lahap! 😋 Part 3. Kalau porsi segini,",
      "published_wib": "30 Dec 12:15",
      "views": 224,
-     "viewers": "201",
+     "viewers": "205",
      "engagements": "2",
      "avg_watch": "15s",
      "watch_time": "52m 35s",
@@ -5738,6 +5738,25 @@
   },
   {
    "ts": "2026-12-31T05:40:37.546261+07:00",
+   "tbq": {
+    "views_28d": 7539,
+    "followers": 15
+   },
+   "mukbangin": {
+    "views_28d": 2301,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 490,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 213,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-31T05:55:35.935770+07:00",
    "tbq": {
     "views_28d": 7539,
     "followers": 15
