@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-31T03:57:55.451451+07:00",
- "updated_label": "31 Dec 2026 03:57 WIB",
+ "updated_at": "2026-12-31T04:10:34.743954+07:00",
+ "updated_label": "31 Dec 2026 04:10 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -241,7 +241,7 @@
      "caption": "Part terakhir mukbang bareng Aldo, sampai akhir tetap lahap! 😋 Part 3. Kalau porsi segini,",
      "published_wib": "30 Dec 12:15",
      "views": 221,
-     "viewers": "199",
+     "viewers": "201",
      "engagements": "2",
      "avg_watch": "15s",
      "watch_time": "51m 54s",
@@ -307,7 +307,7 @@
      "caption": "Lanjut cobain natto, lengketnya makin menjadi! 😋 Part 2. Kalian berani coba natto nggak ni",
      "published_wib": "29 Dec 07:30",
      "views": 251,
-     "viewers": "237",
+     "viewers": "238",
      "engagements": "3",
      "avg_watch": "8s",
      "watch_time": "32m 20s",
@@ -477,7 +477,7 @@
    },
    "last_1d": {
     "views": {
-     "value": 348,
+     "value": 349,
      "prior": 724,
      "change_pct": -52.0
     },
@@ -530,7 +530,7 @@
      "breakdown": {
       "follower": 0,
       "follower_share": "0.00%",
-      "non_follower": 348,
+      "non_follower": 349,
       "non_follower_share": "100.00%"
      }
     },
@@ -910,7 +910,7 @@
      "caption": "Pressed chicken over open fire 🔥 Crispy skin, smoky flavor, and pure outdoor cooking satis",
      "published_wib": "28 Dec 19:30",
      "views": 213,
-     "viewers": "200",
+     "viewers": "201",
      "engagements": "2",
      "avg_watch": "10s",
      "watch_time": "36m 28s",
@@ -5605,6 +5605,25 @@
   },
   {
    "ts": "2026-12-31T03:57:55.451451+07:00",
+   "tbq": {
+    "views_28d": 7539,
+    "followers": 15
+   },
+   "mukbangin": {
+    "views_28d": 2301,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 490,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 213,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-31T04:10:34.743954+07:00",
    "tbq": {
     "views_28d": 7539,
     "followers": 15
