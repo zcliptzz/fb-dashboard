@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-31T04:55:32.237848+07:00",
- "updated_label": "31 Dec 2026 04:55 WIB",
+ "updated_at": "2026-12-31T05:10:35.729685+07:00",
+ "updated_label": "31 Dec 2026 05:10 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -149,14 +149,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 291,
+     "value": 292,
      "prior": 652,
      "change_pct": -55.0
     },
     "unique_viewers": {
-     "value": 232,
+     "value": 233,
      "prior": 573,
-     "change_pct": -60.0
+     "change_pct": -59.0
     },
     "engagement": {
      "value": 2,
@@ -202,7 +202,7 @@
      "breakdown": {
       "follower": 4,
       "follower_share": "1.37%",
-      "non_follower": 287,
+      "non_follower": 288,
       "non_follower_share": "98.63%"
      }
     },
@@ -219,7 +219,7 @@
      "caption": "Di hari terakhir tahun ini, menu pedas apa yang paling berkesan buat kalian? Ceritakan di ",
      "published_wib": "31 Dec 02:50",
      "views": 4,
-     "viewers": "2",
+     "viewers": "0",
      "engagements": "0",
      "avg_watch": null,
      "watch_time": null,
@@ -240,11 +240,11 @@
     {
      "caption": "Part terakhir mukbang bareng Aldo, sampai akhir tetap lahap! 😋 Part 3. Kalau porsi segini,",
      "published_wib": "30 Dec 12:15",
-     "views": 222,
-     "viewers": "202",
+     "views": 223,
+     "viewers": "201",
      "engagements": "2",
      "avg_watch": "15s",
-     "watch_time": "51m 54s",
+     "watch_time": "51m 56s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1202422352253373/"
     },
@@ -5681,6 +5681,25 @@
   },
   {
    "ts": "2026-12-31T04:55:32.237848+07:00",
+   "tbq": {
+    "views_28d": 7539,
+    "followers": 15
+   },
+   "mukbangin": {
+    "views_28d": 2301,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 490,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 213,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-31T05:10:35.729685+07:00",
    "tbq": {
     "views_28d": 7539,
     "followers": 15
