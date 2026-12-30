@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-31T00:25:34.070362+07:00",
- "updated_label": "31 Dec 2026 00:25 WIB",
+ "updated_at": "2026-12-31T00:40:39.718837+07:00",
+ "updated_label": "31 Dec 2026 00:40 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -149,14 +149,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 270,
+     "value": 278,
      "prior": 651,
-     "change_pct": -59.0
+     "change_pct": -57.0
     },
     "unique_viewers": {
-     "value": 218,
+     "value": 225,
      "prior": 572,
-     "change_pct": -62.0
+     "change_pct": -61.0
     },
     "engagement": {
      "value": 2,
@@ -187,8 +187,8 @@
      "breakdown": {
       "page_hosted_crosspost": "0",
       "page_hosted_share": "0",
-      "page_owned": "11",
-      "page_uploaded": "11",
+      "page_owned": "12",
+      "page_uploaded": "12",
       "page_uploaded_from_crossposts": "0",
       "page_uploaded_from_shares": "0"
      }
@@ -202,7 +202,7 @@
      "breakdown": {
       "follower": 4,
       "follower_share": "1.44%",
-      "non_follower": 273,
+      "non_follower": 274,
       "non_follower_share": "98.56%"
      }
     },
@@ -227,11 +227,11 @@
     {
      "caption": "Part terakhir mukbang bareng Aldo, sampai akhir tetap lahap! 😋 Part 3. Kalau porsi segini,",
      "published_wib": "30 Dec 12:15",
-     "views": 215,
-     "viewers": "174",
+     "views": 216,
+     "viewers": "196",
      "engagements": "2",
      "avg_watch": "15s",
-     "watch_time": "49m 42s",
+     "watch_time": "49m 44s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1202422352253373/"
     },
@@ -475,14 +475,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 321,
+     "value": 330,
      "prior": 724,
-     "change_pct": -56.0
+     "change_pct": -54.0
     },
     "unique_viewers": {
-     "value": 301,
+     "value": 320,
      "prior": 689,
-     "change_pct": -56.0
+     "change_pct": -54.0
     },
     "engagement": {
      "value": 4,
@@ -528,7 +528,7 @@
      "breakdown": {
       "follower": 0,
       "follower_share": "0.00%",
-      "non_follower": 321,
+      "non_follower": 330,
       "non_follower_share": "100.00%"
      }
     },
@@ -540,7 +540,7 @@
    },
    "recent_posts": [
     {
-     "caption": "Mukbangin S6 — Episode 2",
+     "caption": "Mukbangin — Episode 2",
      "published_wib": "30 Dec 19:15",
      "views": 168,
      "viewers": "151",
@@ -551,7 +551,7 @@
      "url": "https://facebook.com/reel/1899724647698287/"
     },
     {
-     "caption": "Mukbangin S6 — Episode 1",
+     "caption": "Mukbangin — Episode 1",
      "published_wib": "30 Dec 12:15",
      "views": 356,
      "viewers": "341",
@@ -573,7 +573,7 @@
      "url": "https://facebook.com/61597003921606/posts/pfbid0333jSPsjmZLL764u7L6WFsMzNqBeU255GHqx59YFPjWrovNnJsfMxHey5LwBtKFepl/"
     },
     {
-     "caption": "Mukbangin S5 Recut — Episode 3 Menu andalan yang satu ini memang menggoda banget! Siapa ya",
+     "caption": "Mukbangin — Episode 3 Menu andalan yang satu ini memang menggoda banget! Siapa yang ikut n",
      "published_wib": "29 Dec 19:15",
      "views": 176,
      "viewers": "174",
@@ -584,7 +584,7 @@
      "url": "https://facebook.com/reel/1247149337741758/"
     },
     {
-     "caption": "Mukbangin S5 Recut — Episode 2 Isi perut dulu, baru lanjut jalan! Ekspresi makannya jangan",
+     "caption": "Mukbangin — Episode 2 Isi perut dulu, baru lanjut jalan! Ekspresi makannya jangan sampai t",
      "published_wib": "29 Dec 12:15",
      "views": 12,
      "viewers": "12",
@@ -595,7 +595,7 @@
      "url": "https://facebook.com/reel/1507657561567057/"
     },
     {
-     "caption": "Mukbangin S5 Recut — Episode 1 Momen makannya bikin ikut lapar! Tonton sampai habis ya Kre",
+     "caption": "Mukbangin — Episode 1 Momen makannya bikin ikut lapar! Tonton sampai habis ya Kredit: Ria ",
      "published_wib": "28 Dec 19:15",
      "views": 209,
      "viewers": "201",
@@ -5341,6 +5341,25 @@
   },
   {
    "ts": "2026-12-31T00:25:34.070362+07:00",
+   "tbq": {
+    "views_28d": 7538,
+    "followers": 15
+   },
+   "mukbangin": {
+    "views_28d": 2301,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 490,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 213,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-31T00:40:39.718837+07:00",
    "tbq": {
     "views_28d": 7538,
     "followers": 15
