@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-31T02:40:39.916648+07:00",
- "updated_label": "31 Dec 2026 02:40 WIB",
+ "updated_at": "2026-12-31T02:55:35.528280+07:00",
+ "updated_label": "31 Dec 2026 02:55 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -214,6 +214,17 @@
    },
    "recent_posts": [
     {
+     "caption": "Di hari terakhir tahun ini, menu pedas apa yang paling berkesan buat kalian? Ceritakan di ",
+     "published_wib": "31 Dec 02:50",
+     "views": 0,
+     "viewers": "0",
+     "engagements": "0",
+     "avg_watch": null,
+     "watch_time": null,
+     "net_follows": "0",
+     "url": "https://facebook.com/61596695504358/posts/pfbid02M9nixz45752fP12WsdGqJa4W7RvsAzwbsBoKLGThCM4kkok6sytbnUABPbXhA4eol/"
+    },
+    {
      "caption": "Sepiring nasi campur Bali, lauknya rame banget 🍛 Kalian tim lauk campur semua atau dipisah",
      "published_wib": "30 Dec 16:48",
      "views": 14,
@@ -228,7 +239,7 @@
      "caption": "Part terakhir mukbang bareng Aldo, sampai akhir tetap lahap! 😋 Part 3. Kalau porsi segini,",
      "published_wib": "30 Dec 12:15",
      "views": 220,
-     "viewers": "174",
+     "viewers": "201",
      "engagements": "2",
      "avg_watch": "15s",
      "watch_time": "51m 51s",
@@ -294,7 +305,7 @@
      "caption": "Lanjut cobain natto, lengketnya makin menjadi! 😋 Part 2. Kalian berani coba natto nggak ni",
      "published_wib": "29 Dec 07:30",
      "views": 251,
-     "viewers": "237",
+     "viewers": "238",
      "engagements": "3",
      "avg_watch": "8s",
      "watch_time": "32m 20s",
@@ -311,17 +322,6 @@
      "watch_time": null,
      "net_follows": "0",
      "url": "https://facebook.com/61596695504358/posts/pfbid0s952ytrwkRteGBAHGm4PGbwRitqbvPxVPEKYGyyDLbceZ5umfm9tmWnzXBPE4RkHl/"
-    },
-    {
-     "caption": "Mukbang bareng Aldo, porsinya nggak main-main! 😋 Part 1. Kalau kalian, sanggup habisin sep",
-     "published_wib": "28 Dec 12:15",
-     "views": 12,
-     "viewers": "12",
-     "engagements": "0",
-     "avg_watch": "13s",
-     "watch_time": "2m 45s",
-     "net_follows": "0",
-     "url": "https://facebook.com/reel/2184722652135146/"
     }
    ],
    "status": "ok",
@@ -540,6 +540,17 @@
    },
    "recent_posts": [
     {
+     "caption": "Kalau bisa memilih satu hidangan untuk santapan terakhir di 2026, kalian pilih apa? Tulis ",
+     "published_wib": "31 Dec 02:52",
+     "views": 0,
+     "viewers": "0",
+     "engagements": "0",
+     "avg_watch": null,
+     "watch_time": null,
+     "net_follows": "0",
+     "url": "https://facebook.com/61597003921606/posts/pfbid0s8xhbh7ApgQn51KHNeQUg9MCh3djyfxC1d8cYJC2q4yxk7KiuQnbSSWZgHVyQLEZl/"
+    },
+    {
      "caption": "Mukbangin — Episode 2",
      "published_wib": "30 Dec 19:15",
      "views": 168,
@@ -637,17 +648,6 @@
      "watch_time": "58s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1176018971881385/"
-    },
-    {
-     "caption": "Warung gurame yang takut viral?! 😱🐟 Rasanya ternyata seenak itu, pantas selalu ramai! Kali",
-     "published_wib": "27 Dec 13:15",
-     "views": 5,
-     "viewers": "4",
-     "engagements": "0",
-     "avg_watch": "6s",
-     "watch_time": "24s",
-     "net_follows": "0",
-     "url": "https://facebook.com/reel/1903440304336204/"
     }
    ],
    "status": "ok",
@@ -868,6 +868,17 @@
    },
    "recent_posts": [
     {
+     "caption": "As the year ends, what would you cook over an open fire to celebrate? Smoky, simple, and s",
+     "published_wib": "31 Dec 02:53",
+     "views": 0,
+     "viewers": "0",
+     "engagements": "0",
+     "avg_watch": null,
+     "watch_time": null,
+     "net_follows": "0",
+     "url": "https://facebook.com/61596586633710/posts/pfbid0cpxtHR81DLj9pHMxsoG4YR74y7pQHaRW5NJ4wGs8XWkX1TzVrPXWXeVJftU8EyZbl/"
+    },
+    {
      "caption": "Wild Ember — Whole Chicken Episode 1",
      "published_wib": "30 Dec 19:30",
      "views": 0,
@@ -893,7 +904,7 @@
      "caption": "Pressed chicken over open fire 🔥 Crispy skin, smoky flavor, and pure outdoor cooking satis",
      "published_wib": "28 Dec 19:30",
      "views": 213,
-     "viewers": "200",
+     "viewers": "201",
      "engagements": "2",
      "avg_watch": "10s",
      "watch_time": "36m 28s",
@@ -5493,6 +5504,25 @@
   },
   {
    "ts": "2026-12-31T02:40:39.916648+07:00",
+   "tbq": {
+    "views_28d": 7539,
+    "followers": 15
+   },
+   "mukbangin": {
+    "views_28d": 2301,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 490,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 213,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-31T02:55:35.528280+07:00",
    "tbq": {
     "views_28d": 7539,
     "followers": 15
