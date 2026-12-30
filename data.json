@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-31T00:55:34.966603+07:00",
- "updated_label": "31 Dec 2026 00:55 WIB",
+ "updated_at": "2026-12-31T01:10:41.498859+07:00",
+ "updated_label": "31 Dec 2026 01:10 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -149,14 +149,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 278,
+     "value": 280,
      "prior": 651,
      "change_pct": -57.0
     },
     "unique_viewers": {
-     "value": 225,
+     "value": 226,
      "prior": 572,
-     "change_pct": -61.0
+     "change_pct": -60.0
     },
     "engagement": {
      "value": 2,
@@ -187,8 +187,8 @@
      "breakdown": {
       "page_hosted_crosspost": "0",
       "page_hosted_share": "0",
-      "page_owned": "12",
-      "page_uploaded": "12",
+      "page_owned": "13",
+      "page_uploaded": "13",
       "page_uploaded_from_crossposts": "0",
       "page_uploaded_from_shares": "0"
      }
@@ -202,7 +202,7 @@
      "breakdown": {
       "follower": 4,
       "follower_share": "1.43%",
-      "non_follower": 275,
+      "non_follower": 276,
       "non_follower_share": "98.57%"
      }
     },
@@ -227,7 +227,7 @@
     {
      "caption": "Part terakhir mukbang bareng Aldo, sampai akhir tetap lahap! 😋 Part 3. Kalau porsi segini,",
      "published_wib": "30 Dec 12:15",
-     "views": 216,
+     "views": 218,
      "viewers": "174",
      "engagements": "2",
      "avg_watch": "15s",
@@ -475,14 +475,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 332,
+     "value": 343,
      "prior": 724,
-     "change_pct": -54.0
+     "change_pct": -53.0
     },
     "unique_viewers": {
-     "value": 320,
+     "value": 326,
      "prior": 689,
-     "change_pct": -54.0
+     "change_pct": -53.0
     },
     "engagement": {
      "value": 4,
@@ -528,7 +528,7 @@
      "breakdown": {
       "follower": 0,
       "follower_share": "0.00%",
-      "non_follower": 332,
+      "non_follower": 343,
       "non_follower_share": "100.00%"
      }
     },
@@ -5379,6 +5379,25 @@
   },
   {
    "ts": "2026-12-31T00:55:34.966603+07:00",
+   "tbq": {
+    "views_28d": 7538,
+    "followers": 15
+   },
+   "mukbangin": {
+    "views_28d": 2301,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 490,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 213,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-31T01:10:41.498859+07:00",
    "tbq": {
     "views_28d": 7538,
     "followers": 15
