@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-30T16:10:02.335709+07:00",
- "updated_label": "30 Dec 2026 16:10 WIB",
+ "updated_at": "2026-12-30T16:25:01.679324+07:00",
+ "updated_label": "30 Dec 2026 16:25 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -149,12 +149,12 @@
    },
    "last_1d": {
     "views": {
-     "value": 158,
+     "value": 163,
      "prior": 1507,
-     "change_pct": -90.0
+     "change_pct": -89.0
     },
     "unique_viewers": {
-     "value": 124,
+     "value": 128,
      "prior": 1262,
      "change_pct": -90.0
     },
@@ -202,7 +202,7 @@
      "breakdown": {
       "follower": 0,
       "follower_share": "0.00%",
-      "non_follower": 157,
+      "non_follower": 163,
       "non_follower_share": "100.00%"
      }
     },
@@ -217,11 +217,11 @@
     {
      "caption": "Part terakhir mukbang bareng Aldo, sampai akhir tetap lahap! 😋 Part 3. Kalau porsi segini,",
      "published_wib": "30 Dec 12:15",
-     "views": 42,
+     "views": 45,
      "viewers": "33",
      "engagements": "0",
-     "avg_watch": "12s",
-     "watch_time": "7m 4s",
+     "avg_watch": "11s",
+     "watch_time": "7m 43s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1202422352253373/"
     },
@@ -229,17 +229,17 @@
      "caption": "Jeroan empuk ketemu sambal pedas — ini sih definisi nambah nasi tanpa sadar. 🔥 Kalian tim ",
      "published_wib": "30 Dec 10:00",
      "views": 56,
-     "viewers": "52",
+     "viewers": "53",
      "engagements": "0",
-     "avg_watch": "10s",
-     "watch_time": "9m 24s",
+     "avg_watch": "11s",
+     "watch_time": "9m 47s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1662885561572002/"
     },
     {
      "caption": "Part terakhir natto, masih sanggup lanjut nggak nih? 😋 Part 3. Tim penasaran atau tim nyer",
      "published_wib": "30 Dec 07:30",
-     "views": 0,
+     "views": 1,
      "viewers": "0",
      "engagements": "0",
      "avg_watch": "0s",
@@ -306,7 +306,7 @@
      "caption": "Mukbang bareng Aldo, porsinya nggak main-main! 😋 Part 1. Kalau kalian, sanggup habisin sep",
      "published_wib": "28 Dec 12:15",
      "views": 12,
-     "viewers": "11",
+     "viewers": "12",
      "engagements": "0",
      "avg_watch": "13s",
      "watch_time": "2m 45s",
@@ -476,12 +476,12 @@
    },
    "last_1d": {
     "views": {
-     "value": 504,
+     "value": 505,
      "prior": 493,
      "change_pct": 2.0
     },
     "unique_viewers": {
-     "value": 478,
+     "value": 479,
      "prior": 464,
      "change_pct": 3.0
     },
@@ -529,7 +529,7 @@
      "breakdown": {
       "follower": 1,
       "follower_share": "0.20%",
-      "non_follower": 503,
+      "non_follower": 504,
       "non_follower_share": "99.80%"
      }
     },
@@ -805,14 +805,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 210,
+     "value": 211,
      "prior": 230,
-     "change_pct": -9.0
+     "change_pct": -8.0
     },
     "unique_viewers": {
-     "value": 206,
+     "value": 207,
      "prior": 205,
-     "change_pct": 0.0
+     "change_pct": 1.0
     },
     "engagement": {
      "value": 4,
@@ -843,8 +843,8 @@
      "breakdown": {
       "page_hosted_crosspost": "0",
       "page_hosted_share": "0",
-      "page_owned": "2",
-      "page_uploaded": "2",
+      "page_owned": "3",
+      "page_uploaded": "3",
       "page_uploaded_from_crossposts": "0",
       "page_uploaded_from_shares": "0"
      }
@@ -858,7 +858,7 @@
      "breakdown": {
       "follower": 2,
       "follower_share": "0.95%",
-      "non_follower": 208,
+      "non_follower": 209,
       "non_follower_share": "99.05%"
      }
     },
@@ -873,10 +873,10 @@
      "caption": "Pressed chicken, episode 2 — pressed over the embers until the skin turns deep golden and ",
      "published_wib": "29 Dec 19:30",
      "views": 211,
-     "viewers": "205",
+     "viewers": "206",
      "engagements": "4",
-     "avg_watch": "6s",
-     "watch_time": "21m 49s",
+     "avg_watch": "7s",
+     "watch_time": "24m 52s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/3798478440316204/"
     },
@@ -5218,6 +5218,25 @@
   },
   {
    "ts": "2026-12-30T16:10:02.335709+07:00",
+   "tbq": {
+    "views_28d": 7538,
+    "followers": 14
+   },
+   "mukbangin": {
+    "views_28d": 2173,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 490,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 213,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-30T16:25:01.679324+07:00",
    "tbq": {
     "views_28d": 7538,
     "followers": 14
