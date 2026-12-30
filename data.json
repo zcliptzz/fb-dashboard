@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-31T02:34:07.381437+07:00",
- "updated_label": "31 Dec 2026 02:34 WIB",
+ "updated_at": "2026-12-31T02:40:39.916648+07:00",
+ "updated_label": "31 Dec 2026 02:40 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -5455,6 +5455,44 @@
   },
   {
    "ts": "2026-12-31T02:34:07.381437+07:00",
+   "tbq": {
+    "views_28d": 7539,
+    "followers": 15
+   },
+   "mukbangin": {
+    "views_28d": 2301,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 490,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 213,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-31T02:34:07.807990+07:00",
+   "tbq": {
+    "views_28d": 7539,
+    "followers": 15
+   },
+   "mukbangin": {
+    "views_28d": 2301,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 490,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 213,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-31T02:40:39.916648+07:00",
    "tbq": {
     "views_28d": 7539,
     "followers": 15
