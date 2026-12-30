@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-31T05:55:35.935770+07:00",
- "updated_label": "31 Dec 2026 05:55 WIB",
+ "updated_at": "2026-12-31T06:10:21.844534+07:00",
+ "updated_label": "31 Dec 2026 06:10 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -219,7 +219,7 @@
      "caption": "Di hari terakhir tahun ini, menu pedas apa yang paling berkesan buat kalian? Ceritakan di ",
      "published_wib": "31 Dec 02:50",
      "views": 4,
-     "viewers": "2",
+     "viewers": "0",
      "engagements": "0",
      "avg_watch": null,
      "watch_time": null,
@@ -477,12 +477,12 @@
    },
    "last_1d": {
     "views": {
-     "value": 349,
+     "value": 350,
      "prior": 724,
      "change_pct": -52.0
     },
     "unique_viewers": {
-     "value": 331,
+     "value": 333,
      "prior": 689,
      "change_pct": -52.0
     },
@@ -530,7 +530,7 @@
      "breakdown": {
       "follower": 0,
       "follower_share": "0.00%",
-      "non_follower": 349,
+      "non_follower": 350,
       "non_follower_share": "100.00%"
      }
     },
@@ -5757,6 +5757,25 @@
   },
   {
    "ts": "2026-12-31T05:55:35.935770+07:00",
+   "tbq": {
+    "views_28d": 7539,
+    "followers": 15
+   },
+   "mukbangin": {
+    "views_28d": 2301,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 490,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 213,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-31T06:10:21.844534+07:00",
    "tbq": {
     "views_28d": 7539,
     "followers": 15
