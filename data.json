@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-01T01:10:33.246335+07:00",
- "updated_label": "01 Jan 2027 01:10 WIB",
+ "updated_at": "2027-01-01T01:25:25.960324+07:00",
+ "updated_label": "01 Jan 2027 01:25 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -151,14 +151,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 381,
+     "value": 387,
      "prior": 625,
-     "change_pct": -39.0
+     "change_pct": -38.0
     },
     "unique_viewers": {
-     "value": 323,
+     "value": 334,
      "prior": 500,
-     "change_pct": -35.0
+     "change_pct": -33.0
     },
     "engagement": {
      "value": 9,
@@ -166,9 +166,9 @@
      "change_pct": 50.0
     },
     "engagement_including_clicks": {
-     "value": 8,
+     "value": 9,
      "prior": 7,
-     "change_pct": 14.0
+     "change_pct": 29.0
     },
     "new_followers": {
      "value": 0,
@@ -203,9 +203,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 4,
-      "follower_share": "1.05%",
-      "non_follower": 377,
-      "non_follower_share": "98.95%"
+      "follower_share": "1.03%",
+      "non_follower": 383,
+      "non_follower_share": "98.97%"
      }
     },
     "published_content_by_type": {
@@ -218,11 +218,11 @@
     {
      "caption": "Ep 3/3 | Pedasnya masih sanggup? 🔥 | Credit: Tanboy",
      "published_wib": "31 Dec 20:30",
-     "views": 74,
-     "viewers": "51",
+     "views": 75,
+     "viewers": "68",
      "engagements": "0",
-     "avg_watch": "6s",
-     "watch_time": "7m 37s",
+     "avg_watch": "7s",
+     "watch_time": "8m 11s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1509611187780368/"
     },
@@ -240,11 +240,11 @@
     {
      "caption": "Ep 1/3 | Jengkol vs 5kg Mercon?! 🔥 | Credit: Tanboy",
      "published_wib": "31 Dec 12:15",
-     "views": 466,
-     "viewers": "393",
+     "views": 470,
+     "viewers": "409",
      "engagements": "9",
      "avg_watch": "10s",
-     "watch_time": "1h 6m 55s",
+     "watch_time": "1h 7m 46s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1019217624172742/"
     },
@@ -808,9 +808,9 @@
    },
    "last_1d": {
     "views": {
-     "value": 1,
+     "value": 2,
      "prior": 219,
-     "change_pct": -100.0
+     "change_pct": -99.0
     },
     "unique_viewers": {
      "value": 1,
@@ -859,10 +859,10 @@
     },
     "views_by_follower_status": {
      "breakdown": {
-      "follower": 0,
-      "follower_share": "0.00%",
+      "follower": 1,
+      "follower_share": "50.00%",
       "non_follower": 1,
-      "non_follower_share": "100.00%"
+      "non_follower_share": "50.00%"
      }
     },
     "published_content_by_type": {
@@ -878,8 +878,8 @@
      "views": 1,
      "viewers": "0",
      "engagements": "0",
-     "avg_watch": "0s",
-     "watch_time": "0s",
+     "avg_watch": "7s",
+     "watch_time": "7s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1206519408415720/"
     },
@@ -6411,6 +6411,25 @@
   },
   {
    "ts": "2027-01-01T01:10:33.246335+07:00",
+   "tbq": {
+    "views_28d": 7920,
+    "followers": 16
+   },
+   "mukbangin": {
+    "views_28d": 2307,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 497,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 214,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2027-01-01T01:25:25.960324+07:00",
    "tbq": {
     "views_28d": 7920,
     "followers": 16
