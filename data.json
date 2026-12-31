@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-01T00:25:24.111101+07:00",
- "updated_label": "01 Jan 2027 00:25 WIB",
+ "updated_at": "2027-01-01T01:06:48.709348+07:00",
+ "updated_label": "01 Jan 2027 01:06 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -40,7 +40,7 @@
      "change_pct": 50.0
     },
     "follower_count": {
-     "value": 15,
+     "value": 16,
      "prior": null,
      "change_pct": null
     },
@@ -108,7 +108,7 @@
      "change_pct": 300.0
     },
     "follower_count": {
-     "value": 15,
+     "value": 16,
      "prior": null,
      "change_pct": null
     },
@@ -151,14 +151,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 365,
+     "value": 381,
      "prior": 625,
-     "change_pct": -42.0
+     "change_pct": -39.0
     },
     "unique_viewers": {
-     "value": 312,
+     "value": 323,
      "prior": 500,
-     "change_pct": -38.0
+     "change_pct": -35.0
     },
     "engagement": {
      "value": 9,
@@ -176,7 +176,7 @@
      "change_pct": -100.0
     },
     "follower_count": {
-     "value": 15,
+     "value": 16,
      "prior": null,
      "change_pct": null
     },
@@ -203,9 +203,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 4,
-      "follower_share": "1.08%",
-      "non_follower": 365,
-      "non_follower_share": "98.92%"
+      "follower_share": "1.05%",
+      "non_follower": 377,
+      "non_follower_share": "98.95%"
      }
     },
     "published_content_by_type": {
@@ -218,11 +218,11 @@
     {
      "caption": "Ep 3/3 | Pedasnya masih sanggup? 🔥 | Credit: Tanboy",
      "published_wib": "31 Dec 20:30",
-     "views": 69,
-     "viewers": "42",
+     "views": 73,
+     "viewers": "51",
      "engagements": "0",
-     "avg_watch": "7s",
-     "watch_time": "7m 32s",
+     "avg_watch": "6s",
+     "watch_time": "7m 37s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1509611187780368/"
     },
@@ -240,11 +240,11 @@
     {
      "caption": "Ep 1/3 | Jengkol vs 5kg Mercon?! 🔥 | Credit: Tanboy",
      "published_wib": "31 Dec 12:15",
-     "views": 453,
-     "viewers": "389",
+     "views": 466,
+     "viewers": "393",
      "engagements": "9",
      "avg_watch": "10s",
-     "watch_time": "1h 6m",
+     "watch_time": "1h 6m 55s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1019217624172742/"
     },
@@ -591,7 +591,7 @@
     {
      "caption": "Burger segede ini, sekali gigit langsung penuh! Dagingnya tebal, kejunya meluber, rotinya ",
      "published_wib": "29 Dec 22:01",
-     "views": 7,
+     "views": 8,
      "viewers": "3",
      "engagements": "0",
      "avg_watch": null,
@@ -602,11 +602,11 @@
     {
      "caption": "Mukbangin — Episode 3 Menu andalan yang satu ini memang menggoda banget! Siapa yang ikut n",
      "published_wib": "29 Dec 19:15",
-     "views": 176,
-     "viewers": "174",
+     "views": 178,
+     "viewers": "176",
      "engagements": "0",
      "avg_watch": "2s",
-     "watch_time": "6m 53s",
+     "watch_time": "6m 54s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1247149337741758/"
     },
@@ -635,7 +635,7 @@
     {
      "caption": "Gurame cobek yang nggak bau lumpur, sambalnya nampol 🐟 Kalian tim gurame cobek atau gurame",
      "published_wib": "28 Dec 16:47",
-     "views": 7,
+     "views": 8,
      "viewers": "3",
      "engagements": "0",
      "avg_watch": null,
@@ -875,7 +875,7 @@
     {
      "caption": "Wild Ember — Whole Chicken Episode 2",
      "published_wib": "31 Dec 19:30",
-     "views": 0,
+     "views": 1,
      "viewers": "0",
      "engagements": "0",
      "avg_watch": "0s",
@@ -6376,6 +6376,25 @@
    "tbq": {
     "views_28d": 7920,
     "followers": 15
+   },
+   "mukbangin": {
+    "views_28d": 2307,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 497,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 214,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2027-01-01T01:06:48.709348+07:00",
+   "tbq": {
+    "views_28d": 7920,
+    "followers": 16
    },
    "mukbangin": {
     "views_28d": 2307,
