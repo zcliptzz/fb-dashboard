@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-01T01:06:48.709348+07:00",
- "updated_label": "01 Jan 2027 01:06 WIB",
+ "updated_at": "2027-01-01T01:10:33.246335+07:00",
+ "updated_label": "01 Jan 2027 01:10 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -218,7 +218,7 @@
     {
      "caption": "Ep 3/3 | Pedasnya masih sanggup? 🔥 | Credit: Tanboy",
      "published_wib": "31 Dec 20:30",
-     "views": 73,
+     "views": 74,
      "viewers": "51",
      "engagements": "0",
      "avg_watch": "6s",
@@ -6392,6 +6392,25 @@
   },
   {
    "ts": "2027-01-01T01:06:48.709348+07:00",
+   "tbq": {
+    "views_28d": 7920,
+    "followers": 16
+   },
+   "mukbangin": {
+    "views_28d": 2307,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 497,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 214,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2027-01-01T01:10:33.246335+07:00",
    "tbq": {
     "views_28d": 7920,
     "followers": 16
