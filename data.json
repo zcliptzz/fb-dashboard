@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-31T20:39:49.915417+07:00",
- "updated_label": "31 Dec 2026 20:39 WIB",
+ "updated_at": "2027-01-01T00:01:41.382297+07:00",
+ "updated_label": "01 Jan 2027 00:01 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -141,39 +141,36 @@
      }
     },
     "published_content_by_type": {
-     "breakdown": {
-      "photo": 13,
-      "reel": 51,
-      "story": 12,
-      "text": 1
-     }
+     "value": null,
+     "prior": null,
+     "change_pct": null
     }
    },
    "last_1d": {
     "views": {
-     "value": 724,
-     "prior": 652,
-     "change_pct": 11.0
+     "value": 348,
+     "prior": 625,
+     "change_pct": -44.0
     },
     "unique_viewers": {
-     "value": 592,
-     "prior": 573,
-     "change_pct": 3.0
+     "value": 296,
+     "prior": 500,
+     "change_pct": -41.0
     },
     "engagement": {
-     "value": 8,
-     "prior": 14,
-     "change_pct": -43.0
+     "value": 9,
+     "prior": 6,
+     "change_pct": 50.0
     },
     "engagement_including_clicks": {
-     "value": 11,
-     "prior": 9,
-     "change_pct": 22.0
+     "value": 8,
+     "prior": 7,
+     "change_pct": 14.0
     },
     "new_followers": {
-     "value": 1,
+     "value": 0,
      "prior": 1,
-     "change_pct": 0.0
+     "change_pct": -100.0
     },
     "follower_count": {
      "value": 15,
@@ -181,39 +178,36 @@
      "change_pct": null
     },
     "published_content": {
-     "value": 10,
-     "prior": 20,
-     "change_pct": -50.0
+     "value": 6,
+     "prior": 17,
+     "change_pct": -65.0
     },
     "one_minute_video_views": {
      "breakdown": {
       "page_hosted_crosspost": "0",
       "page_hosted_share": "0",
-      "page_owned": "14",
-      "page_uploaded": "14",
+      "page_owned": "1",
+      "page_uploaded": "1",
       "page_uploaded_from_crossposts": "0",
       "page_uploaded_from_shares": "0"
      }
     },
     "profile_visits": {
-     "value": 6,
-     "prior": 0,
-     "change_pct": null
+     "value": 3,
+     "prior": 3,
+     "change_pct": 0.0
     },
     "views_by_follower_status": {
      "breakdown": {
-      "follower": 6,
-      "follower_share": "0.83%",
-      "non_follower": 718,
-      "non_follower_share": "99.17%"
+      "follower": 3,
+      "follower_share": "0.86%",
+      "non_follower": 345,
+      "non_follower_share": "99.14%"
      }
     },
     "published_content_by_type": {
      "breakdown": {
-      "photo": 1,
-      "reel": 6,
-      "story": 2,
-      "text": 1
+      "reel": 6
      }
     }
    },
@@ -221,11 +215,11 @@
     {
      "caption": "Ep 3/3 | Pedasnya masih sanggup? 🔥 | Credit: Tanboy",
      "published_wib": "31 Dec 20:30",
-     "views": 0,
-     "viewers": "0",
+     "views": 63,
+     "viewers": "42",
      "engagements": "0",
-     "avg_watch": "0s",
-     "watch_time": "0s",
+     "avg_watch": "7s",
+     "watch_time": "6m 13s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1509611187780368/"
     },
@@ -233,7 +227,7 @@
      "caption": "Ep 2/3 | Dagingnya kayak dendeng? 🔥 | Credit: Tanboy",
      "published_wib": "31 Dec 17:30",
      "views": 1,
-     "viewers": "0",
+     "viewers": "1",
      "engagements": "0",
      "avg_watch": "1s",
      "watch_time": "1s",
@@ -243,30 +237,30 @@
     {
      "caption": "Ep 1/3 | Jengkol vs 5kg Mercon?! 🔥 | Credit: Tanboy",
      "published_wib": "31 Dec 12:15",
-     "views": 387,
-     "viewers": "316",
-     "engagements": "6",
+     "views": 449,
+     "viewers": "389",
+     "engagements": "9",
      "avg_watch": "10s",
-     "watch_time": "57m 12s",
-     "net_follows": "0",
+     "watch_time": null,
+     "net_follows": null,
      "url": "https://facebook.com/reel/1019217624172742/"
     },
     {
      "caption": "Di hari terakhir tahun ini, menu pedas apa yang paling berkesan buat kalian? Ceritakan di ",
      "published_wib": "31 Dec 02:50",
      "views": 7,
-     "viewers": "3",
+     "viewers": "4",
      "engagements": "0",
      "avg_watch": null,
      "watch_time": null,
      "net_follows": "0",
-     "url": "https://facebook.com/61596695504358/posts/pfbid02M9nixz45752fP12WsdGqJa4W7RvsAzwbsBoKLGThCM4kkok6sytbnUABPbXhA4eol/"
+     "url": "https://facebook.com/61596695504358/posts/pfbid0Hc9Y3pRiFk6T3qLSKkpdTopX5evoMuTDpBbN2M2JDS5TPYSUvpsajU7sHBLKvE8Jl/"
     },
     {
      "caption": "Sepiring nasi campur Bali, lauknya rame banget 🍛 Kalian tim lauk campur semua atau dipisah",
      "published_wib": "30 Dec 16:48",
      "views": 18,
-     "viewers": "2",
+     "viewers": "3",
      "engagements": "0",
      "avg_watch": null,
      "watch_time": null,
@@ -315,7 +309,7 @@
      "avg_watch": null,
      "watch_time": null,
      "net_follows": "0",
-     "url": "https://facebook.com/61596695504358/posts/pfbid02DwjTbAvoJdg1DcS3xsxyJN81za3QTBkNrekGM4YeUxq8gPcuDKXNTX8SA6qkhnwHl/"
+     "url": "https://facebook.com/61596695504358/posts/pfbid0AQ6Gg1JSTXDWhz1gmi7x1TSvTydjXCgyiCXWtQWSVzRu4SPtoJg2g86o3fHjoy3nl/"
     },
     {
      "caption": "Mukbang bareng Aldo lanjut lagi, makannya makin lahap! 😋 Part 2. Menurut kalian siapa yang",
@@ -482,24 +476,24 @@
    },
    "last_1d": {
     "views": {
-     "value": 392,
-     "prior": 724,
-     "change_pct": -46.0
+     "value": 152,
+     "prior": 803,
+     "change_pct": -81.0
     },
     "unique_viewers": {
-     "value": 355,
-     "prior": 689,
-     "change_pct": -48.0
+     "value": 144,
+     "prior": 746,
+     "change_pct": -81.0
     },
     "engagement": {
-     "value": 4,
-     "prior": 2,
-     "change_pct": 100.0
+     "value": 0,
+     "prior": 4,
+     "change_pct": -100.0
     },
     "engagement_including_clicks": {
-     "value": 4,
-     "prior": 3,
-     "change_pct": 33.0
+     "value": 0,
+     "prior": 5,
+     "change_pct": -100.0
     },
     "new_followers": {
      "value": 0,
@@ -512,16 +506,16 @@
      "change_pct": null
     },
     "published_content": {
-     "value": 9,
-     "prior": 15,
-     "change_pct": -40.0
+     "value": 4,
+     "prior": 12,
+     "change_pct": -67.0
     },
     "one_minute_video_views": {
      "breakdown": {
       "page_hosted_crosspost": "0",
       "page_hosted_share": "0",
-      "page_owned": "9",
-      "page_uploaded": "9",
+      "page_owned": "1",
+      "page_uploaded": "1",
       "page_uploaded_from_crossposts": "0",
       "page_uploaded_from_shares": "0"
      }
@@ -532,18 +526,14 @@
      "change_pct": null
     },
     "views_by_follower_status": {
-     "breakdown": {
-      "follower": 0,
-      "follower_share": "0.00%",
-      "non_follower": 392,
-      "non_follower_share": "100.00%"
-     }
+     "value": null,
+     "prior": null,
+     "change_pct": null
     },
     "published_content_by_type": {
      "breakdown": {
-      "reel": 6,
-      "story": 2,
-      "text": 1
+      "reel": 3,
+      "story": 1
      }
     }
    },
@@ -812,24 +802,24 @@
    },
    "last_1d": {
     "views": {
-     "value": 10,
-     "prior": 422,
-     "change_pct": -98.0
+     "value": 1,
+     "prior": 219,
+     "change_pct": -100.0
     },
     "unique_viewers": {
-     "value": 5,
-     "prior": 403,
-     "change_pct": -99.0
+     "value": 1,
+     "prior": 211,
+     "change_pct": -100.0
     },
     "engagement": {
-     "value": 1,
-     "prior": 6,
-     "change_pct": -83.0
+     "value": 0,
+     "prior": 5,
+     "change_pct": -100.0
     },
     "engagement_including_clicks": {
-     "value": 1,
-     "prior": 7,
-     "change_pct": -86.0
+     "value": 0,
+     "prior": 5,
+     "change_pct": -100.0
     },
     "new_followers": {
      "value": 0,
@@ -842,38 +832,36 @@
      "change_pct": null
     },
     "published_content": {
-     "value": 8,
-     "prior": 6,
-     "change_pct": 33.0
+     "value": 3,
+     "prior": 8,
+     "change_pct": -63.0
     },
     "one_minute_video_views": {
      "breakdown": {
       "page_hosted_crosspost": "0",
       "page_hosted_share": "0",
-      "page_owned": "1",
-      "page_uploaded": "1",
+      "page_owned": "0",
+      "page_uploaded": "0",
       "page_uploaded_from_crossposts": "0",
       "page_uploaded_from_shares": "0"
      }
     },
     "profile_visits": {
      "value": 0,
-     "prior": 6,
-     "change_pct": -100.0
+     "prior": 0,
+     "change_pct": null
     },
     "views_by_follower_status": {
      "breakdown": {
       "follower": 0,
       "follower_share": "0.00%",
-      "non_follower": 10,
+      "non_follower": 1,
       "non_follower_share": "100.00%"
      }
     },
     "published_content_by_type": {
      "breakdown": {
-      "reel": 6,
-      "story": 1,
-      "text": 1
+      "reel": 3
      }
     }
    },
@@ -914,8 +902,8 @@
     {
      "caption": "Pressed chicken, episode 2 — pressed over the embers until the skin turns deep golden and ",
      "published_wib": "29 Dec 19:30",
-     "views": 216,
-     "viewers": "207",
+     "views": 217,
+     "viewers": "208",
      "engagements": "4",
      "avg_watch": "7s",
      "watch_time": "24m 54s",
@@ -1122,14 +1110,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 1,
-     "prior": 1,
-     "change_pct": 0.0
+     "value": 0,
+     "prior": 2,
+     "change_pct": -100.0
     },
     "unique_viewers": {
-     "value": 1,
-     "prior": 1,
-     "change_pct": 0.0
+     "value": 0,
+     "prior": 2,
+     "change_pct": -100.0
     },
     "engagement": {
      "value": null,
@@ -1174,9 +1162,7 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 0,
-      "follower_share": "0.00%",
-      "non_follower": 1,
-      "non_follower_share": "100.00%"
+      "non_follower": 0
      }
     },
     "published_content_by_type": {
@@ -6286,6 +6272,44 @@
   },
   {
    "ts": "2026-12-31T20:39:49.915417+07:00",
+   "tbq": {
+    "views_28d": 7920,
+    "followers": 15
+   },
+   "mukbangin": {
+    "views_28d": 2307,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 497,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 214,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-31T20:40:33.954063+07:00",
+   "tbq": {
+    "views_28d": 7920,
+    "followers": 15
+   },
+   "mukbangin": {
+    "views_28d": 2307,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 497,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 214,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2027-01-01T00:01:41.382297+07:00",
    "tbq": {
     "views_28d": 7920,
     "followers": 15
