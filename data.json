@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-31T20:15:32.543688+07:00",
- "updated_label": "31 Dec 2026 20:15 WIB",
+ "updated_at": "2026-12-31T20:39:49.915417+07:00",
+ "updated_label": "31 Dec 2026 20:39 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -151,24 +151,24 @@
    },
    "last_1d": {
     "views": {
-     "value": 712,
+     "value": 724,
      "prior": 652,
-     "change_pct": 9.0
+     "change_pct": 11.0
     },
     "unique_viewers": {
-     "value": 588,
+     "value": 592,
      "prior": 573,
      "change_pct": 3.0
     },
     "engagement": {
-     "value": 9,
+     "value": 8,
      "prior": 14,
-     "change_pct": -36.0
+     "change_pct": -43.0
     },
     "engagement_including_clicks": {
-     "value": 10,
+     "value": 11,
      "prior": 9,
-     "change_pct": 11.0
+     "change_pct": 22.0
     },
     "new_followers": {
      "value": 1,
@@ -202,10 +202,10 @@
     },
     "views_by_follower_status": {
      "breakdown": {
-      "follower": 4,
-      "follower_share": "0.56%",
-      "non_follower": 711,
-      "non_follower_share": "99.44%"
+      "follower": 6,
+      "follower_share": "0.83%",
+      "non_follower": 718,
+      "non_follower_share": "99.17%"
      }
     },
     "published_content_by_type": {
@@ -219,10 +219,21 @@
    },
    "recent_posts": [
     {
+     "caption": "Ep 3/3 | Pedasnya masih sanggup? 🔥 | Credit: Tanboy",
+     "published_wib": "31 Dec 20:30",
+     "views": 0,
+     "viewers": "0",
+     "engagements": "0",
+     "avg_watch": "0s",
+     "watch_time": "0s",
+     "net_follows": "0",
+     "url": "https://facebook.com/reel/1509611187780368/"
+    },
+    {
      "caption": "Ep 2/3 | Dagingnya kayak dendeng? 🔥 | Credit: Tanboy",
      "published_wib": "31 Dec 17:30",
      "views": 1,
-     "viewers": "1",
+     "viewers": "0",
      "engagements": "0",
      "avg_watch": "1s",
      "watch_time": "1s",
@@ -232,11 +243,11 @@
     {
      "caption": "Ep 1/3 | Jengkol vs 5kg Mercon?! 🔥 | Credit: Tanboy",
      "published_wib": "31 Dec 12:15",
-     "views": 380,
-     "viewers": "333",
-     "engagements": "7",
+     "views": 387,
+     "viewers": "316",
+     "engagements": "6",
      "avg_watch": "10s",
-     "watch_time": "54m 52s",
+     "watch_time": "57m 12s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1019217624172742/"
     },
@@ -244,7 +255,7 @@
      "caption": "Di hari terakhir tahun ini, menu pedas apa yang paling berkesan buat kalian? Ceritakan di ",
      "published_wib": "31 Dec 02:50",
      "views": 7,
-     "viewers": "4",
+     "viewers": "3",
      "engagements": "0",
      "avg_watch": null,
      "watch_time": null,
@@ -255,7 +266,7 @@
      "caption": "Sepiring nasi campur Bali, lauknya rame banget 🍛 Kalian tim lauk campur semua atau dipisah",
      "published_wib": "30 Dec 16:48",
      "views": 18,
-     "viewers": "3",
+     "viewers": "2",
      "engagements": "0",
      "avg_watch": null,
      "watch_time": null,
@@ -316,17 +327,6 @@
      "watch_time": "1m 28s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/977825365266500/"
-    },
-    {
-     "caption": "Puyuh goreng sambal ini kecil-kecil tapi rasanya nendang banget. 🍗 Kalau sepiring ini dita",
-     "published_wib": "29 Dec 10:00",
-     "views": 98,
-     "viewers": "86",
-     "engagements": "1",
-     "avg_watch": "10s",
-     "watch_time": "14m 37s",
-     "net_follows": "0",
-     "url": "https://facebook.com/reel/1518207007124259/"
     }
    ],
    "status": "ok",
@@ -6267,6 +6267,25 @@
   },
   {
    "ts": "2026-12-31T20:15:32.543688+07:00",
+   "tbq": {
+    "views_28d": 7920,
+    "followers": 15
+   },
+   "mukbangin": {
+    "views_28d": 2307,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 497,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 214,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-31T20:39:49.915417+07:00",
    "tbq": {
     "views_28d": 7920,
     "followers": 15
