@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-31T15:55:34.047855+07:00",
- "updated_label": "31 Dec 2026 15:55 WIB",
+ "updated_at": "2026-12-31T16:10:33.743581+07:00",
+ "updated_label": "31 Dec 2026 16:10 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -15,7 +15,7 @@
    ],
    "last_28d": {
     "views": {
-     "value": 7919,
+     "value": 7920,
      "prior": 2943,
      "change_pct": 169.0
     },
@@ -83,7 +83,7 @@
    },
    "last_7d": {
     "views": {
-     "value": 4207,
+     "value": 4208,
      "prior": 649,
      "change_pct": 548.0
     },
@@ -151,14 +151,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 588,
+     "value": 595,
      "prior": 652,
-     "change_pct": -10.0
+     "change_pct": -9.0
     },
     "unique_viewers": {
-     "value": 481,
+     "value": 485,
      "prior": 573,
-     "change_pct": -16.0
+     "change_pct": -15.0
     },
     "engagement": {
      "value": 6,
@@ -166,9 +166,9 @@
      "change_pct": -57.0
     },
     "engagement_including_clicks": {
-     "value": 7,
+     "value": 8,
      "prior": 9,
-     "change_pct": -22.0
+     "change_pct": -11.0
     },
     "new_followers": {
      "value": 1,
@@ -204,7 +204,7 @@
      "breakdown": {
       "follower": 4,
       "follower_share": "0.68%",
-      "non_follower": 584,
+      "non_follower": 587,
       "non_follower_share": "99.32%"
      }
     },
@@ -221,11 +221,11 @@
     {
      "caption": "Ep 1/3 | Jengkol vs 5kg Mercon?! 🔥 | Credit: Tanboy",
      "published_wib": "31 Dec 12:15",
-     "views": 273,
-     "viewers": "227",
+     "views": 275,
+     "viewers": "160",
      "engagements": "4",
      "avg_watch": "10s",
-     "watch_time": "41m 38s",
+     "watch_time": "42m 9s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1019217624172742/"
     },
@@ -255,7 +255,7 @@
      "caption": "Part terakhir mukbang bareng Aldo, sampai akhir tetap lahap! 😋 Part 3. Kalau porsi segini,",
      "published_wib": "30 Dec 12:15",
      "views": 240,
-     "viewers": "221",
+     "viewers": "220",
      "engagements": "2",
      "avg_watch": "14s",
      "watch_time": "54m 44s",
@@ -510,9 +510,9 @@
      "change_pct": null
     },
     "published_content": {
-     "value": 5,
+     "value": 6,
      "prior": 15,
-     "change_pct": -67.0
+     "change_pct": -60.0
     },
     "one_minute_video_views": {
      "breakdown": {
@@ -6142,6 +6142,25 @@
    "ts": "2026-12-31T15:55:34.047855+07:00",
    "tbq": {
     "views_28d": 7919,
+    "followers": 15
+   },
+   "mukbangin": {
+    "views_28d": 2301,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 497,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 214,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-31T16:10:33.743581+07:00",
+   "tbq": {
+    "views_28d": 7920,
     "followers": 15
    },
    "mukbangin": {
