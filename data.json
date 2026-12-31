@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-31T15:40:37.955930+07:00",
- "updated_label": "31 Dec 2026 15:40 WIB",
+ "updated_at": "2026-12-31T15:55:34.047855+07:00",
+ "updated_label": "31 Dec 2026 15:55 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -156,9 +156,9 @@
      "change_pct": -10.0
     },
     "unique_viewers": {
-     "value": 470,
+     "value": 481,
      "prior": 573,
-     "change_pct": -18.0
+     "change_pct": -16.0
     },
     "engagement": {
      "value": 6,
@@ -189,8 +189,8 @@
      "breakdown": {
       "page_hosted_crosspost": "0",
       "page_hosted_share": "0",
-      "page_owned": "13",
-      "page_uploaded": "13",
+      "page_owned": "14",
+      "page_uploaded": "14",
       "page_uploaded_from_crossposts": "0",
       "page_uploaded_from_shares": "0"
      }
@@ -203,9 +203,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 4,
-      "follower_share": "0.69%",
-      "non_follower": 579,
-      "non_follower_share": "99.31%"
+      "follower_share": "0.68%",
+      "non_follower": 584,
+      "non_follower_share": "99.32%"
      }
     },
     "published_content_by_type": {
@@ -221,8 +221,8 @@
     {
      "caption": "Ep 1/3 | Jengkol vs 5kg Mercon?! 🔥 | Credit: Tanboy",
      "published_wib": "31 Dec 12:15",
-     "views": 268,
-     "viewers": "160",
+     "views": 273,
+     "viewers": "227",
      "engagements": "4",
      "avg_watch": "10s",
      "watch_time": "41m 38s",
@@ -255,7 +255,7 @@
      "caption": "Part terakhir mukbang bareng Aldo, sampai akhir tetap lahap! 😋 Part 3. Kalau porsi segini,",
      "published_wib": "30 Dec 12:15",
      "views": 240,
-     "viewers": "220",
+     "viewers": "221",
      "engagements": "2",
      "avg_watch": "14s",
      "watch_time": "54m 44s",
@@ -6121,6 +6121,25 @@
   },
   {
    "ts": "2026-12-31T15:40:37.955930+07:00",
+   "tbq": {
+    "views_28d": 7919,
+    "followers": 15
+   },
+   "mukbangin": {
+    "views_28d": 2301,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 497,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 214,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-31T15:55:34.047855+07:00",
    "tbq": {
     "views_28d": 7919,
     "followers": 15
