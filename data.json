@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-31T06:55:35.504646+07:00",
- "updated_label": "31 Dec 2026 06:55 WIB",
+ "updated_at": "2026-12-31T07:10:41.060827+07:00",
+ "updated_label": "31 Dec 2026 07:10 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -219,7 +219,7 @@
      "caption": "Di hari terakhir tahun ini, menu pedas apa yang paling berkesan buat kalian? Ceritakan di ",
      "published_wib": "31 Dec 02:50",
      "views": 4,
-     "viewers": "0",
+     "viewers": "2",
      "engagements": "0",
      "avg_watch": null,
      "watch_time": null,
@@ -241,7 +241,7 @@
      "caption": "Part terakhir mukbang bareng Aldo, sampai akhir tetap lahap! 😋 Part 3. Kalau porsi segini,",
      "published_wib": "30 Dec 12:15",
      "views": 225,
-     "viewers": "205",
+     "viewers": "202",
      "engagements": "2",
      "avg_watch": "15s",
      "watch_time": "52m 36s",
@@ -482,9 +482,9 @@
      "change_pct": -51.0
     },
     "unique_viewers": {
-     "value": 334,
+     "value": 336,
      "prior": 689,
-     "change_pct": -52.0
+     "change_pct": -51.0
     },
     "engagement": {
      "value": 4,
@@ -807,7 +807,7 @@
    },
    "last_1d": {
     "views": {
-     "value": 9,
+     "value": 10,
      "prior": 422,
      "change_pct": -98.0
     },
@@ -876,7 +876,7 @@
     {
      "caption": "As the year ends, what would you cook over an open fire to celebrate? Smoky, simple, and s",
      "published_wib": "31 Dec 02:53",
-     "views": 0,
+     "views": 1,
      "viewers": "0",
      "engagements": "0",
      "avg_watch": null,
@@ -5833,6 +5833,25 @@
   },
   {
    "ts": "2026-12-31T06:55:35.504646+07:00",
+   "tbq": {
+    "views_28d": 7540,
+    "followers": 15
+   },
+   "mukbangin": {
+    "views_28d": 2301,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 490,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 213,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2026-12-31T07:10:41.060827+07:00",
    "tbq": {
     "views_28d": 7540,
     "followers": 15
