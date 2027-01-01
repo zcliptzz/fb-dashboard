@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-02T02:10:23.821795+07:00",
- "updated_label": "02 Jan 2027 02:10 WIB",
+ "updated_at": "2027-01-02T02:27:13.438564+07:00",
+ "updated_label": "02 Jan 2027 02:27 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -229,7 +229,7 @@
     {
      "caption": "Ep 2/3 — Katanya kurang pedas, sambalnya ditambah lagi. Sambal sedang atau super pedas? Cr",
      "published_wib": "01 Jan 17:30",
-     "views": 225,
+     "views": 228,
      "viewers": "176",
      "engagements": "0",
      "avg_watch": "9s",
@@ -479,12 +479,12 @@
    },
    "last_1d": {
     "views": {
-     "value": 407,
+     "value": 408,
      "prior": 677,
      "change_pct": -40.0
     },
     "unique_viewers": {
-     "value": 373,
+     "value": 374,
      "prior": 646,
      "change_pct": -42.0
     },
@@ -532,7 +532,7 @@
      "breakdown": {
       "follower": 2,
       "follower_share": "0.49%",
-      "non_follower": 405,
+      "non_follower": 406,
       "non_follower_share": "99.51%"
      }
     },
@@ -807,14 +807,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 306,
+     "value": 307,
      "prior": 14,
-     "change_pct": 2086.0
+     "change_pct": 2093.0
     },
     "unique_viewers": {
-     "value": 296,
+     "value": 298,
      "prior": 9,
-     "change_pct": 3189.0
+     "change_pct": 3211.0
     },
     "engagement": {
      "value": 2,
@@ -860,7 +860,7 @@
      "breakdown": {
       "follower": 1,
       "follower_share": "0.33%",
-      "non_follower": 305,
+      "non_follower": 306,
       "non_follower_share": "99.67%"
      }
     },
@@ -874,8 +874,8 @@
     {
      "caption": "Ep 1/3 — A whole beef leg over open fire. Rare or well-done? Follow Wild Ember Cooking. Cr",
      "published_wib": "01 Jan 19:30",
-     "views": 306,
-     "viewers": "280",
+     "views": 308,
+     "viewers": "296",
      "engagements": "2",
      "avg_watch": "7s",
      "watch_time": "37m 37s",
@@ -7370,6 +7370,25 @@
   },
   {
    "ts": "2027-01-02T02:10:23.821795+07:00",
+   "tbq": {
+    "views_28d": 7810,
+    "followers": 16
+   },
+   "mukbangin": {
+    "views_28d": 2595,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 499,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 214,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2027-01-02T02:27:13.438564+07:00",
    "tbq": {
     "views_28d": 7810,
     "followers": 16
