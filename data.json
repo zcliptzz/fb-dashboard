@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-01T14:55:33.675122+07:00",
- "updated_label": "01 Jan 2027 14:55 WIB",
+ "updated_at": "2027-01-01T15:10:38.655689+07:00",
+ "updated_label": "01 Jan 2027 15:10 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -15,29 +15,29 @@
    ],
    "last_28d": {
     "views": {
-     "value": 7920,
-     "prior": 2943,
-     "change_pct": 169.0
+     "value": 7796,
+     "prior": 3653,
+     "change_pct": 113.0
     },
     "unique_viewers": {
-     "value": 6287,
-     "prior": 2588,
-     "change_pct": 143.0
+     "value": 6108,
+     "prior": 3168,
+     "change_pct": 93.0
     },
     "engagement": {
-     "value": 59,
-     "prior": 25,
-     "change_pct": 136.0
+     "value": 65,
+     "prior": 31,
+     "change_pct": 110.0
     },
     "engagement_including_clicks": {
-     "value": 87,
-     "prior": 29,
-     "change_pct": 200.0
+     "value": 92,
+     "prior": 35,
+     "change_pct": 163.0
     },
     "new_followers": {
-     "value": 9,
+     "value": 10,
      "prior": 6,
-     "change_pct": 50.0
+     "change_pct": 67.0
     },
     "follower_count": {
      "value": 16,
@@ -45,67 +45,67 @@
      "change_pct": null
     },
     "published_content": {
-     "value": 146,
-     "prior": 48,
-     "change_pct": 204.0
+     "value": 151,
+     "prior": 51,
+     "change_pct": 196.0
     },
     "one_minute_video_views": {
      "breakdown": {
       "page_hosted_crosspost": "0",
       "page_hosted_share": "0",
-      "page_owned": "221",
-      "page_uploaded": "221",
+      "page_owned": "194",
+      "page_uploaded": "194",
       "page_uploaded_from_crossposts": "0",
       "page_uploaded_from_shares": "0"
      }
     },
     "profile_visits": {
-     "value": 32,
-     "prior": 1,
-     "change_pct": 3100.0
+     "value": 29,
+     "prior": 7,
+     "change_pct": 314.0
     },
     "views_by_follower_status": {
      "breakdown": {
-      "follower": 60,
-      "follower_share": "0.76%",
-      "non_follower": 7860,
-      "non_follower_share": "99.24%"
+      "follower": 61,
+      "follower_share": "0.78%",
+      "non_follower": 7717,
+      "non_follower_share": "99.22%"
      }
     },
     "published_content_by_type": {
      "breakdown": {
       "photo": 13,
-      "reel": 120,
-      "story": 12,
+      "reel": 124,
+      "story": 13,
       "text": 1
      }
     }
    },
    "last_7d": {
     "views": {
-     "value": 4208,
-     "prior": 649,
-     "change_pct": 548.0
+     "value": 3570,
+     "prior": 1850,
+     "change_pct": 93.0
     },
     "unique_viewers": {
-     "value": 3108,
-     "prior": 568,
-     "change_pct": 447.0
+     "value": 2740,
+     "prior": 1476,
+     "change_pct": 86.0
     },
     "engagement": {
-     "value": 31,
-     "prior": 2,
-     "change_pct": 1450.0
+     "value": 42,
+     "prior": 3,
+     "change_pct": 1300.0
     },
     "engagement_including_clicks": {
-     "value": 58,
-     "prior": 2,
-     "change_pct": 2800.0
+     "value": 59,
+     "prior": 12,
+     "change_pct": 392.0
     },
     "new_followers": {
      "value": 4,
-     "prior": 1,
-     "change_pct": 300.0
+     "prior": 2,
+     "change_pct": 100.0
     },
     "follower_count": {
      "value": 16,
@@ -113,37 +113,37 @@
      "change_pct": null
     },
     "published_content": {
-     "value": 77,
-     "prior": 15,
-     "change_pct": 413.0
+     "value": 68,
+     "prior": 32,
+     "change_pct": 113.0
     },
     "one_minute_video_views": {
      "breakdown": {
       "page_hosted_crosspost": "0",
       "page_hosted_share": "0",
-      "page_owned": "108",
-      "page_uploaded": "108",
+      "page_owned": "102",
+      "page_uploaded": "102",
       "page_uploaded_from_crossposts": "0",
       "page_uploaded_from_shares": "0"
      }
     },
     "profile_visits": {
      "value": 17,
-     "prior": 3,
-     "change_pct": 467.0
+     "prior": 6,
+     "change_pct": 183.0
     },
     "views_by_follower_status": {
      "breakdown": {
       "follower": 26,
-      "follower_share": "0.62%",
-      "non_follower": 4182,
-      "non_follower_share": "99.38%"
+      "follower_share": "0.73%",
+      "non_follower": 3526,
+      "non_follower_share": "99.27%"
      }
     },
     "published_content_by_type": {
      "breakdown": {
-      "photo": 13,
-      "reel": 51,
+      "photo": 3,
+      "reel": 52,
       "story": 12,
       "text": 1
      }
@@ -151,14 +151,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 559,
+     "value": 586,
      "prior": 625,
-     "change_pct": -11.0
+     "change_pct": -6.0
     },
     "unique_viewers": {
-     "value": 478,
+     "value": 485,
      "prior": 500,
-     "change_pct": -4.0
+     "change_pct": -3.0
     },
     "engagement": {
      "value": 12,
@@ -219,11 +219,11 @@
     {
      "caption": "Ep 1/3 — Belut kering dicocol sambal cabai 30. Tim belut kering atau belut basah? / Crispy",
      "published_wib": "01 Jan 12:15",
-     "views": 31,
+     "views": 77,
      "viewers": "2",
      "engagements": "0",
      "avg_watch": "12s",
-     "watch_time": "1m 27s",
+     "watch_time": "6m 9s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/2246730716217650/"
     },
@@ -480,14 +480,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 162,
+     "value": 287,
      "prior": 803,
-     "change_pct": -80.0
+     "change_pct": -64.0
     },
     "unique_viewers": {
-     "value": 154,
+     "value": 273,
      "prior": 746,
-     "change_pct": -79.0
+     "change_pct": -63.0
     },
     "engagement": {
      "value": 0,
@@ -518,8 +518,8 @@
      "breakdown": {
       "page_hosted_crosspost": "0",
       "page_hosted_share": "0",
-      "page_owned": "1",
-      "page_uploaded": "1",
+      "page_owned": "3",
+      "page_uploaded": "3",
       "page_uploaded_from_crossposts": "0",
       "page_uploaded_from_shares": "0"
      }
@@ -532,9 +532,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 1,
-      "follower_share": "0.62%",
-      "non_follower": 161,
-      "non_follower_share": "99.38%"
+      "follower_share": "0.35%",
+      "non_follower": 286,
+      "non_follower_share": "99.65%"
      }
     },
     "published_content_by_type": {
@@ -548,11 +548,11 @@
     {
      "caption": "Ep 1/3 — Nasi Padang instan rasa Pagi Sore, rendangnya empuk nggak? Rendang instan atau wa",
      "published_wib": "01 Jan 12:15",
-     "views": 2,
-     "viewers": "2",
+     "views": 134,
+     "viewers": "3",
      "engagements": "0",
-     "avg_watch": "8s",
-     "watch_time": "17s",
+     "avg_watch": "5s",
+     "watch_time": "11m 58s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1445974254283779/"
     },
@@ -673,12 +673,12 @@
    ],
    "last_28d": {
     "views": {
-     "value": 497,
-     "prior": 4826,
+     "value": 499,
+     "prior": 4828,
      "change_pct": -90.0
     },
     "unique_viewers": {
-     "value": 422,
+     "value": 424,
      "prior": 4117,
      "change_pct": -90.0
     },
@@ -703,9 +703,9 @@
      "change_pct": null
     },
     "published_content": {
-     "value": 20,
+     "value": 23,
      "prior": 160,
-     "change_pct": -88.0
+     "change_pct": -86.0
     },
     "one_minute_video_views": {
      "breakdown": {
@@ -725,15 +725,15 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 16,
-      "follower_share": "3.22%",
-      "non_follower": 481,
-      "non_follower_share": "96.78%"
+      "follower_share": "3.21%",
+      "non_follower": 483,
+      "non_follower_share": "96.79%"
      }
     },
     "published_content_by_type": {
      "breakdown": {
       "photo": 4,
-      "reel": 12,
+      "reel": 15,
       "story": 2,
       "text": 2
      }
@@ -741,14 +741,14 @@
    },
    "last_7d": {
     "views": {
-     "value": 468,
+     "value": 472,
      "prior": 13,
-     "change_pct": 3500.0
+     "change_pct": 3531.0
     },
     "unique_viewers": {
-     "value": 406,
+     "value": 409,
      "prior": 7,
-     "change_pct": 5700.0
+     "change_pct": 5743.0
     },
     "engagement": {
      "value": 11,
@@ -771,9 +771,9 @@
      "change_pct": null
     },
     "published_content": {
-     "value": 18,
+     "value": 21,
      "prior": 1,
-     "change_pct": 1700.0
+     "change_pct": 2000.0
     },
     "one_minute_video_views": {
      "breakdown": {
@@ -792,16 +792,16 @@
     },
     "views_by_follower_status": {
      "breakdown": {
-      "follower": 11,
-      "follower_share": "2.35%",
-      "non_follower": 457,
-      "non_follower_share": "97.65%"
+      "follower": 12,
+      "follower_share": "2.54%",
+      "non_follower": 460,
+      "non_follower_share": "97.46%"
      }
     },
     "published_content_by_type": {
      "breakdown": {
       "photo": 2,
-      "reel": 12,
+      "reel": 15,
       "story": 2,
       "text": 2
      }
@@ -6783,6 +6783,25 @@
    },
    "wild-ember": {
     "views_28d": 497,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 214,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2027-01-01T15:10:38.655689+07:00",
+   "tbq": {
+    "views_28d": 7796,
+    "followers": 16
+   },
+   "mukbangin": {
+    "views_28d": 2307,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 499,
     "followers": 2
    },
    "world-is-calm": {
