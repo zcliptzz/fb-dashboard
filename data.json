@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-02T06:25:20.632715+07:00",
- "updated_label": "02 Jan 2027 06:25 WIB",
+ "updated_at": "2027-01-02T06:31:03.739980+07:00",
+ "updated_label": "02 Jan 2027 06:31 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -151,7 +151,7 @@
    },
    "last_1d": {
     "views": {
-     "value": 739,
+     "value": 742,
      "prior": 1089,
      "change_pct": -32.0
     },
@@ -218,18 +218,18 @@
     {
      "caption": "Ep 3/3 — Belut elek semi-basah, pertama kali dicoba. Goreng kering atau elek? Credit: Tanb",
      "published_wib": "01 Jan 20:30",
-     "views": 278,
-     "viewers": "241",
+     "views": 282,
+     "viewers": "248",
      "engagements": "0",
      "avg_watch": "9s",
-     "watch_time": "37m 10s",
+     "watch_time": "37m 44s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1061752060303853/"
     },
     {
      "caption": "Ep 2/3 — Katanya kurang pedas, sambalnya ditambah lagi. Sambal sedang atau super pedas? Cr",
      "published_wib": "01 Jan 17:30",
-     "views": 229,
+     "views": 230,
      "viewers": "199",
      "engagements": "1",
      "avg_watch": "9s",
@@ -241,7 +241,7 @@
      "caption": "Ep 1/3 — Belut kering dicocol sambal cabai 30. Tim belut kering atau belut basah? / Crispy",
      "published_wib": "01 Jan 12:15",
      "views": 261,
-     "viewers": "226",
+     "viewers": "227",
      "engagements": "1",
      "avg_watch": "11s",
      "watch_time": "42m 2s",
@@ -807,14 +807,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 335,
+     "value": 336,
      "prior": 14,
-     "change_pct": 2293.0
+     "change_pct": 2300.0
     },
     "unique_viewers": {
-     "value": 327,
+     "value": 328,
      "prior": 9,
-     "change_pct": 3533.0
+     "change_pct": 3544.0
     },
     "engagement": {
      "value": 2,
@@ -875,10 +875,10 @@
      "caption": "Ep 1/3 — A whole beef leg over open fire. Rare or well-done? Follow Wild Ember Cooking. Cr",
      "published_wib": "01 Jan 19:30",
      "views": 335,
-     "viewers": "326",
+     "viewers": "327",
      "engagements": "2",
      "avg_watch": "7s",
-     "watch_time": "39m 27s",
+     "watch_time": "39m 28s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1923459345489530/"
     },
@@ -7617,6 +7617,25 @@
   },
   {
    "ts": "2027-01-02T06:25:20.632715+07:00",
+   "tbq": {
+    "views_28d": 7810,
+    "followers": 17
+   },
+   "mukbangin": {
+    "views_28d": 2595,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 499,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 214,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2027-01-02T06:31:03.739980+07:00",
    "tbq": {
     "views_28d": 7810,
     "followers": 17
