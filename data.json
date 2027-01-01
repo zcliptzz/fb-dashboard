@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-01T19:25:32.455374+07:00",
- "updated_label": "01 Jan 2027 19:25 WIB",
+ "updated_at": "2027-01-01T19:40:36.291815+07:00",
+ "updated_label": "01 Jan 2027 19:40 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -151,9 +151,9 @@
    },
    "last_1d": {
     "views": {
-     "value": 819,
+     "value": 825,
      "prior": 625,
-     "change_pct": 31.0
+     "change_pct": 32.0
     },
     "unique_viewers": {
      "value": 692,
@@ -204,7 +204,7 @@
      "breakdown": {
       "follower": 6,
       "follower_share": "0.73%",
-      "non_follower": 813,
+      "non_follower": 819,
       "non_follower_share": "99.27%"
      }
     },
@@ -219,22 +219,22 @@
     {
      "caption": "Ep 2/3 — Katanya kurang pedas, sambalnya ditambah lagi. Sambal sedang atau super pedas? Cr",
      "published_wib": "01 Jan 17:30",
-     "views": 35,
-     "viewers": "25",
+     "views": 92,
+     "viewers": "30",
      "engagements": "0",
      "avg_watch": "10s",
-     "watch_time": "4m 28s",
+     "watch_time": "5m 5s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1510754521258149/"
     },
     {
      "caption": "Ep 1/3 — Belut kering dicocol sambal cabai 30. Tim belut kering atau belut basah? / Crispy",
      "published_wib": "01 Jan 12:15",
-     "views": 231,
-     "viewers": "201",
+     "views": 232,
+     "viewers": "202",
      "engagements": "1",
      "avg_watch": "10s",
-     "watch_time": "35m 23s",
+     "watch_time": "35m 35s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/2246730716217650/"
     },
@@ -480,7 +480,7 @@
    },
    "last_1d": {
     "views": {
-     "value": 313,
+     "value": 314,
      "prior": 803,
      "change_pct": -61.0
     },
@@ -533,7 +533,7 @@
      "breakdown": {
       "follower": 1,
       "follower_share": "0.32%",
-      "non_follower": 309,
+      "non_follower": 312,
       "non_follower_share": "99.68%"
      }
     },
@@ -873,6 +873,17 @@
     }
    },
    "recent_posts": [
+    {
+     "caption": "Ep 1/3 — A whole beef leg over open fire. Rare or well-done? Follow Wild Ember Cooking. Cr",
+     "published_wib": "01 Jan 19:30",
+     "views": 1,
+     "viewers": "0",
+     "engagements": "0",
+     "avg_watch": "0s",
+     "watch_time": "0s",
+     "net_follows": "0",
+     "url": "https://facebook.com/reel/1923459345489530/"
+    },
     {
      "caption": "Wild Ember — Whole Chicken Episode 2",
      "published_wib": "31 Dec 19:30",
@@ -6963,6 +6974,25 @@
   },
   {
    "ts": "2027-01-01T19:25:32.455374+07:00",
+   "tbq": {
+    "views_28d": 7806,
+    "followers": 16
+   },
+   "mukbangin": {
+    "views_28d": 2594,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 499,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 214,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2027-01-01T19:40:36.291815+07:00",
    "tbq": {
     "views_28d": 7806,
     "followers": 16
