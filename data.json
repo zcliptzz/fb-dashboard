@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-02T02:40:23.088847+07:00",
- "updated_label": "02 Jan 2027 02:40 WIB",
+ "updated_at": "2027-01-02T03:00:03.529723+07:00",
+ "updated_label": "02 Jan 2027 03:00 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -151,9 +151,9 @@
    },
    "last_1d": {
     "views": {
-     "value": 679,
+     "value": 682,
      "prior": 1089,
-     "change_pct": -38.0
+     "change_pct": -37.0
     },
     "unique_viewers": {
      "value": 592,
@@ -204,7 +204,7 @@
      "breakdown": {
       "follower": 1,
       "follower_share": "0.15%",
-      "non_follower": 678,
+      "non_follower": 681,
       "non_follower_share": "99.85%"
      }
     },
@@ -218,7 +218,7 @@
     {
      "caption": "Ep 3/3 — Belut elek semi-basah, pertama kali dicoba. Goreng kering atau elek? Credit: Tanb",
      "published_wib": "01 Jan 20:30",
-     "views": 216,
+     "views": 218,
      "viewers": "202",
      "engagements": "0",
      "avg_watch": "8s",
@@ -233,7 +233,7 @@
      "viewers": "198",
      "engagements": "1",
      "avg_watch": "9s",
-     "watch_time": "32m 7s",
+     "watch_time": "32m 20s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1510754521258149/"
     },
@@ -296,7 +296,7 @@
      "caption": "Sepiring nasi campur Bali, lauknya rame banget 🍛 Kalian tim lauk campur semua atau dipisah",
      "published_wib": "30 Dec 16:48",
      "views": 21,
-     "viewers": "4",
+     "viewers": "5",
      "engagements": "0",
      "avg_watch": null,
      "watch_time": null,
@@ -807,14 +807,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 309,
+     "value": 311,
      "prior": 14,
-     "change_pct": 2107.0
+     "change_pct": 2121.0
     },
     "unique_viewers": {
-     "value": 299,
+     "value": 300,
      "prior": 9,
-     "change_pct": 3222.0
+     "change_pct": 3233.0
     },
     "engagement": {
      "value": 2,
@@ -859,9 +859,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 1,
-      "follower_share": "0.33%",
-      "non_follower": 306,
-      "non_follower_share": "99.67%"
+      "follower_share": "0.32%",
+      "non_follower": 309,
+      "non_follower_share": "99.68%"
      }
     },
     "published_content_by_type": {
@@ -874,11 +874,11 @@
     {
      "caption": "Ep 1/3 — A whole beef leg over open fire. Rare or well-done? Follow Wild Ember Cooking. Cr",
      "published_wib": "01 Jan 19:30",
-     "views": 309,
-     "viewers": "296",
+     "views": 313,
+     "viewers": "299",
      "engagements": "2",
      "avg_watch": "7s",
-     "watch_time": "38m 1s",
+     "watch_time": "38m 7s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1923459345489530/"
     },
@@ -7408,6 +7408,25 @@
   },
   {
    "ts": "2027-01-02T02:40:23.088847+07:00",
+   "tbq": {
+    "views_28d": 7810,
+    "followers": 16
+   },
+   "mukbangin": {
+    "views_28d": 2595,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 499,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 214,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2027-01-02T03:00:03.529723+07:00",
    "tbq": {
     "views_28d": 7810,
     "followers": 16
