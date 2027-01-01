@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-01T14:01:01.433740+07:00",
- "updated_label": "01 Jan 2027 14:01 WIB",
+ "updated_at": "2027-01-01T14:12:16.757162+07:00",
+ "updated_label": "01 Jan 2027 14:12 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -151,7 +151,7 @@
    },
    "last_1d": {
     "views": {
-     "value": 548,
+     "value": 550,
      "prior": 625,
      "change_pct": -12.0
     },
@@ -204,7 +204,7 @@
      "breakdown": {
       "follower": 5,
       "follower_share": "0.91%",
-      "non_follower": 543,
+      "non_follower": 545,
       "non_follower_share": "99.09%"
      }
     },
@@ -219,7 +219,7 @@
     {
      "caption": "Ep 1/3 — Belut kering dicocol sambal cabai 30. Tim belut kering atau belut basah? / Crispy",
      "published_wib": "01 Jan 12:15",
-     "views": 3,
+     "views": 6,
      "viewers": "2",
      "engagements": "0",
      "avg_watch": "2s",
@@ -256,7 +256,7 @@
      "viewers": "470",
      "engagements": "10",
      "avg_watch": "9s",
-     "watch_time": "1h 14m 17s",
+     "watch_time": "1h 14m 19s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1019217624172742/"
     },
@@ -6697,6 +6697,25 @@
   },
   {
    "ts": "2027-01-01T14:01:01.433740+07:00",
+   "tbq": {
+    "views_28d": 7920,
+    "followers": 16
+   },
+   "mukbangin": {
+    "views_28d": 2307,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 497,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 214,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2027-01-01T14:12:16.757162+07:00",
    "tbq": {
     "views_28d": 7920,
     "followers": 16
