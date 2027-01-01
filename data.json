@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-01T19:40:36.291815+07:00",
- "updated_label": "01 Jan 2027 19:40 WIB",
+ "updated_at": "2027-01-01T21:24:18.360180+07:00",
+ "updated_label": "01 Jan 2027 21:24 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -151,14 +151,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 825,
+     "value": 993,
      "prior": 625,
-     "change_pct": 32.0
+     "change_pct": 59.0
     },
     "unique_viewers": {
-     "value": 692,
+     "value": 837,
      "prior": 500,
-     "change_pct": 38.0
+     "change_pct": 67.0
     },
     "engagement": {
      "value": 13,
@@ -181,9 +181,9 @@
      "change_pct": null
     },
     "published_content": {
-     "value": 9,
+     "value": 10,
      "prior": 17,
-     "change_pct": -47.0
+     "change_pct": -41.0
     },
     "one_minute_video_views": {
      "breakdown": {
@@ -196,78 +196,89 @@
      }
     },
     "profile_visits": {
-     "value": 3,
+     "value": 6,
      "prior": 3,
-     "change_pct": 0.0
+     "change_pct": 100.0
     },
     "views_by_follower_status": {
      "breakdown": {
       "follower": 6,
-      "follower_share": "0.73%",
-      "non_follower": 819,
-      "non_follower_share": "99.27%"
+      "follower_share": "0.60%",
+      "non_follower": 990,
+      "non_follower_share": "99.40%"
      }
     },
     "published_content_by_type": {
      "breakdown": {
-      "reel": 8,
+      "reel": 9,
       "story": 1
      }
     }
    },
    "recent_posts": [
     {
+     "caption": "Ep 3/3 — Belut elek semi-basah, pertama kali dicoba. Goreng kering atau elek? Credit: Tanb",
+     "published_wib": "01 Jan 20:30",
+     "views": 1,
+     "viewers": "0",
+     "engagements": "0",
+     "avg_watch": "0s",
+     "watch_time": "0s",
+     "net_follows": "0",
+     "url": "https://facebook.com/reel/1061752060303853/"
+    },
+    {
      "caption": "Ep 2/3 — Katanya kurang pedas, sambalnya ditambah lagi. Sambal sedang atau super pedas? Cr",
      "published_wib": "01 Jan 17:30",
-     "views": 92,
-     "viewers": "30",
+     "views": 184,
+     "viewers": "25",
      "engagements": "0",
-     "avg_watch": "10s",
-     "watch_time": "5m 5s",
+     "avg_watch": "8s",
+     "watch_time": "23m 3s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1510754521258149/"
     },
     {
      "caption": "Ep 1/3 — Belut kering dicocol sambal cabai 30. Tim belut kering atau belut basah? / Crispy",
      "published_wib": "01 Jan 12:15",
-     "views": 232,
-     "viewers": "202",
+     "views": 241,
+     "viewers": "201",
      "engagements": "1",
      "avg_watch": "10s",
-     "watch_time": "35m 35s",
+     "watch_time": "37m 50s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/2246730716217650/"
     },
     {
      "caption": "Ep 3/3 | Pedasnya masih sanggup? 🔥 | Credit: Tanboy",
      "published_wib": "31 Dec 20:30",
-     "views": 159,
+     "views": 160,
      "viewers": "146",
      "engagements": "2",
      "avg_watch": "6s",
-     "watch_time": "16m 47s",
+     "watch_time": "16m 49s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1509611187780368/"
     },
     {
      "caption": "Ep 2/3 | Dagingnya kayak dendeng? 🔥 | Credit: Tanboy",
      "published_wib": "31 Dec 17:30",
-     "views": 1,
+     "views": 2,
      "viewers": "1",
      "engagements": "0",
      "avg_watch": "1s",
-     "watch_time": "1s",
+     "watch_time": "2s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1790988582578997/"
     },
     {
      "caption": "Ep 1/3 | Jengkol vs 5kg Mercon?! 🔥 | Credit: Tanboy",
      "published_wib": "31 Dec 12:15",
-     "views": 531,
+     "views": 532,
      "viewers": "475",
      "engagements": "10",
      "avg_watch": "9s",
-     "watch_time": "1h 14m 37s",
+     "watch_time": "1h 14m 38s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1019217624172742/"
     },
@@ -296,11 +307,11 @@
     {
      "caption": "Part terakhir mukbang bareng Aldo, sampai akhir tetap lahap! 😋 Part 3. Kalau porsi segini,",
      "published_wib": "30 Dec 12:15",
-     "views": 241,
+     "views": 242,
      "viewers": "222",
      "engagements": "2",
      "avg_watch": "14s",
-     "watch_time": "54m 55s",
+     "watch_time": "54m 56s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1202422352253373/"
     },
@@ -314,17 +325,6 @@
      "watch_time": "14m 28s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1662885561572002/"
-    },
-    {
-     "caption": "Part terakhir natto, masih sanggup lanjut nggak nih? 😋 Part 3. Tim penasaran atau tim nyer",
-     "published_wib": "30 Dec 07:30",
-     "views": 9,
-     "viewers": "7",
-     "engagements": "0",
-     "avg_watch": "8s",
-     "watch_time": "1m 2s",
-     "net_follows": "0",
-     "url": "https://facebook.com/reel/1058131196545255/"
     }
    ],
    "status": "ok",
@@ -382,8 +382,8 @@
      "breakdown": {
       "page_hosted_crosspost": "0",
       "page_hosted_share": "0",
-      "page_owned": "50",
-      "page_uploaded": "50",
+      "page_owned": "54",
+      "page_uploaded": "54",
       "page_uploaded_from_crossposts": "0",
       "page_uploaded_from_shares": "0"
      }
@@ -412,29 +412,29 @@
    },
    "last_7d": {
     "views": {
-     "value": 2282,
-     "prior": 7,
-     "change_pct": 32500.0
+     "value": 2169,
+     "prior": 414,
+     "change_pct": 424.0
     },
     "unique_viewers": {
-     "value": 2038,
-     "prior": 7,
-     "change_pct": 29014.0
+     "value": 1980,
+     "prior": 384,
+     "change_pct": 416.0
     },
     "engagement": {
-     "value": 11,
-     "prior": 0,
-     "change_pct": null
+     "value": 10,
+     "prior": 1,
+     "change_pct": 900.0
     },
     "engagement_including_clicks": {
-     "value": 12,
-     "prior": 0,
-     "change_pct": null
+     "value": 11,
+     "prior": 1,
+     "change_pct": 1000.0
     },
     "new_followers": {
      "value": 3,
-     "prior": 1,
-     "change_pct": 200.0
+     "prior": 0,
+     "change_pct": null
     },
     "follower_count": {
      "value": 5,
@@ -442,16 +442,16 @@
      "change_pct": null
     },
     "published_content": {
-     "value": 59,
-     "prior": 3,
-     "change_pct": 1867.0
+     "value": 53,
+     "prior": 15,
+     "change_pct": 253.0
     },
     "one_minute_video_views": {
      "breakdown": {
       "page_hosted_crosspost": "0",
       "page_hosted_share": "0",
-      "page_owned": "50",
-      "page_uploaded": "50",
+      "page_owned": "43",
+      "page_uploaded": "43",
       "page_uploaded_from_crossposts": "0",
       "page_uploaded_from_shares": "0"
      }
@@ -471,23 +471,23 @@
     },
     "published_content_by_type": {
      "breakdown": {
-      "photo": 7,
-      "reel": 40,
-      "story": 11,
+      "photo": 2,
+      "reel": 38,
+      "story": 12,
       "text": 1
      }
     }
    },
    "last_1d": {
     "views": {
-     "value": 314,
+     "value": 424,
      "prior": 803,
-     "change_pct": -61.0
+     "change_pct": -47.0
     },
     "unique_viewers": {
-     "value": 303,
+     "value": 402,
      "prior": 746,
-     "change_pct": -59.0
+     "change_pct": -46.0
     },
     "engagement": {
      "value": 0,
@@ -495,9 +495,9 @@
      "change_pct": -100.0
     },
     "engagement_including_clicks": {
-     "value": 0,
+     "value": 2,
      "prior": 5,
-     "change_pct": -100.0
+     "change_pct": -60.0
     },
     "new_followers": {
      "value": 0,
@@ -510,16 +510,16 @@
      "change_pct": null
     },
     "published_content": {
-     "value": 7,
+     "value": 8,
      "prior": 12,
-     "change_pct": -42.0
+     "change_pct": -33.0
     },
     "one_minute_video_views": {
      "breakdown": {
       "page_hosted_crosspost": "0",
       "page_hosted_share": "0",
-      "page_owned": "5",
-      "page_uploaded": "5",
+      "page_owned": "9",
+      "page_uploaded": "9",
       "page_uploaded_from_crossposts": "0",
       "page_uploaded_from_shares": "0"
      }
@@ -531,39 +531,50 @@
     },
     "views_by_follower_status": {
      "breakdown": {
-      "follower": 1,
-      "follower_share": "0.32%",
-      "non_follower": 312,
-      "non_follower_share": "99.68%"
+      "follower": 3,
+      "follower_share": "0.71%",
+      "non_follower": 421,
+      "non_follower_share": "99.29%"
      }
     },
     "published_content_by_type": {
      "breakdown": {
-      "reel": 5,
+      "reel": 6,
       "story": 2
      }
     }
    },
    "recent_posts": [
     {
-     "caption": "Ep 2/3 — Cincangnya medok banget. Tim rendang atau tim cincang? Credit: Bella Kuku Tanesia",
-     "published_wib": "01 Jan 17:30",
+     "caption": "Ep 3/3 — Enak, tapi porsinya kecil. Worth it atau kemahalan? Credit: Bella Kuku Tanesia #M",
+     "published_wib": "01 Jan 20:30",
      "views": 3,
      "viewers": "0",
      "engagements": "0",
-     "avg_watch": "25s",
-     "watch_time": "50s",
+     "avg_watch": "1s",
+     "watch_time": "1s",
+     "net_follows": "0",
+     "url": "https://facebook.com/reel/1714108636931287/"
+    },
+    {
+     "caption": "Ep 2/3 — Cincangnya medok banget. Tim rendang atau tim cincang? Credit: Bella Kuku Tanesia",
+     "published_wib": "01 Jan 17:30",
+     "views": 109,
+     "viewers": "107",
+     "engagements": "0",
+     "avg_watch": "9s",
+     "watch_time": "16m 56s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1241658254855865/"
     },
     {
      "caption": "Ep 1/3 — Nasi Padang instan rasa Pagi Sore, rendangnya empuk nggak? Rendang instan atau wa",
      "published_wib": "01 Jan 12:15",
-     "views": 147,
-     "viewers": "139",
+     "views": 150,
+     "viewers": "143",
      "engagements": "0",
      "avg_watch": "7s",
-     "watch_time": "17m 40s",
+     "watch_time": "18m 8s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1445974254283779/"
     },
@@ -587,7 +598,7 @@
      "avg_watch": null,
      "watch_time": null,
      "net_follows": "0",
-     "url": "https://facebook.com/61597003921606/posts/pfbid02vzQQnN2zg2SggskNpbJ4uJpSzX71KFQXyF3qfPBgrs6DzuV3hEpZd55ZXBY2yuRXl/"
+     "url": "https://facebook.com/61597003921606/posts/pfbid0sSmDsCQdpxBX8mUW6sXBXhRbyYzaw77ddYFj53UTgy1aC7YG1TKvgSpxzyLYSf74l/"
     },
     {
      "caption": "Mukbangin — Episode 2",
@@ -603,11 +614,11 @@
     {
      "caption": "Mukbangin — Episode 1",
      "published_wib": "30 Dec 12:15",
-     "views": 383,
+     "views": 384,
      "viewers": "363",
      "engagements": "2",
      "avg_watch": "10s",
-     "watch_time": "1h 2m 55s",
+     "watch_time": "1h 2m 57s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1165622039690372/"
     },
@@ -625,7 +636,7 @@
     {
      "caption": "Mukbangin — Episode 3 Menu andalan yang satu ini memang menggoda banget! Siapa yang ikut n",
      "published_wib": "29 Dec 19:15",
-     "views": 178,
+     "views": 179,
      "viewers": "176",
      "engagements": "0",
      "avg_watch": "2s",
@@ -643,17 +654,6 @@
      "watch_time": "3m 11s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1507657561567057/"
-    },
-    {
-     "caption": "Mukbangin — Episode 1 Momen makannya bikin ikut lapar! Tonton sampai habis ya Kredit: Ria ",
-     "published_wib": "28 Dec 19:15",
-     "views": 209,
-     "viewers": "201",
-     "engagements": "0",
-     "avg_watch": "6s",
-     "watch_time": "22m 20s",
-     "net_follows": "0",
-     "url": "https://facebook.com/reel/1494642072833654/"
     }
    ],
    "status": "ok",
@@ -809,24 +809,24 @@
    },
    "last_1d": {
     "views": {
-     "value": 5,
+     "value": 257,
      "prior": 219,
-     "change_pct": -98.0
+     "change_pct": 17.0
     },
     "unique_viewers": {
-     "value": 5,
+     "value": 254,
      "prior": 211,
-     "change_pct": -98.0
+     "change_pct": 20.0
     },
     "engagement": {
-     "value": 0,
+     "value": 1,
      "prior": 5,
-     "change_pct": -100.0
+     "change_pct": -80.0
     },
     "engagement_including_clicks": {
-     "value": 0,
+     "value": 1,
      "prior": 5,
-     "change_pct": -100.0
+     "change_pct": -80.0
     },
     "new_followers": {
      "value": 0,
@@ -839,16 +839,16 @@
      "change_pct": null
     },
     "published_content": {
-     "value": 3,
+     "value": 4,
      "prior": 8,
-     "change_pct": -63.0
+     "change_pct": -50.0
     },
     "one_minute_video_views": {
      "breakdown": {
       "page_hosted_crosspost": "0",
       "page_hosted_share": "0",
-      "page_owned": "0",
-      "page_uploaded": "0",
+      "page_owned": "3",
+      "page_uploaded": "3",
       "page_uploaded_from_crossposts": "0",
       "page_uploaded_from_shares": "0"
      }
@@ -860,15 +860,15 @@
     },
     "views_by_follower_status": {
      "breakdown": {
-      "follower": 1,
-      "follower_share": "20.00%",
-      "non_follower": 4,
-      "non_follower_share": "80.00%"
+      "follower": 2,
+      "follower_share": "0.73%",
+      "non_follower": 271,
+      "non_follower_share": "99.27%"
      }
     },
     "published_content_by_type": {
      "breakdown": {
-      "reel": 3
+      "reel": 4
      }
     }
    },
@@ -876,11 +876,11 @@
     {
      "caption": "Ep 1/3 — A whole beef leg over open fire. Rare or well-done? Follow Wild Ember Cooking. Cr",
      "published_wib": "01 Jan 19:30",
-     "views": 1,
+     "views": 272,
      "viewers": "0",
-     "engagements": "0",
-     "avg_watch": "0s",
-     "watch_time": "0s",
+     "engagements": "1",
+     "avg_watch": "7s",
+     "watch_time": "31m 31s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1923459345489530/"
     },
@@ -6993,6 +6993,44 @@
   },
   {
    "ts": "2027-01-01T19:40:36.291815+07:00",
+   "tbq": {
+    "views_28d": 7806,
+    "followers": 16
+   },
+   "mukbangin": {
+    "views_28d": 2594,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 499,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 214,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2027-01-01T19:55:32.790302+07:00",
+   "tbq": {
+    "views_28d": 7806,
+    "followers": 16
+   },
+   "mukbangin": {
+    "views_28d": 2594,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 499,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 214,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2027-01-01T21:24:18.360180+07:00",
    "tbq": {
     "views_28d": 7806,
     "followers": 16
