@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-01T19:19:54.621964+07:00",
- "updated_label": "01 Jan 2027 19:19 WIB",
+ "updated_at": "2027-01-01T19:23:43.032036+07:00",
+ "updated_label": "01 Jan 2027 19:23 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -156,9 +156,9 @@
      "change_pct": 31.0
     },
     "unique_viewers": {
-     "value": 683,
+     "value": 692,
      "prior": 500,
-     "change_pct": 37.0
+     "change_pct": 38.0
     },
     "engagement": {
      "value": 13,
@@ -219,8 +219,8 @@
     {
      "caption": "Ep 2/3 — Katanya kurang pedas, sambalnya ditambah lagi. Sambal sedang atau super pedas? Cr",
      "published_wib": "01 Jan 17:30",
-     "views": 34,
-     "viewers": "18",
+     "views": 35,
+     "viewers": "25",
      "engagements": "0",
      "avg_watch": "10s",
      "watch_time": "4m 28s",
@@ -6925,6 +6925,25 @@
   },
   {
    "ts": "2027-01-01T19:19:54.621964+07:00",
+   "tbq": {
+    "views_28d": 7806,
+    "followers": 16
+   },
+   "mukbangin": {
+    "views_28d": 2594,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 499,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 214,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2027-01-01T19:23:43.032036+07:00",
    "tbq": {
     "views_28d": 7806,
     "followers": 16
