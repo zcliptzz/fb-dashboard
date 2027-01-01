@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-01T22:13:41.410944+07:00",
- "updated_label": "01 Jan 2027 22:13 WIB",
+ "updated_at": "2027-01-01T22:25:22.556289+07:00",
+ "updated_label": "01 Jan 2027 22:25 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -151,9 +151,9 @@
    },
    "last_1d": {
     "views": {
-     "value": 1010,
+     "value": 1017,
      "prior": 625,
-     "change_pct": 62.0
+     "change_pct": 63.0
     },
     "unique_viewers": {
      "value": 852,
@@ -204,7 +204,7 @@
      "breakdown": {
       "follower": 6,
       "follower_share": "0.59%",
-      "non_follower": 1004,
+      "non_follower": 1012,
       "non_follower_share": "99.41%"
      }
     },
@@ -231,10 +231,10 @@
      "caption": "Ep 2/3 — Katanya kurang pedas, sambalnya ditambah lagi. Sambal sedang atau super pedas? Cr",
      "published_wib": "01 Jan 17:30",
      "views": 194,
-     "viewers": "171",
+     "viewers": "174",
      "engagements": "0",
      "avg_watch": "8s",
-     "watch_time": "23m 59s",
+     "watch_time": "24m 22s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1510754521258149/"
     },
@@ -245,7 +245,7 @@
      "viewers": "215",
      "engagements": "1",
      "avg_watch": "10s",
-     "watch_time": "38m 37s",
+     "watch_time": "39m 22s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/2246730716217650/"
     },
@@ -291,7 +291,7 @@
      "avg_watch": null,
      "watch_time": null,
      "net_follows": "0",
-     "url": "https://facebook.com/61596695504358/posts/pfbid0Hc9Y3pRiFk6T3qLSKkpdTopX5evoMuTDpBbN2M2JDS5TPYSUvpsajU7sHBLKvE8Jl/"
+     "url": "https://facebook.com/61596695504358/posts/pfbid02MTbFEVMY7CAC44uzspt295jqUX1enQ54NozBUxHsvo6eFVgt7vBjnps66jdiQsXBl/"
     },
     {
      "caption": "Sepiring nasi campur Bali, lauknya rame banget 🍛 Kalian tim lauk campur semua atau dipisah",
@@ -485,7 +485,7 @@
      "change_pct": -46.0
     },
     "unique_viewers": {
-     "value": 407,
+     "value": 408,
      "prior": 746,
      "change_pct": -45.0
     },
@@ -548,11 +548,11 @@
     {
      "caption": "Ep 3/3 — Enak, tapi porsinya kecil. Worth it atau kemahalan? Credit: Bella Kuku Tanesia #M",
      "published_wib": "01 Jan 20:30",
-     "views": 3,
-     "viewers": "0",
+     "views": 9,
+     "viewers": "4",
      "engagements": "0",
-     "avg_watch": "1s",
-     "watch_time": "1s",
+     "avg_watch": "9s",
+     "watch_time": "46s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1714108636931287/"
     },
@@ -560,8 +560,8 @@
      "caption": "Ep 2/3 — Cincangnya medok banget. Tim rendang atau tim cincang? Credit: Bella Kuku Tanesia",
      "published_wib": "01 Jan 17:30",
      "views": 109,
-     "viewers": "107",
-     "engagements": "0",
+     "viewers": "108",
+     "engagements": "1",
      "avg_watch": "9s",
      "watch_time": "16m 56s",
      "net_follows": "0",
@@ -570,11 +570,11 @@
     {
      "caption": "Ep 1/3 — Nasi Padang instan rasa Pagi Sore, rendangnya empuk nggak? Rendang instan atau wa",
      "published_wib": "01 Jan 12:15",
-     "views": 150,
-     "viewers": "143",
-     "engagements": "0",
-     "avg_watch": "7s",
-     "watch_time": "18m 8s",
+     "views": 156,
+     "viewers": "146",
+     "engagements": "1",
+     "avg_watch": "8s",
+     "watch_time": "20m 27s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1445974254283779/"
     },
@@ -809,14 +809,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 288,
+     "value": 292,
      "prior": 219,
-     "change_pct": 32.0
+     "change_pct": 33.0
     },
     "unique_viewers": {
-     "value": 270,
+     "value": 276,
      "prior": 211,
-     "change_pct": 28.0
+     "change_pct": 31.0
     },
     "engagement": {
      "value": 2,
@@ -861,9 +861,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 2,
-      "follower_share": "0.69%",
-      "non_follower": 286,
-      "non_follower_share": "99.31%"
+      "follower_share": "0.68%",
+      "non_follower": 293,
+      "non_follower_share": "99.32%"
      }
     },
     "published_content_by_type": {
@@ -876,11 +876,11 @@
     {
      "caption": "Ep 1/3 — A whole beef leg over open fire. Rare or well-done? Follow Wild Ember Cooking. Cr",
      "published_wib": "01 Jan 19:30",
-     "views": 290,
-     "viewers": "265",
+     "views": 293,
+     "viewers": "273",
      "engagements": "2",
      "avg_watch": "7s",
-     "watch_time": "35m 49s",
+     "watch_time": "36m 41s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1923459345489530/"
     },
@@ -7069,6 +7069,25 @@
   },
   {
    "ts": "2027-01-01T22:13:41.410944+07:00",
+   "tbq": {
+    "views_28d": 7806,
+    "followers": 16
+   },
+   "mukbangin": {
+    "views_28d": 2595,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 499,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 214,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2027-01-01T22:25:22.556289+07:00",
    "tbq": {
     "views_28d": 7806,
     "followers": 16
