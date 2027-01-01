@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-01T10:54:14.864031+07:00",
- "updated_label": "01 Jan 2027 10:54 WIB",
+ "updated_at": "2027-01-01T14:01:01.433740+07:00",
+ "updated_label": "01 Jan 2027 14:01 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -151,14 +151,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 525,
+     "value": 548,
      "prior": 625,
-     "change_pct": -16.0
+     "change_pct": -12.0
     },
     "unique_viewers": {
-     "value": 449,
+     "value": 469,
      "prior": 500,
-     "change_pct": -10.0
+     "change_pct": -6.0
     },
     "engagement": {
      "value": 12,
@@ -181,9 +181,9 @@
      "change_pct": null
     },
     "published_content": {
-     "value": 6,
+     "value": 8,
      "prior": 17,
-     "change_pct": -65.0
+     "change_pct": -53.0
     },
     "one_minute_video_views": {
      "breakdown": {
@@ -203,26 +203,38 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 5,
-      "follower_share": "0.95%",
-      "non_follower": 520,
-      "non_follower_share": "99.05%"
+      "follower_share": "0.91%",
+      "non_follower": 543,
+      "non_follower_share": "99.09%"
      }
     },
     "published_content_by_type": {
      "breakdown": {
-      "reel": 6
+      "reel": 7,
+      "story": 1
      }
     }
    },
    "recent_posts": [
     {
+     "caption": "Ep 1/3 — Belut kering dicocol sambal cabai 30. Tim belut kering atau belut basah? / Crispy",
+     "published_wib": "01 Jan 12:15",
+     "views": 3,
+     "viewers": "2",
+     "engagements": "0",
+     "avg_watch": "2s",
+     "watch_time": "4s",
+     "net_follows": "0",
+     "url": "https://facebook.com/reel/2246730716217650/"
+    },
+    {
      "caption": "Ep 3/3 | Pedasnya masih sanggup? 🔥 | Credit: Tanboy",
      "published_wib": "31 Dec 20:30",
-     "views": 154,
-     "viewers": "141",
+     "views": 158,
+     "viewers": "145",
      "engagements": "2",
-     "avg_watch": "7s",
-     "watch_time": "16m 36s",
+     "avg_watch": "6s",
+     "watch_time": "16m 46s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1509611187780368/"
     },
@@ -240,11 +252,11 @@
     {
      "caption": "Ep 1/3 | Jengkol vs 5kg Mercon?! 🔥 | Credit: Tanboy",
      "published_wib": "31 Dec 12:15",
-     "views": 514,
-     "viewers": "456",
+     "views": 527,
+     "viewers": "470",
      "engagements": "10",
      "avg_watch": "9s",
-     "watch_time": "1h 12m 28s",
+     "watch_time": "1h 14m 17s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1019217624172742/"
     },
@@ -313,17 +325,6 @@
      "watch_time": null,
      "net_follows": "0",
      "url": "https://facebook.com/61596695504358/posts/pfbid0AQ6Gg1JSTXDWhz1gmi7x1TSvTydjXCgyiCXWtQWSVzRu4SPtoJg2g86o3fHjoy3nl/"
-    },
-    {
-     "caption": "Mukbang bareng Aldo lanjut lagi, makannya makin lahap! 😋 Part 2. Menurut kalian siapa yang",
-     "published_wib": "29 Dec 12:15",
-     "views": 16,
-     "viewers": "16",
-     "engagements": "0",
-     "avg_watch": "5s",
-     "watch_time": "1m 28s",
-     "net_follows": "0",
-     "url": "https://facebook.com/reel/977825365266500/"
     }
    ],
    "status": "ok",
@@ -426,7 +427,7 @@
      "change_pct": null
     },
     "engagement_including_clicks": {
-     "value": 0,
+     "value": 12,
      "prior": 0,
      "change_pct": null
     },
@@ -479,12 +480,12 @@
    },
    "last_1d": {
     "views": {
-     "value": 155,
+     "value": 159,
      "prior": 803,
-     "change_pct": -81.0
+     "change_pct": -80.0
     },
     "unique_viewers": {
-     "value": 147,
+     "value": 151,
      "prior": 746,
      "change_pct": -80.0
     },
@@ -509,9 +510,9 @@
      "change_pct": null
     },
     "published_content": {
-     "value": 4,
+     "value": 6,
      "prior": 12,
-     "change_pct": -67.0
+     "change_pct": -50.0
     },
     "one_minute_video_views": {
      "breakdown": {
@@ -530,20 +531,31 @@
     },
     "views_by_follower_status": {
      "breakdown": {
-      "follower": 0,
-      "follower_share": "0.00%",
-      "non_follower": 155,
-      "non_follower_share": "100.00%"
+      "follower": 1,
+      "follower_share": "0.63%",
+      "non_follower": 158,
+      "non_follower_share": "99.37%"
      }
     },
     "published_content_by_type": {
      "breakdown": {
-      "reel": 3,
-      "story": 1
+      "reel": 4,
+      "story": 2
      }
     }
    },
    "recent_posts": [
+    {
+     "caption": "Ep 1/3 — Nasi Padang instan rasa Pagi Sore, rendangnya empuk nggak? Rendang instan atau wa",
+     "published_wib": "01 Jan 12:15",
+     "views": 2,
+     "viewers": "2",
+     "engagements": "0",
+     "avg_watch": "8s",
+     "watch_time": "17s",
+     "net_follows": "0",
+     "url": "https://facebook.com/reel/1445974254283779/"
+    },
     {
      "caption": "Mukbangin S6 — Episode 3",
      "published_wib": "31 Dec 19:15",
@@ -569,8 +581,8 @@
     {
      "caption": "Mukbangin — Episode 2",
      "published_wib": "30 Dec 19:15",
-     "views": 201,
-     "viewers": "194",
+     "views": 202,
+     "viewers": "195",
      "engagements": "2",
      "avg_watch": "4s",
      "watch_time": "16m 11s",
@@ -580,11 +592,11 @@
     {
      "caption": "Mukbangin — Episode 1",
      "published_wib": "30 Dec 12:15",
-     "views": 382,
+     "views": 383,
      "viewers": "362",
      "engagements": "2",
      "avg_watch": "10s",
-     "watch_time": "1h 2m 49s",
+     "watch_time": "1h 2m 55s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1165622039690372/"
     },
@@ -642,17 +654,6 @@
      "watch_time": null,
      "net_follows": "0",
      "url": "https://facebook.com/61597003921606/posts/pfbid01JPUxiRSaLRceejoYeA79RLkRNAu5wLBuY156moiJNraTJ1H8ifid6CwW52QrseQl/"
-    },
-    {
-     "caption": "Ep3: Owner gurame cobek ini kesal karena viral, tapi paket 60rb-nya bikin penasaran!",
-     "published_wib": "28 Dec 12:15",
-     "views": 252,
-     "viewers": "241",
-     "engagements": "2",
-     "avg_watch": "12s",
-     "watch_time": "51m 37s",
-     "net_follows": "1",
-     "url": "https://facebook.com/reel/1711756433656582/"
     }
    ],
    "status": "ok",
@@ -909,7 +910,7 @@
      "caption": "Pressed chicken, episode 2 — pressed over the embers until the skin turns deep golden and ",
      "published_wib": "29 Dec 19:30",
      "views": 219,
-     "viewers": "209",
+     "viewers": "210",
      "engagements": "4",
      "avg_watch": "7s",
      "watch_time": "24m 55s",
@@ -6620,6 +6621,82 @@
   },
   {
    "ts": "2027-01-01T10:54:14.864031+07:00",
+   "tbq": {
+    "views_28d": 7920,
+    "followers": 16
+   },
+   "mukbangin": {
+    "views_28d": 2307,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 497,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 214,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2027-01-01T11:40:22.680228+07:00",
+   "tbq": {
+    "views_28d": 7920,
+    "followers": 16
+   },
+   "mukbangin": {
+    "views_28d": 2307,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 497,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 214,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2027-01-01T12:10:17.835304+07:00",
+   "tbq": {
+    "views_28d": 7920,
+    "followers": 16
+   },
+   "mukbangin": {
+    "views_28d": 2307,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 497,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 214,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2027-01-01T14:01:01.426020+07:00",
+   "tbq": {
+    "views_28d": 7920,
+    "followers": 16
+   },
+   "mukbangin": {
+    "views_28d": 2307,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 497,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 214,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2027-01-01T14:01:01.433740+07:00",
    "tbq": {
     "views_28d": 7920,
     "followers": 16
