@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-02T01:40:19.867353+07:00",
- "updated_label": "02 Jan 2027 01:40 WIB",
+ "updated_at": "2027-01-02T02:04:27.717093+07:00",
+ "updated_label": "02 Jan 2027 02:04 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -151,19 +151,19 @@
    },
    "last_1d": {
     "views": {
-     "value": 677,
+     "value": 679,
      "prior": 1089,
      "change_pct": -38.0
     },
     "unique_viewers": {
-     "value": 589,
+     "value": 592,
      "prior": 881,
      "change_pct": -33.0
     },
     "engagement": {
-     "value": 1,
+     "value": 2,
      "prior": 14,
-     "change_pct": -93.0
+     "change_pct": -86.0
     },
     "engagement_including_clicks": {
      "value": 2,
@@ -204,7 +204,7 @@
      "breakdown": {
       "follower": 1,
       "follower_share": "0.15%",
-      "non_follower": 676,
+      "non_follower": 678,
       "non_follower_share": "99.85%"
      }
     },
@@ -230,10 +230,10 @@
      "caption": "Ep 2/3 — Katanya kurang pedas, sambalnya ditambah lagi. Sambal sedang atau super pedas? Cr",
      "published_wib": "01 Jan 17:30",
      "views": 225,
-     "viewers": "176",
-     "engagements": "0",
+     "viewers": "197",
+     "engagements": "1",
      "avg_watch": "9s",
-     "watch_time": "32m 3s",
+     "watch_time": "32m 7s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1510754521258149/"
     },
@@ -241,7 +241,7 @@
      "caption": "Ep 1/3 — Belut kering dicocol sambal cabai 30. Tim belut kering atau belut basah? / Crispy",
      "published_wib": "01 Jan 12:15",
      "views": 260,
-     "viewers": "216",
+     "viewers": "226",
      "engagements": "1",
      "avg_watch": "11s",
      "watch_time": "41m 40s",
@@ -296,7 +296,7 @@
      "caption": "Sepiring nasi campur Bali, lauknya rame banget 🍛 Kalian tim lauk campur semua atau dipisah",
      "published_wib": "30 Dec 16:48",
      "views": 21,
-     "viewers": "4",
+     "viewers": "5",
      "engagements": "0",
      "avg_watch": null,
      "watch_time": null,
@@ -307,7 +307,7 @@
      "caption": "Part terakhir mukbang bareng Aldo, sampai akhir tetap lahap! 😋 Part 3. Kalau porsi segini,",
      "published_wib": "30 Dec 12:15",
      "views": 243,
-     "viewers": "223",
+     "viewers": "224",
      "engagements": "2",
      "avg_watch": "14s",
      "watch_time": "55m",
@@ -479,19 +479,19 @@
    },
    "last_1d": {
     "views": {
-     "value": 405,
+     "value": 407,
      "prior": 677,
      "change_pct": -40.0
     },
     "unique_viewers": {
-     "value": 372,
+     "value": 373,
      "prior": 646,
      "change_pct": -42.0
     },
     "engagement": {
-     "value": 3,
+     "value": 4,
      "prior": 4,
-     "change_pct": -25.0
+     "change_pct": 0.0
     },
     "engagement_including_clicks": {
      "value": 4,
@@ -532,7 +532,7 @@
      "breakdown": {
       "follower": 2,
       "follower_share": "0.49%",
-      "non_follower": 403,
+      "non_follower": 405,
       "non_follower_share": "99.51%"
      }
     },
@@ -874,8 +874,8 @@
     {
      "caption": "Ep 1/3 — A whole beef leg over open fire. Rare or well-done? Follow Wild Ember Cooking. Cr",
      "published_wib": "01 Jan 19:30",
-     "views": 305,
-     "viewers": "280",
+     "views": 306,
+     "viewers": "295",
      "engagements": "2",
      "avg_watch": "7s",
      "watch_time": "37m 37s",
@@ -902,7 +902,7 @@
      "avg_watch": null,
      "watch_time": null,
      "net_follows": "0",
-     "url": "https://facebook.com/61596586633710/posts/pfbid02ggQbU63q4qGpjgjFvVgFu4653FhGE7VYw8YFhkYnXWqhhmeojUt7f3YeAvVBTBJWl/"
+     "url": "https://facebook.com/61596586633710/posts/pfbid0d8mQYvRUDWJZB7hBpKHrcGYwzHehL4XGsfzrNWkMLb8SnXau5zpGpFLAcDd5QQzzl/"
     },
     {
      "caption": "Wild Ember — Whole Chicken Episode 1",
@@ -7332,6 +7332,25 @@
   },
   {
    "ts": "2027-01-02T01:40:19.867353+07:00",
+   "tbq": {
+    "views_28d": 7810,
+    "followers": 16
+   },
+   "mukbangin": {
+    "views_28d": 2595,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 499,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 214,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2027-01-02T02:04:27.717093+07:00",
    "tbq": {
     "views_28d": 7810,
     "followers": 16
