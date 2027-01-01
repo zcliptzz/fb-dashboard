@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-01T15:25:35.757880+07:00",
- "updated_label": "01 Jan 2027 15:25 WIB",
+ "updated_at": "2027-01-01T15:40:20.443494+07:00",
+ "updated_label": "01 Jan 2027 15:40 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -151,24 +151,24 @@
    },
    "last_1d": {
     "views": {
-     "value": 615,
+     "value": 710,
      "prior": 625,
-     "change_pct": -2.0
+     "change_pct": 14.0
     },
     "unique_viewers": {
-     "value": 515,
+     "value": 559,
      "prior": 500,
-     "change_pct": 3.0
+     "change_pct": 12.0
     },
     "engagement": {
-     "value": 13,
+     "value": 12,
      "prior": 6,
-     "change_pct": 117.0
+     "change_pct": 100.0
     },
     "engagement_including_clicks": {
-     "value": 11,
+     "value": 12,
      "prior": 7,
-     "change_pct": 57.0
+     "change_pct": 71.0
     },
     "new_followers": {
      "value": 1,
@@ -203,9 +203,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 5,
-      "follower_share": "0.81%",
-      "non_follower": 610,
-      "non_follower_share": "99.19%"
+      "follower_share": "0.77%",
+      "non_follower": 646,
+      "non_follower_share": "99.23%"
      }
     },
     "published_content_by_type": {
@@ -219,11 +219,11 @@
     {
      "caption": "Ep 1/3 — Belut kering dicocol sambal cabai 30. Tim belut kering atau belut basah? / Crispy",
      "published_wib": "01 Jan 12:15",
-     "views": 129,
-     "viewers": "20",
-     "engagements": "1",
-     "avg_watch": "10s",
-     "watch_time": "9m 25s",
+     "views": 187,
+     "viewers": "2",
+     "engagements": "0",
+     "avg_watch": "11s",
+     "watch_time": "25m 39s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/2246730716217650/"
     },
@@ -253,7 +253,7 @@
      "caption": "Ep 1/3 | Jengkol vs 5kg Mercon?! 🔥 | Credit: Tanboy",
      "published_wib": "31 Dec 12:15",
      "views": 529,
-     "viewers": "473",
+     "viewers": "470",
      "engagements": "10",
      "avg_watch": "9s",
      "watch_time": "1h 14m 35s",
@@ -275,7 +275,7 @@
      "caption": "Sepiring nasi campur Bali, lauknya rame banget 🍛 Kalian tim lauk campur semua atau dipisah",
      "published_wib": "30 Dec 16:48",
      "views": 20,
-     "viewers": "4",
+     "viewers": "3",
      "engagements": "0",
      "avg_watch": null,
      "watch_time": null,
@@ -480,14 +480,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 292,
+     "value": 300,
      "prior": 803,
-     "change_pct": -64.0
+     "change_pct": -63.0
     },
     "unique_viewers": {
-     "value": 291,
+     "value": 295,
      "prior": 746,
-     "change_pct": -61.0
+     "change_pct": -60.0
     },
     "engagement": {
      "value": 0,
@@ -518,8 +518,8 @@
      "breakdown": {
       "page_hosted_crosspost": "0",
       "page_hosted_share": "0",
-      "page_owned": "4",
-      "page_uploaded": "4",
+      "page_owned": "5",
+      "page_uploaded": "5",
       "page_uploaded_from_crossposts": "0",
       "page_uploaded_from_shares": "0"
      }
@@ -532,9 +532,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 1,
-      "follower_share": "0.34%",
-      "non_follower": 291,
-      "non_follower_share": "99.66%"
+      "follower_share": "0.33%",
+      "non_follower": 299,
+      "non_follower_share": "99.67%"
      }
     },
     "published_content_by_type": {
@@ -6811,6 +6811,25 @@
   },
   {
    "ts": "2027-01-01T15:25:35.757880+07:00",
+   "tbq": {
+    "views_28d": 7806,
+    "followers": 16
+   },
+   "mukbangin": {
+    "views_28d": 2307,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 499,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 214,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2027-01-01T15:40:20.443494+07:00",
    "tbq": {
     "views_28d": 7806,
     "followers": 16
