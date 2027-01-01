@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-01T15:40:20.443494+07:00",
- "updated_label": "01 Jan 2027 15:40 WIB",
+ "updated_at": "2027-01-01T15:55:38.337383+07:00",
+ "updated_label": "01 Jan 2027 15:55 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -151,19 +151,19 @@
    },
    "last_1d": {
     "views": {
-     "value": 710,
+     "value": 747,
      "prior": 625,
-     "change_pct": 14.0
+     "change_pct": 20.0
     },
     "unique_viewers": {
-     "value": 559,
+     "value": 624,
      "prior": 500,
-     "change_pct": 12.0
+     "change_pct": 25.0
     },
     "engagement": {
-     "value": 12,
+     "value": 13,
      "prior": 6,
-     "change_pct": 100.0
+     "change_pct": 117.0
     },
     "engagement_including_clicks": {
      "value": 12,
@@ -202,10 +202,10 @@
     },
     "views_by_follower_status": {
      "breakdown": {
-      "follower": 5,
-      "follower_share": "0.77%",
-      "non_follower": 646,
-      "non_follower_share": "99.23%"
+      "follower": 6,
+      "follower_share": "0.80%",
+      "non_follower": 741,
+      "non_follower_share": "99.20%"
      }
     },
     "published_content_by_type": {
@@ -219,18 +219,18 @@
     {
      "caption": "Ep 1/3 — Belut kering dicocol sambal cabai 30. Tim belut kering atau belut basah? / Crispy",
      "published_wib": "01 Jan 12:15",
-     "views": 187,
-     "viewers": "2",
-     "engagements": "0",
+     "views": 202,
+     "viewers": "109",
+     "engagements": "1",
      "avg_watch": "11s",
-     "watch_time": "25m 39s",
+     "watch_time": "31m 29s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/2246730716217650/"
     },
     {
      "caption": "Ep 3/3 | Pedasnya masih sanggup? 🔥 | Credit: Tanboy",
      "published_wib": "31 Dec 20:30",
-     "views": 158,
+     "views": 159,
      "viewers": "145",
      "engagements": "2",
      "avg_watch": "6s",
@@ -253,7 +253,7 @@
      "caption": "Ep 1/3 | Jengkol vs 5kg Mercon?! 🔥 | Credit: Tanboy",
      "published_wib": "31 Dec 12:15",
      "views": 529,
-     "viewers": "470",
+     "viewers": "473",
      "engagements": "10",
      "avg_watch": "9s",
      "watch_time": "1h 14m 35s",
@@ -275,7 +275,7 @@
      "caption": "Sepiring nasi campur Bali, lauknya rame banget 🍛 Kalian tim lauk campur semua atau dipisah",
      "published_wib": "30 Dec 16:48",
      "views": 20,
-     "viewers": "3",
+     "viewers": "4",
      "engagements": "0",
      "avg_watch": null,
      "watch_time": null,
@@ -344,14 +344,14 @@
    ],
    "last_28d": {
     "views": {
-     "value": 2307,
-     "prior": 875,
-     "change_pct": 164.0
+     "value": 2594,
+     "prior": 881,
+     "change_pct": 194.0
     },
     "unique_viewers": {
-     "value": 2058,
-     "prior": 864,
-     "change_pct": 138.0
+     "value": 2329,
+     "prior": 869,
+     "change_pct": 168.0
     },
     "engagement": {
      "value": 11,
@@ -374,9 +374,9 @@
      "change_pct": null
     },
     "published_content": {
-     "value": 62,
+     "value": 68,
      "prior": 10,
-     "change_pct": 520.0
+     "change_pct": 580.0
     },
     "one_minute_video_views": {
      "breakdown": {
@@ -395,17 +395,17 @@
     },
     "views_by_follower_status": {
      "breakdown": {
-      "follower": 4,
-      "follower_share": "0.17%",
-      "non_follower": 2303,
-      "non_follower_share": "99.83%"
+      "follower": 5,
+      "follower_share": "0.19%",
+      "non_follower": 2587,
+      "non_follower_share": "99.81%"
      }
     },
     "published_content_by_type": {
      "breakdown": {
       "photo": 7,
-      "reel": 43,
-      "story": 11,
+      "reel": 47,
+      "story": 13,
       "text": 1
      }
     }
@@ -463,10 +463,10 @@
     },
     "views_by_follower_status": {
      "breakdown": {
-      "follower": 4,
-      "follower_share": "0.18%",
-      "non_follower": 2278,
-      "non_follower_share": "99.82%"
+      "follower": 5,
+      "follower_share": "0.23%",
+      "non_follower": 2161,
+      "non_follower_share": "99.77%"
      }
     },
     "published_content_by_type": {
@@ -480,9 +480,9 @@
    },
    "last_1d": {
     "views": {
-     "value": 300,
+     "value": 304,
      "prior": 803,
-     "change_pct": -63.0
+     "change_pct": -62.0
     },
     "unique_viewers": {
      "value": 295,
@@ -585,7 +585,7 @@
      "viewers": "195",
      "engagements": "2",
      "avg_watch": "4s",
-     "watch_time": "16m 11s",
+     "watch_time": "16m 13s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1899724647698287/"
     },
@@ -593,7 +593,7 @@
      "caption": "Mukbangin — Episode 1",
      "published_wib": "30 Dec 12:15",
      "views": 383,
-     "viewers": "362",
+     "viewers": "363",
      "engagements": "2",
      "avg_watch": "10s",
      "watch_time": "1h 2m 55s",
@@ -618,7 +618,7 @@
      "viewers": "176",
      "engagements": "0",
      "avg_watch": "2s",
-     "watch_time": "6m 54s",
+     "watch_time": "6m 55s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1247149337741758/"
     },
@@ -6836,6 +6836,25 @@
    },
    "mukbangin": {
     "views_28d": 2307,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 499,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 214,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2027-01-01T15:55:38.337383+07:00",
+   "tbq": {
+    "views_28d": 7806,
+    "followers": 16
+   },
+   "mukbangin": {
+    "views_28d": 2594,
     "followers": 5
    },
    "wild-ember": {
