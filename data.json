@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-02T00:25:37.841785+07:00",
- "updated_label": "02 Jan 2027 00:25 WIB",
+ "updated_at": "2027-01-02T00:40:39.766773+07:00",
+ "updated_label": "02 Jan 2027 00:40 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -151,12 +151,12 @@
    },
    "last_1d": {
     "views": {
-     "value": 658,
+     "value": 663,
      "prior": 1085,
      "change_pct": -39.0
     },
     "unique_viewers": {
-     "value": 576,
+     "value": 581,
      "prior": 879,
      "change_pct": -34.0
     },
@@ -166,9 +166,9 @@
      "change_pct": -93.0
     },
     "engagement_including_clicks": {
-     "value": 1,
+     "value": 2,
      "prior": 15,
-     "change_pct": -93.0
+     "change_pct": -87.0
     },
     "new_followers": {
      "value": 0,
@@ -204,7 +204,7 @@
      "breakdown": {
       "follower": 1,
       "follower_share": "0.15%",
-      "non_follower": 659,
+      "non_follower": 662,
       "non_follower_share": "99.85%"
      }
     },
@@ -222,14 +222,14 @@
      "viewers": "0",
      "engagements": "0",
      "avg_watch": "8s",
-     "watch_time": "29m 37s",
+     "watch_time": "29m 43s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1061752060303853/"
     },
     {
      "caption": "Ep 2/3 — Katanya kurang pedas, sambalnya ditambah lagi. Sambal sedang atau super pedas? Cr",
      "published_wib": "01 Jan 17:30",
-     "views": 213,
+     "views": 218,
      "viewers": "176",
      "engagements": "0",
      "avg_watch": "8s",
@@ -244,7 +244,7 @@
      "viewers": "216",
      "engagements": "1",
      "avg_watch": "11s",
-     "watch_time": "41m 21s",
+     "watch_time": "41m 22s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/2246730716217650/"
     },
@@ -295,7 +295,7 @@
     {
      "caption": "Sepiring nasi campur Bali, lauknya rame banget 🍛 Kalian tim lauk campur semua atau dipisah",
      "published_wib": "30 Dec 16:48",
-     "views": 20,
+     "views": 21,
      "viewers": "4",
      "engagements": "0",
      "avg_watch": null,
@@ -306,7 +306,7 @@
     {
      "caption": "Part terakhir mukbang bareng Aldo, sampai akhir tetap lahap! 😋 Part 3. Kalau porsi segini,",
      "published_wib": "30 Dec 12:15",
-     "views": 242,
+     "views": 243,
      "viewers": "223",
      "engagements": "2",
      "avg_watch": "14s",
@@ -479,14 +479,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 390,
+     "value": 400,
      "prior": 677,
-     "change_pct": -42.0
+     "change_pct": -41.0
     },
     "unique_viewers": {
-     "value": 361,
+     "value": 368,
      "prior": 646,
-     "change_pct": -44.0
+     "change_pct": -43.0
     },
     "engagement": {
      "value": 3,
@@ -532,7 +532,7 @@
      "breakdown": {
       "follower": 2,
       "follower_share": "0.51%",
-      "non_follower": 388,
+      "non_follower": 393,
       "non_follower_share": "99.49%"
      }
     },
@@ -874,7 +874,7 @@
     {
      "caption": "Ep 1/3 — A whole beef leg over open fire. Rare or well-done? Follow Wild Ember Cooking. Cr",
      "published_wib": "01 Jan 19:30",
-     "views": 298,
+     "views": 302,
      "viewers": "280",
      "engagements": "1",
      "avg_watch": "7s",
@@ -7237,6 +7237,25 @@
   },
   {
    "ts": "2027-01-02T00:25:37.841785+07:00",
+   "tbq": {
+    "views_28d": 7806,
+    "followers": 16
+   },
+   "mukbangin": {
+    "views_28d": 2595,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 499,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 214,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2027-01-02T00:40:39.766773+07:00",
    "tbq": {
     "views_28d": 7806,
     "followers": 16
