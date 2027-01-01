@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-01T23:31:03.343085+07:00",
- "updated_label": "01 Jan 2027 23:31 WIB",
+ "updated_at": "2027-01-01T23:40:37.763057+07:00",
+ "updated_label": "01 Jan 2027 23:40 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -151,9 +151,9 @@
    },
    "last_1d": {
     "views": {
-     "value": 1227,
+     "value": 1244,
      "prior": 625,
-     "change_pct": 96.0
+     "change_pct": 99.0
     },
     "unique_viewers": {
      "value": 1046,
@@ -203,9 +203,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 6,
-      "follower_share": "0.49%",
-      "non_follower": 1221,
-      "non_follower_share": "99.51%"
+      "follower_share": "0.48%",
+      "non_follower": 1233,
+      "non_follower_share": "99.52%"
      }
     },
     "published_content_by_type": {
@@ -230,22 +230,22 @@
     {
      "caption": "Ep 2/3 — Katanya kurang pedas, sambalnya ditambah lagi. Sambal sedang atau super pedas? Cr",
      "published_wib": "01 Jan 17:30",
-     "views": 207,
+     "views": 210,
      "viewers": "176",
      "engagements": "0",
      "avg_watch": "8s",
-     "watch_time": "25m 42s",
+     "watch_time": "26m",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1510754521258149/"
     },
     {
      "caption": "Ep 1/3 — Belut kering dicocol sambal cabai 30. Tim belut kering atau belut basah? / Crispy",
      "published_wib": "01 Jan 12:15",
-     "views": 252,
+     "views": 253,
      "viewers": "216",
      "engagements": "1",
-     "avg_watch": "10s",
-     "watch_time": "39m 23s",
+     "avg_watch": "11s",
+     "watch_time": "40m 28s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/2246730716217650/"
     },
@@ -480,14 +480,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 554,
+     "value": 672,
      "prior": 803,
-     "change_pct": -31.0
+     "change_pct": -16.0
     },
     "unique_viewers": {
-     "value": 455,
+     "value": 617,
      "prior": 746,
-     "change_pct": -39.0
+     "change_pct": -17.0
     },
     "engagement": {
      "value": 3,
@@ -532,9 +532,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 3,
-      "follower_share": "0.54%",
-      "non_follower": 551,
-      "non_follower_share": "99.46%"
+      "follower_share": "0.45%",
+      "non_follower": 669,
+      "non_follower_share": "99.55%"
      }
     },
     "published_content_by_type": {
@@ -809,12 +809,12 @@
    },
    "last_1d": {
     "views": {
-     "value": 300,
+     "value": 302,
      "prior": 219,
-     "change_pct": 37.0
+     "change_pct": 38.0
     },
     "unique_viewers": {
-     "value": 287,
+     "value": 288,
      "prior": 211,
      "change_pct": 36.0
     },
@@ -861,9 +861,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 2,
-      "follower_share": "0.67%",
-      "non_follower": 298,
-      "non_follower_share": "99.33%"
+      "follower_share": "0.66%",
+      "non_follower": 300,
+      "non_follower_share": "99.34%"
      }
     },
     "published_content_by_type": {
@@ -880,7 +880,7 @@
      "viewers": "280",
      "engagements": "1",
      "avg_watch": "7s",
-     "watch_time": "37m 11s",
+     "watch_time": "37m 12s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1923459345489530/"
     },
@@ -7183,6 +7183,25 @@
   },
   {
    "ts": "2027-01-01T23:31:03.343085+07:00",
+   "tbq": {
+    "views_28d": 7806,
+    "followers": 16
+   },
+   "mukbangin": {
+    "views_28d": 2595,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 499,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 214,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2027-01-01T23:40:37.763057+07:00",
    "tbq": {
     "views_28d": 7806,
     "followers": 16
