@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-01T14:12:16.757162+07:00",
- "updated_label": "01 Jan 2027 14:12 WIB",
+ "updated_at": "2027-01-01T14:25:33.089332+07:00",
+ "updated_label": "01 Jan 2027 14:25 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -151,7 +151,7 @@
    },
    "last_1d": {
     "views": {
-     "value": 550,
+     "value": 553,
      "prior": 625,
      "change_pct": -12.0
     },
@@ -203,9 +203,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 5,
-      "follower_share": "0.91%",
-      "non_follower": 545,
-      "non_follower_share": "99.09%"
+      "follower_share": "0.90%",
+      "non_follower": 548,
+      "non_follower_share": "99.10%"
      }
     },
     "published_content_by_type": {
@@ -219,11 +219,11 @@
     {
      "caption": "Ep 1/3 — Belut kering dicocol sambal cabai 30. Tim belut kering atau belut basah? / Crispy",
      "published_wib": "01 Jan 12:15",
-     "views": 6,
+     "views": 8,
      "viewers": "2",
      "engagements": "0",
-     "avg_watch": "2s",
-     "watch_time": "4s",
+     "avg_watch": "13s",
+     "watch_time": "53s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/2246730716217650/"
     },
@@ -252,7 +252,7 @@
     {
      "caption": "Ep 1/3 | Jengkol vs 5kg Mercon?! 🔥 | Credit: Tanboy",
      "published_wib": "31 Dec 12:15",
-     "views": 527,
+     "views": 528,
      "viewers": "470",
      "engagements": "10",
      "avg_watch": "9s",
@@ -6716,6 +6716,25 @@
   },
   {
    "ts": "2027-01-01T14:12:16.757162+07:00",
+   "tbq": {
+    "views_28d": 7920,
+    "followers": 16
+   },
+   "mukbangin": {
+    "views_28d": 2307,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 497,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 214,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2027-01-01T14:25:33.089332+07:00",
    "tbq": {
     "views_28d": 7920,
     "followers": 16
