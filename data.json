@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-02T19:00:19.144848+07:00",
- "updated_label": "02 Jan 2027 19:00 WIB",
+ "updated_at": "2027-01-02T21:27:05.063273+07:00",
+ "updated_label": "02 Jan 2027 21:27 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -25,9 +25,9 @@
      "change_pct": 102.0
     },
     "engagement": {
-     "value": 79,
+     "value": 83,
      "prior": 31,
-     "change_pct": 155.0
+     "change_pct": 168.0
     },
     "engagement_including_clicks": {
      "value": 100,
@@ -40,7 +40,7 @@
      "change_pct": 200.0
     },
     "follower_count": {
-     "value": 26,
+     "value": 28,
      "prior": null,
      "change_pct": null
     },
@@ -93,9 +93,9 @@
      "change_pct": 134.0
     },
     "engagement": {
-     "value": 46,
+     "value": 50,
      "prior": 13,
-     "change_pct": 254.0
+     "change_pct": 285.0
     },
     "engagement_including_clicks": {
      "value": 68,
@@ -108,7 +108,7 @@
      "change_pct": 500.0
     },
     "follower_count": {
-     "value": 26,
+     "value": 28,
      "prior": null,
      "change_pct": null
     },
@@ -151,24 +151,24 @@
    },
    "last_1d": {
     "views": {
-     "value": 1893,
+     "value": 2550,
      "prior": 1090,
-     "change_pct": 74.0
+     "change_pct": 134.0
     },
     "unique_viewers": {
-     "value": 1601,
+     "value": 2170,
      "prior": 881,
-     "change_pct": 82.0
+     "change_pct": 146.0
     },
     "engagement": {
-     "value": 14,
+     "value": 21,
      "prior": 14,
-     "change_pct": 0.0
+     "change_pct": 50.0
     },
     "engagement_including_clicks": {
-     "value": 13,
+     "value": 23,
      "prior": 15,
-     "change_pct": -13.0
+     "change_pct": 53.0
     },
     "new_followers": {
      "value": 10,
@@ -176,14 +176,14 @@
      "change_pct": 400.0
     },
     "follower_count": {
-     "value": 26,
+     "value": 28,
      "prior": null,
      "change_pct": null
     },
     "published_content": {
-     "value": 4,
+     "value": 5,
      "prior": 15,
-     "change_pct": -73.0
+     "change_pct": -67.0
     },
     "one_minute_video_views": {
      "breakdown": {
@@ -196,66 +196,77 @@
      }
     },
     "profile_visits": {
-     "value": 6,
+     "value": 9,
      "prior": 6,
-     "change_pct": 0.0
+     "change_pct": 50.0
     },
     "views_by_follower_status": {
      "breakdown": {
-      "follower": 19,
-      "follower_share": "1.00%",
-      "non_follower": 1874,
-      "non_follower_share": "99.00%"
+      "follower": 22,
+      "follower_share": "0.86%",
+      "non_follower": 2528,
+      "non_follower_share": "99.14%"
      }
     },
     "published_content_by_type": {
      "breakdown": {
-      "reel": 4
+      "reel": 5
      }
     }
    },
    "recent_posts": [
     {
+     "caption": "Ep 3/3 | Combo begini sampai angkat tangan, bakso kuah atau kering sama-sama nagih! Tim ku",
+     "published_wib": "02 Jan 20:30",
+     "views": 26,
+     "viewers": "4",
+     "engagements": "0",
+     "avg_watch": "12s",
+     "watch_time": "1m 1s",
+     "net_follows": "0",
+     "url": "https://facebook.com/reel/1738808721369734/"
+    },
+    {
      "caption": "Ep 2/3 | Panas + pedas double combo, cili padi dan rawitnya nampol! Berani level pedas seg",
      "published_wib": "02 Jan 17:30",
-     "views": 0,
-     "viewers": "0",
-     "engagements": "0",
-     "avg_watch": "0s",
-     "watch_time": "0s",
+     "views": 217,
+     "viewers": "192",
+     "engagements": "3",
+     "avg_watch": "9s",
+     "watch_time": "29m 17s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1381090704080671/"
     },
     {
      "caption": "Ep 1/3 | Bakso disiram cili padi, urat dan bakso gorengnya auto nampol! Tim bakso urat ata",
      "published_wib": "02 Jan 12:15",
-     "views": 84,
-     "viewers": "77",
+     "views": 86,
+     "viewers": "79",
      "engagements": "0",
      "avg_watch": "8s",
-     "watch_time": "10m 24s",
+     "watch_time": "10m 41s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/4501735116745659/"
     },
     {
      "caption": "Ep 3/3 — Belut elek semi-basah, pertama kali dicoba. Goreng kering atau elek? Credit: Tanb",
      "published_wib": "01 Jan 20:30",
-     "views": 1305,
-     "viewers": "1,063",
-     "engagements": "9",
+     "views": 1661,
+     "viewers": "1,472",
+     "engagements": "13",
      "avg_watch": "11s",
-     "watch_time": "3h 23m 14s",
+     "watch_time": "4h 48m 7s",
      "net_follows": "1",
      "url": "https://facebook.com/reel/1061752060303853/"
     },
     {
      "caption": "Ep 2/3 — Katanya kurang pedas, sambalnya ditambah lagi. Sambal sedang atau super pedas? Cr",
      "published_wib": "01 Jan 17:30",
-     "views": 298,
-     "viewers": "257",
+     "views": 300,
+     "viewers": "260",
      "engagements": "4",
      "avg_watch": "10s",
-     "watch_time": "44m 13s",
+     "watch_time": "44m 17s",
      "net_follows": "3",
      "url": "https://facebook.com/reel/1510754521258149/"
     },
@@ -295,11 +306,11 @@
     {
      "caption": "Ep 1/3 | Jengkol vs 5kg Mercon?! 🔥 | Credit: Tanboy",
      "published_wib": "31 Dec 12:15",
-     "views": 543,
-     "viewers": "485",
+     "views": 547,
+     "viewers": "488",
      "engagements": "10",
      "avg_watch": "9s",
-     "watch_time": "1h 17m 52s",
+     "watch_time": "1h 18m 14s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1019217624172742/"
     },
@@ -313,17 +324,6 @@
      "watch_time": null,
      "net_follows": "0",
      "url": "https://facebook.com/61596695504358/posts/pfbid02MTbFEVMY7CAC44uzspt295jqUX1enQ54NozBUxHsvo6eFVgt7vBjnps66jdiQsXBl/"
-    },
-    {
-     "caption": "Sepiring nasi campur Bali, lauknya rame banget 🍛 Kalian tim lauk campur semua atau dipisah",
-     "published_wib": "30 Dec 16:48",
-     "views": 22,
-     "viewers": "6",
-     "engagements": "0",
-     "avg_watch": null,
-     "watch_time": null,
-     "net_follows": "0",
-     "url": "https://facebook.com/61596695504358/posts/pfbid0e3gjfZ5MvHu2Zdjnh6NbMBViw78vGozYim25jw8B6XqPf1qzH6iDqHkavciptWAl/"
     }
    ],
    "status": "ok",
@@ -479,24 +479,24 @@
    },
    "last_1d": {
     "views": {
-     "value": 843,
+     "value": 1099,
      "prior": 677,
-     "change_pct": 25.0
+     "change_pct": 62.0
     },
     "unique_viewers": {
-     "value": 757,
+     "value": 1010,
      "prior": 646,
-     "change_pct": 17.0
+     "change_pct": 56.0
     },
     "engagement": {
-     "value": 6,
+     "value": 8,
      "prior": 4,
-     "change_pct": 50.0
+     "change_pct": 100.0
     },
     "engagement_including_clicks": {
-     "value": 7,
+     "value": 9,
      "prior": 4,
-     "change_pct": 75.0
+     "change_pct": 125.0
     },
     "new_followers": {
      "value": 0,
@@ -509,70 +509,81 @@
      "change_pct": null
     },
     "published_content": {
-     "value": 4,
+     "value": 5,
      "prior": 11,
-     "change_pct": -64.0
+     "change_pct": -55.0
     },
     "one_minute_video_views": {
      "breakdown": {
       "page_hosted_crosspost": "0",
       "page_hosted_share": "0",
-      "page_owned": "24",
-      "page_uploaded": "24",
+      "page_owned": "35",
+      "page_uploaded": "35",
       "page_uploaded_from_crossposts": "0",
       "page_uploaded_from_shares": "0"
      }
     },
     "profile_visits": {
-     "value": 0,
+     "value": 3,
      "prior": 0,
      "change_pct": null
     },
     "views_by_follower_status": {
      "breakdown": {
-      "follower": 3,
+      "follower": 4,
       "follower_share": "0.36%",
-      "non_follower": 840,
+      "non_follower": 1095,
       "non_follower_share": "99.64%"
      }
     },
     "published_content_by_type": {
      "breakdown": {
-      "reel": 4
+      "reel": 5
      }
     }
    },
    "recent_posts": [
     {
+     "caption": "Ep 3/3 — Lemaknya bikin nambah, lidahnya lembut banget! Berani coba bagian ini? Credit: Be",
+     "published_wib": "02 Jan 20:30",
+     "views": 16,
+     "viewers": "0",
+     "engagements": "1",
+     "avg_watch": "7s",
+     "watch_time": "15s",
+     "net_follows": "0",
+     "url": "https://facebook.com/reel/1538943491667219/"
+    },
+    {
      "caption": "Ep 2/3 — Lemak domba dibajak sambal hijau, makin gurih makin nagih! Tim sambal hijau atau ",
      "published_wib": "02 Jan 17:30",
-     "views": 15,
-     "viewers": "0",
+     "views": 198,
+     "viewers": "194",
      "engagements": "0",
-     "avg_watch": "5s",
-     "watch_time": "16s",
+     "avg_watch": "10s",
+     "watch_time": "34m 33s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1592016963034731/"
     },
     {
      "caption": "Ep 1/3 — Lemak domba diserok, dagingnya langsung lumer! Tim lemak atau tim daging nih? Cre",
      "published_wib": "02 Jan 12:15",
-     "views": 90,
-     "viewers": "82",
+     "views": 92,
+     "viewers": "88",
      "engagements": "0",
-     "avg_watch": "14s",
-     "watch_time": "20m 34s",
+     "avg_watch": "15s",
+     "watch_time": "22m 55s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1568614672005626/"
     },
     {
      "caption": "Ep 3/3 — Enak, tapi porsinya kecil. Worth it atau kemahalan? Credit: Bella Kuku Tanesia #M",
      "published_wib": "01 Jan 20:30",
-     "views": 576,
-     "viewers": "524",
-     "engagements": "4",
+     "views": 629,
+     "viewers": "585",
+     "engagements": "5",
      "avg_watch": "8s",
-     "watch_time": "1h 17m 11s",
+     "watch_time": "1h 25m",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1714108636931287/"
     },
@@ -618,7 +629,7 @@
      "avg_watch": null,
      "watch_time": null,
      "net_follows": "0",
-     "url": "https://facebook.com/61597003921606/posts/pfbid0sSmDsCQdpxBX8mUW6sXBXhRbyYzaw77ddYFj53UTgy1aC7YG1TKvgSpxzyLYSf74l/"
+     "url": "https://facebook.com/61597003921606/posts/pfbid02wJCw3sLTgL814HaAYY1i8CgGtpXitttwhK1wUfFLRwcGH4GPVYgg1nf89CeCwCril/"
     },
     {
      "caption": "Mukbangin — Episode 2",
@@ -641,17 +652,6 @@
      "watch_time": "1h 2m 57s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1165622039690372/"
-    },
-    {
-     "caption": "Burger segede ini, sekali gigit langsung penuh! Dagingnya tebal, kejunya meluber, rotinya ",
-     "published_wib": "29 Dec 22:01",
-     "views": 8,
-     "viewers": "3",
-     "engagements": "0",
-     "avg_watch": null,
-     "watch_time": null,
-     "net_follows": "0",
-     "url": "https://facebook.com/61597003921606/posts/pfbid0yKwFBZqftiezgsk4ScJ1rZtEhiHe1PUFkQRuPqCTz5gcokvJ9sskGhVKrBwqcGTkl/"
     }
    ],
    "status": "ok",
@@ -806,24 +806,24 @@
    },
    "last_1d": {
     "views": {
-     "value": 352,
+     "value": 491,
      "prior": 14,
-     "change_pct": 2414.0
+     "change_pct": 3407.0
     },
     "unique_viewers": {
-     "value": 341,
+     "value": 475,
      "prior": 9,
-     "change_pct": 3689.0
+     "change_pct": 5178.0
     },
     "engagement": {
-     "value": 4,
+     "value": 5,
      "prior": 1,
-     "change_pct": 300.0
+     "change_pct": 400.0
     },
     "engagement_including_clicks": {
-     "value": 4,
+     "value": 5,
      "prior": 1,
-     "change_pct": 300.0
+     "change_pct": 400.0
     },
     "new_followers": {
      "value": 0,
@@ -836,40 +836,51 @@
      "change_pct": null
     },
     "published_content": {
-     "value": 1,
+     "value": 2,
      "prior": 8,
-     "change_pct": -88.0
+     "change_pct": -75.0
     },
     "one_minute_video_views": {
      "breakdown": {
       "page_hosted_crosspost": "0",
       "page_hosted_share": "0",
-      "page_owned": "3",
-      "page_uploaded": "3",
+      "page_owned": "4",
+      "page_uploaded": "4",
       "page_uploaded_from_crossposts": "0",
       "page_uploaded_from_shares": "0"
      }
     },
     "profile_visits": {
-     "value": 0,
+     "value": 3,
      "prior": 0,
      "change_pct": null
     },
     "views_by_follower_status": {
      "breakdown": {
       "follower": 1,
-      "follower_share": "0.28%",
-      "non_follower": 351,
-      "non_follower_share": "99.72%"
+      "follower_share": "0.20%",
+      "non_follower": 490,
+      "non_follower_share": "99.80%"
      }
     },
     "published_content_by_type": {
      "breakdown": {
-      "reel": 1
+      "reel": 2
      }
     }
    },
    "recent_posts": [
+    {
+     "caption": "Ep 2/3 — The crust is forming over the flames. Crispy skin or juicy center? Follow Wild Em",
+     "published_wib": "02 Jan 19:30",
+     "views": 214,
+     "viewers": "122",
+     "engagements": "1",
+     "avg_watch": "6s",
+     "watch_time": "13m 55s",
+     "net_follows": "0",
+     "url": "https://facebook.com/reel/2271077763623831/"
+    },
     {
      "caption": "Ep 1/3 — A whole beef leg over open fire. Rare or well-done? Follow Wild Ember Cooking. Cr",
      "published_wib": "01 Jan 19:30",
@@ -8037,6 +8048,25 @@
    "tbq": {
     "views_28d": 8829,
     "followers": 26
+   },
+   "mukbangin": {
+    "views_28d": 3150,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 849,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 216,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2027-01-02T21:27:05.063273+07:00",
+   "tbq": {
+    "views_28d": 8829,
+    "followers": 28
    },
    "mukbangin": {
     "views_28d": 3150,
