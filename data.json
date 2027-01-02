@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-03T01:38:06.426457+07:00",
- "updated_label": "03 Jan 2027 01:38 WIB",
+ "updated_at": "2027-01-03T01:40:37.241391+07:00",
+ "updated_label": "03 Jan 2027 01:40 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -161,9 +161,9 @@
      "change_pct": -8.0
     },
     "engagement": {
-     "value": 4,
+     "value": 6,
      "prior": 30,
-     "change_pct": -87.0
+     "change_pct": -80.0
     },
     "engagement_including_clicks": {
      "value": 17,
@@ -219,8 +219,8 @@
      "caption": "Ep 3/3 | Combo begini sampai angkat tangan, bakso kuah atau kering sama-sama nagih! Tim ku",
      "published_wib": "02 Jan 20:30",
      "views": 277,
-     "viewers": "243",
-     "engagements": "1",
+     "viewers": "248",
+     "engagements": "3",
      "avg_watch": "11s",
      "watch_time": "49m 33s",
      "net_follows": "1",
@@ -230,7 +230,7 @@
      "caption": "Ep 2/3 | Panas + pedas double combo, cili padi dan rawitnya nampol! Berani level pedas seg",
      "published_wib": "02 Jan 17:30",
      "views": 225,
-     "viewers": "194",
+     "viewers": "200",
      "engagements": "3",
      "avg_watch": "9s",
      "watch_time": "31m 29s",
@@ -241,7 +241,7 @@
      "caption": "Ep 1/3 | Bakso disiram cili padi, urat dan bakso gorengnya auto nampol! Tim bakso urat ata",
      "published_wib": "02 Jan 12:15",
      "views": 87,
-     "viewers": "79",
+     "viewers": "80",
      "engagements": "0",
      "avg_watch": "7s",
      "watch_time": "10m 43s",
@@ -252,7 +252,7 @@
      "caption": "Ep 3/3 — Belut elek semi-basah, pertama kali dicoba. Goreng kering atau elek? Credit: Tanb",
      "published_wib": "01 Jan 20:30",
      "views": 1684,
-     "viewers": "1,480",
+     "viewers": "1,489",
      "engagements": "13",
      "avg_watch": "11s",
      "watch_time": "4h 52m 30s",
@@ -874,7 +874,7 @@
      "caption": "Ep 2/3 — The crust is forming over the flames. Crispy skin or juicy center? Follow Wild Em",
      "published_wib": "02 Jan 19:30",
      "views": 227,
-     "viewers": "218",
+     "viewers": "219",
      "engagements": "1",
      "avg_watch": "6s",
      "watch_time": "22m 44s",
@@ -8344,6 +8344,25 @@
   },
   {
    "ts": "2027-01-03T01:38:06.426457+07:00",
+   "tbq": {
+    "views_28d": 8829,
+    "followers": 28
+   },
+   "mukbangin": {
+    "views_28d": 3150,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 849,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 216,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2027-01-03T01:40:37.241391+07:00",
    "tbq": {
     "views_28d": 8829,
     "followers": 28
