@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-02T13:10:35.864204+07:00",
- "updated_label": "02 Jan 2027 13:10 WIB",
+ "updated_at": "2027-01-02T13:25:23.299254+07:00",
+ "updated_label": "02 Jan 2027 13:25 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -151,19 +151,19 @@
    },
    "last_1d": {
     "views": {
-     "value": 1047,
+     "value": 1058,
      "prior": 1090,
-     "change_pct": -4.0
+     "change_pct": -3.0
     },
     "unique_viewers": {
-     "value": 887,
+     "value": 898,
      "prior": 881,
-     "change_pct": 1.0
+     "change_pct": 2.0
     },
     "engagement": {
-     "value": 5,
+     "value": 8,
      "prior": 14,
-     "change_pct": -64.0
+     "change_pct": -43.0
     },
     "engagement_including_clicks": {
      "value": 6,
@@ -171,9 +171,9 @@
      "change_pct": -60.0
     },
     "new_followers": {
-     "value": 4,
+     "value": 5,
      "prior": 2,
-     "change_pct": 100.0
+     "change_pct": 150.0
     },
     "follower_count": {
      "value": 21,
@@ -204,7 +204,7 @@
      "breakdown": {
       "follower": 8,
       "follower_share": "0.76%",
-      "non_follower": 1039,
+      "non_follower": 1050,
       "non_follower_share": "99.24%"
      }
     },
@@ -218,41 +218,41 @@
     {
      "caption": "Ep 1/3 | Bakso disiram cili padi, urat dan bakso gorengnya auto nampol! Tim bakso urat ata",
      "published_wib": "02 Jan 12:15",
-     "views": 3,
+     "views": 13,
      "viewers": "0",
      "engagements": "0",
-     "avg_watch": "0s",
-     "watch_time": "0s",
+     "avg_watch": "2s",
+     "watch_time": "5s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/4501735116745659/"
     },
     {
      "caption": "Ep 3/3 — Belut elek semi-basah, pertama kali dicoba. Goreng kering atau elek? Credit: Tanb",
      "published_wib": "01 Jan 20:30",
-     "views": 556,
-     "viewers": "455",
-     "engagements": "2",
+     "views": 564,
+     "viewers": "493",
+     "engagements": "4",
      "avg_watch": "10s",
-     "watch_time": "1h 26m 40s",
+     "watch_time": "1h 27m 31s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1061752060303853/"
     },
     {
      "caption": "Ep 2/3 — Katanya kurang pedas, sambalnya ditambah lagi. Sambal sedang atau super pedas? Cr",
      "published_wib": "01 Jan 17:30",
-     "views": 250,
-     "viewers": "213",
-     "engagements": "2",
+     "views": 253,
+     "viewers": "217",
+     "engagements": "3",
      "avg_watch": "9s",
-     "watch_time": "35m 1s",
-     "net_follows": "1",
+     "watch_time": "35m 9s",
+     "net_follows": "2",
      "url": "https://facebook.com/reel/1510754521258149/"
     },
     {
      "caption": "Ep 1/3 — Belut kering dicocol sambal cabai 30. Tim belut kering atau belut basah? / Crispy",
      "published_wib": "01 Jan 12:15",
      "views": 265,
-     "viewers": "230",
+     "viewers": "231",
      "engagements": "1",
      "avg_watch": "11s",
      "watch_time": "42m 21s",
@@ -284,7 +284,7 @@
     {
      "caption": "Ep 1/3 | Jengkol vs 5kg Mercon?! 🔥 | Credit: Tanboy",
      "published_wib": "31 Dec 12:15",
-     "views": 535,
+     "views": 536,
      "viewers": "478",
      "engagements": "10",
      "avg_watch": "9s",
@@ -538,7 +538,7 @@
     },
     "published_content_by_type": {
      "breakdown": {
-      "reel": 2
+      "reel": 3
      }
     }
    },
@@ -807,9 +807,9 @@
    },
    "last_1d": {
     "views": {
-     "value": 346,
+     "value": 347,
      "prior": 14,
-     "change_pct": 2371.0
+     "change_pct": 2379.0
     },
     "unique_viewers": {
      "value": 337,
@@ -817,14 +817,14 @@
      "change_pct": 3644.0
     },
     "engagement": {
-     "value": 3,
+     "value": 4,
      "prior": 1,
-     "change_pct": 200.0
+     "change_pct": 300.0
     },
     "engagement_including_clicks": {
-     "value": 3,
+     "value": 4,
      "prior": 1,
-     "change_pct": 200.0
+     "change_pct": 300.0
     },
     "new_followers": {
      "value": 0,
@@ -860,7 +860,7 @@
      "breakdown": {
       "follower": 1,
       "follower_share": "0.29%",
-      "non_follower": 345,
+      "non_follower": 347,
       "non_follower_share": "99.71%"
      }
     },
@@ -876,9 +876,9 @@
      "published_wib": "01 Jan 19:30",
      "views": 347,
      "viewers": "336",
-     "engagements": "3",
+     "engagements": "4",
      "avg_watch": "7s",
-     "watch_time": "39m 46s",
+     "watch_time": "39m 49s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1923459345489530/"
     },
@@ -7788,6 +7788,25 @@
   },
   {
    "ts": "2027-01-02T13:10:35.864204+07:00",
+   "tbq": {
+    "views_28d": 7811,
+    "followers": 21
+   },
+   "mukbangin": {
+    "views_28d": 2595,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 499,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 214,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2027-01-02T13:25:23.299254+07:00",
    "tbq": {
     "views_28d": 7811,
     "followers": 21
