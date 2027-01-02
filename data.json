@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-02T22:40:38.288376+07:00",
- "updated_label": "02 Jan 2027 22:40 WIB",
+ "updated_at": "2027-01-02T22:55:39.597660+07:00",
+ "updated_label": "02 Jan 2027 22:55 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -151,14 +151,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 2590,
+     "value": 2596,
      "prior": 1090,
      "change_pct": 138.0
     },
     "unique_viewers": {
-     "value": 2203,
+     "value": 2207,
      "prior": 881,
-     "change_pct": 150.0
+     "change_pct": 151.0
     },
     "engagement": {
      "value": 22,
@@ -202,10 +202,10 @@
     },
     "views_by_follower_status": {
      "breakdown": {
-      "follower": 26,
-      "follower_share": "1.00%",
-      "non_follower": 2564,
-      "non_follower_share": "99.00%"
+      "follower": 29,
+      "follower_share": "1.11%",
+      "non_follower": 2573,
+      "non_follower_share": "98.89%"
      }
     },
     "published_content_by_type": {
@@ -218,11 +218,11 @@
     {
      "caption": "Ep 3/3 | Combo begini sampai angkat tangan, bakso kuah atau kering sama-sama nagih! Tim ku",
      "published_wib": "02 Jan 20:30",
-     "views": 35,
-     "viewers": "30",
+     "views": 83,
+     "viewers": "31",
      "engagements": "1",
-     "avg_watch": "12s",
-     "watch_time": "6m 4s",
+     "avg_watch": "13s",
+     "watch_time": "7m 14s",
      "net_follows": "1",
      "url": "https://facebook.com/reel/1738808721369734/"
     },
@@ -233,7 +233,7 @@
      "viewers": "194",
      "engagements": "3",
      "avg_watch": "9s",
-     "watch_time": "30m 21s",
+     "watch_time": "30m 22s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1381090704080671/"
     },
@@ -251,11 +251,11 @@
     {
      "caption": "Ep 3/3 — Belut elek semi-basah, pertama kali dicoba. Goreng kering atau elek? Credit: Tanb",
      "published_wib": "01 Jan 20:30",
-     "views": 1671,
+     "views": 1675,
      "viewers": "1,480",
      "engagements": "13",
      "avg_watch": "11s",
-     "watch_time": "4h 49m 33s",
+     "watch_time": "4h 50m 59s",
      "net_follows": "1",
      "url": "https://facebook.com/reel/1061752060303853/"
     },
@@ -479,7 +479,7 @@
    },
    "last_1d": {
     "views": {
-     "value": 1158,
+     "value": 1161,
      "prior": 677,
      "change_pct": 71.0
     },
@@ -531,9 +531,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 4,
-      "follower_share": "0.35%",
-      "non_follower": 1154,
-      "non_follower_share": "99.65%"
+      "follower_share": "0.34%",
+      "non_follower": 1157,
+      "non_follower_share": "99.66%"
      }
     },
     "published_content_by_type": {
@@ -8159,6 +8159,25 @@
   },
   {
    "ts": "2027-01-02T22:40:38.288376+07:00",
+   "tbq": {
+    "views_28d": 8829,
+    "followers": 28
+   },
+   "mukbangin": {
+    "views_28d": 3150,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 849,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 216,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2027-01-02T22:55:39.597660+07:00",
    "tbq": {
     "views_28d": 8829,
     "followers": 28
