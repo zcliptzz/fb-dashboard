@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-02T21:55:37.757699+07:00",
- "updated_label": "02 Jan 2027 21:55 WIB",
+ "updated_at": "2027-01-02T22:10:34.969769+07:00",
+ "updated_label": "02 Jan 2027 22:10 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -151,9 +151,9 @@
    },
    "last_1d": {
     "views": {
-     "value": 2564,
+     "value": 2582,
      "prior": 1090,
-     "change_pct": 135.0
+     "change_pct": 137.0
     },
     "unique_viewers": {
      "value": 2198,
@@ -171,9 +171,9 @@
      "change_pct": 60.0
     },
     "new_followers": {
-     "value": 11,
+     "value": 12,
      "prior": 2,
-     "change_pct": 450.0
+     "change_pct": 500.0
     },
     "follower_count": {
      "value": 28,
@@ -189,8 +189,8 @@
      "breakdown": {
       "page_hosted_crosspost": "0",
       "page_hosted_share": "0",
-      "page_owned": "1",
-      "page_uploaded": "1",
+      "page_owned": "3",
+      "page_uploaded": "3",
       "page_uploaded_from_crossposts": "0",
       "page_uploaded_from_shares": "0"
      }
@@ -218,7 +218,7 @@
     {
      "caption": "Ep 3/3 | Combo begini sampai angkat tangan, bakso kuah atau kering sama-sama nagih! Tim ku",
      "published_wib": "02 Jan 20:30",
-     "views": 30,
+     "views": 31,
      "viewers": "4",
      "engagements": "0",
      "avg_watch": "12s",
@@ -229,7 +229,7 @@
     {
      "caption": "Ep 2/3 | Panas + pedas double combo, cili padi dan rawitnya nampol! Berani level pedas seg",
      "published_wib": "02 Jan 17:30",
-     "views": 217,
+     "views": 218,
      "viewers": "192",
      "engagements": "3",
      "avg_watch": "9s",
@@ -251,7 +251,7 @@
     {
      "caption": "Ep 3/3 — Belut elek semi-basah, pertama kali dicoba. Goreng kering atau elek? Credit: Tanb",
      "published_wib": "01 Jan 20:30",
-     "views": 1666,
+     "views": 1667,
      "viewers": "1,472",
      "engagements": "13",
      "avg_watch": "11s",
@@ -479,14 +479,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 1114,
+     "value": 1124,
      "prior": 677,
-     "change_pct": 65.0
+     "change_pct": 66.0
     },
     "unique_viewers": {
-     "value": 1024,
+     "value": 1041,
      "prior": 646,
-     "change_pct": 59.0
+     "change_pct": 61.0
     },
     "engagement": {
      "value": 8,
@@ -532,7 +532,7 @@
      "breakdown": {
       "follower": 4,
       "follower_share": "0.36%",
-      "non_follower": 1110,
+      "non_follower": 1120,
       "non_follower_share": "99.64%"
      }
     },
@@ -806,14 +806,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 575,
+     "value": 576,
      "prior": 14,
-     "change_pct": 4007.0
+     "change_pct": 4014.0
     },
     "unique_viewers": {
-     "value": 538,
+     "value": 550,
      "prior": 9,
-     "change_pct": 5878.0
+     "change_pct": 6011.0
     },
     "engagement": {
      "value": 5,
@@ -873,7 +873,7 @@
     {
      "caption": "Ep 2/3 — The crust is forming over the flames. Crispy skin or juicy center? Follow Wild Em",
      "published_wib": "02 Jan 19:30",
-     "views": 225,
+     "views": 226,
      "viewers": "122",
      "engagements": "1",
      "avg_watch": "6s",
@@ -8102,6 +8102,25 @@
   },
   {
    "ts": "2027-01-02T21:55:37.757699+07:00",
+   "tbq": {
+    "views_28d": 8829,
+    "followers": 28
+   },
+   "mukbangin": {
+    "views_28d": 3150,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 849,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 216,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2027-01-02T22:10:34.969769+07:00",
    "tbq": {
     "views_28d": 8829,
     "followers": 28
