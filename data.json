@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-03T00:25:38.008224+07:00",
- "updated_label": "03 Jan 2027 00:25 WIB",
+ "updated_at": "2027-01-03T00:40:36.933516+07:00",
+ "updated_label": "03 Jan 2027 00:40 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -151,7 +151,7 @@
    },
    "last_1d": {
     "views": {
-     "value": 1550,
+     "value": 1562,
      "prior": 1878,
      "change_pct": -17.0
     },
@@ -161,14 +161,14 @@
      "change_pct": -9.0
     },
     "engagement": {
-     "value": 4,
+     "value": 6,
      "prior": 30,
-     "change_pct": -87.0
+     "change_pct": -80.0
     },
     "engagement_including_clicks": {
-     "value": 16,
+     "value": 17,
      "prior": 21,
-     "change_pct": -24.0
+     "change_pct": -19.0
     },
     "new_followers": {
      "value": 4,
@@ -218,22 +218,22 @@
     {
      "caption": "Ep 3/3 | Combo begini sampai angkat tangan, bakso kuah atau kering sama-sama nagih! Tim ku",
      "published_wib": "02 Jan 20:30",
-     "views": 256,
-     "viewers": "243",
-     "engagements": "1",
+     "views": 260,
+     "viewers": "4",
+     "engagements": "3",
      "avg_watch": "11s",
-     "watch_time": "45m 7s",
+     "watch_time": "45m 35s",
      "net_follows": "1",
      "url": "https://facebook.com/reel/1738808721369734/"
     },
     {
      "caption": "Ep 2/3 | Panas + pedas double combo, cili padi dan rawitnya nampol! Berani level pedas seg",
      "published_wib": "02 Jan 17:30",
-     "views": 223,
-     "viewers": "194",
+     "views": 224,
+     "viewers": "192",
      "engagements": "3",
      "avg_watch": "9s",
-     "watch_time": "31m 21s",
+     "watch_time": "31m 24s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1381090704080671/"
     },
@@ -252,7 +252,7 @@
      "caption": "Ep 3/3 — Belut elek semi-basah, pertama kali dicoba. Goreng kering atau elek? Credit: Tanb",
      "published_wib": "01 Jan 20:30",
      "views": 1682,
-     "viewers": "1,480",
+     "viewers": "1,472",
      "engagements": "13",
      "avg_watch": "11s",
      "watch_time": "4h 52m 2s",
@@ -277,7 +277,7 @@
      "viewers": "233",
      "engagements": "1",
      "avg_watch": "11s",
-     "watch_time": "43m 1s",
+     "watch_time": "43m 2s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/2246730716217650/"
     },
@@ -288,7 +288,7 @@
      "viewers": "148",
      "engagements": "2",
      "avg_watch": "6s",
-     "watch_time": "16m 54s",
+     "watch_time": "16m 55s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1509611187780368/"
     },
@@ -874,7 +874,7 @@
      "caption": "Ep 2/3 — The crust is forming over the flames. Crispy skin or juicy center? Follow Wild Em",
      "published_wib": "02 Jan 19:30",
      "views": 227,
-     "viewers": "218",
+     "viewers": "122",
      "engagements": "1",
      "avg_watch": "6s",
      "watch_time": "22m 44s",
@@ -885,7 +885,7 @@
      "caption": "Ep 1/3 — A whole beef leg over open fire. Rare or well-done? Follow Wild Ember Cooking. Cr",
      "published_wib": "01 Jan 19:30",
      "views": 350,
-     "viewers": "338",
+     "viewers": "337",
      "engagements": "4",
      "avg_watch": "7s",
      "watch_time": "39m 55s",
@@ -8268,6 +8268,25 @@
   },
   {
    "ts": "2027-01-03T00:25:38.008224+07:00",
+   "tbq": {
+    "views_28d": 8829,
+    "followers": 28
+   },
+   "mukbangin": {
+    "views_28d": 3150,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 849,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 216,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2027-01-03T00:40:36.933516+07:00",
    "tbq": {
     "views_28d": 8829,
     "followers": 28
