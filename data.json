@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-03T00:55:33.969514+07:00",
- "updated_label": "03 Jan 2027 00:55 WIB",
+ "updated_at": "2027-01-03T01:10:34.217420+07:00",
+ "updated_label": "03 Jan 2027 01:10 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -151,9 +151,9 @@
    },
    "last_1d": {
     "views": {
-     "value": 1567,
+     "value": 1570,
      "prior": 1878,
-     "change_pct": -17.0
+     "change_pct": -16.0
     },
     "unique_viewers": {
      "value": 1420,
@@ -189,8 +189,8 @@
      "breakdown": {
       "page_hosted_crosspost": "0",
       "page_hosted_share": "0",
-      "page_owned": "6",
-      "page_uploaded": "6",
+      "page_owned": "7",
+      "page_uploaded": "7",
       "page_uploaded_from_crossposts": "0",
       "page_uploaded_from_shares": "0"
      }
@@ -218,7 +218,7 @@
     {
      "caption": "Ep 3/3 | Combo begini sampai angkat tangan, bakso kuah atau kering sama-sama nagih! Tim ku",
      "published_wib": "02 Jan 20:30",
-     "views": 262,
+     "views": 263,
      "viewers": "248",
      "engagements": "3",
      "avg_watch": "11s",
@@ -251,7 +251,7 @@
     {
      "caption": "Ep 3/3 — Belut elek semi-basah, pertama kali dicoba. Goreng kering atau elek? Credit: Tanb",
      "published_wib": "01 Jan 20:30",
-     "views": 1682,
+     "views": 1683,
      "viewers": "1,489",
      "engagements": "13",
      "avg_watch": "11s",
@@ -479,12 +479,12 @@
    },
    "last_1d": {
     "views": {
-     "value": 764,
+     "value": 765,
      "prior": 855,
      "change_pct": -11.0
     },
     "unique_viewers": {
-     "value": 740,
+     "value": 741,
      "prior": 794,
      "change_pct": -7.0
     },
@@ -532,7 +532,7 @@
      "breakdown": {
       "follower": 1,
       "follower_share": "0.13%",
-      "non_follower": 763,
+      "non_follower": 764,
       "non_follower_share": "99.87%"
      }
     },
@@ -8306,6 +8306,25 @@
   },
   {
    "ts": "2027-01-03T00:55:33.969514+07:00",
+   "tbq": {
+    "views_28d": 8829,
+    "followers": 28
+   },
+   "mukbangin": {
+    "views_28d": 3150,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 849,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 216,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2027-01-03T01:10:34.217420+07:00",
    "tbq": {
     "views_28d": 8829,
     "followers": 28
