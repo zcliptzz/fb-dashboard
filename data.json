@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-02T15:40:44.271519+07:00",
- "updated_label": "02 Jan 2027 15:40 WIB",
+ "updated_at": "2027-01-02T15:55:39.669848+07:00",
+ "updated_label": "02 Jan 2027 15:55 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -151,14 +151,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 1322,
+     "value": 1370,
      "prior": 1090,
-     "change_pct": 21.0
+     "change_pct": 26.0
     },
     "unique_viewers": {
-     "value": 1079,
+     "value": 1140,
      "prior": 881,
-     "change_pct": 22.0
+     "change_pct": 29.0
     },
     "engagement": {
      "value": 10,
@@ -203,9 +203,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 16,
-      "follower_share": "1.21%",
-      "non_follower": 1306,
-      "non_follower_share": "98.79%"
+      "follower_share": "1.13%",
+      "non_follower": 1401,
+      "non_follower_share": "98.87%"
      }
     },
     "published_content_by_type": {
@@ -218,33 +218,33 @@
     {
      "caption": "Ep 1/3 | Bakso disiram cili padi, urat dan bakso gorengnya auto nampol! Tim bakso urat ata",
      "published_wib": "02 Jan 12:15",
-     "views": 80,
-     "viewers": "31",
+     "views": 82,
+     "viewers": "69",
      "engagements": "0",
      "avg_watch": "7s",
-     "watch_time": "7m 50s",
+     "watch_time": "9m 27s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/4501735116745659/"
     },
     {
      "caption": "Ep 3/3 — Belut elek semi-basah, pertama kali dicoba. Goreng kering atau elek? Credit: Tanb",
      "published_wib": "01 Jan 20:30",
-     "views": 815,
-     "viewers": "625",
+     "views": 848,
+     "viewers": "667",
      "engagements": "5",
-     "avg_watch": "11s",
-     "watch_time": "2h 43s",
+     "avg_watch": "10s",
+     "watch_time": "2h 11m 6s",
      "net_follows": "1",
      "url": "https://facebook.com/reel/1061752060303853/"
     },
     {
      "caption": "Ep 2/3 — Katanya kurang pedas, sambalnya ditambah lagi. Sambal sedang atau super pedas? Cr",
      "published_wib": "01 Jan 17:30",
-     "views": 272,
-     "viewers": "234",
+     "views": 275,
+     "viewers": "238",
      "engagements": "4",
-     "avg_watch": "9s",
-     "watch_time": "38m 35s",
+     "avg_watch": "10s",
+     "watch_time": "39m 11s",
      "net_follows": "2",
      "url": "https://facebook.com/reel/1510754521258149/"
     },
@@ -479,14 +479,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 651,
+     "value": 685,
      "prior": 677,
-     "change_pct": -4.0
+     "change_pct": 1.0
     },
     "unique_viewers": {
-     "value": 534,
+     "value": 596,
      "prior": 646,
-     "change_pct": -17.0
+     "change_pct": -8.0
     },
     "engagement": {
      "value": 5,
@@ -494,9 +494,9 @@
      "change_pct": 25.0
     },
     "engagement_including_clicks": {
-     "value": 6,
+     "value": 7,
      "prior": 4,
-     "change_pct": 50.0
+     "change_pct": 75.0
     },
     "new_followers": {
      "value": 0,
@@ -517,8 +517,8 @@
      "breakdown": {
       "page_hosted_crosspost": "0",
       "page_hosted_share": "0",
-      "page_owned": "20",
-      "page_uploaded": "20",
+      "page_owned": "21",
+      "page_uploaded": "21",
       "page_uploaded_from_crossposts": "0",
       "page_uploaded_from_shares": "0"
      }
@@ -531,9 +531,9 @@
     "views_by_follower_status": {
      "breakdown": {
       "follower": 3,
-      "follower_share": "0.50%",
-      "non_follower": 595,
-      "non_follower_share": "99.50%"
+      "follower_share": "0.46%",
+      "non_follower": 648,
+      "non_follower_share": "99.54%"
      }
     },
     "published_content_by_type": {
@@ -917,7 +917,7 @@
     {
      "caption": "Pressed chicken, episode 2 — pressed over the embers until the skin turns deep golden and ",
      "published_wib": "29 Dec 19:30",
-     "views": 220,
+     "views": 221,
      "viewers": "211",
      "engagements": "4",
      "avg_watch": "7s",
@@ -7939,6 +7939,25 @@
   },
   {
    "ts": "2027-01-02T15:40:44.271519+07:00",
+   "tbq": {
+    "views_28d": 8826,
+    "followers": 24
+   },
+   "mukbangin": {
+    "views_28d": 2595,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 849,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 216,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2027-01-02T15:55:39.669848+07:00",
    "tbq": {
     "views_28d": 8826,
     "followers": 24
