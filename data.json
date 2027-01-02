@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-02T21:27:05.063273+07:00",
- "updated_label": "02 Jan 2027 21:27 WIB",
+ "updated_at": "2027-01-02T21:40:40.119680+07:00",
+ "updated_label": "02 Jan 2027 21:40 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -151,14 +151,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 2550,
+     "value": 2564,
      "prior": 1090,
-     "change_pct": 134.0
+     "change_pct": 135.0
     },
     "unique_viewers": {
-     "value": 2170,
+     "value": 2174,
      "prior": 881,
-     "change_pct": 146.0
+     "change_pct": 147.0
     },
     "engagement": {
      "value": 21,
@@ -204,7 +204,7 @@
      "breakdown": {
       "follower": 22,
       "follower_share": "0.86%",
-      "non_follower": 2528,
+      "non_follower": 2542,
       "non_follower_share": "99.14%"
      }
     },
@@ -218,11 +218,11 @@
     {
      "caption": "Ep 3/3 | Combo begini sampai angkat tangan, bakso kuah atau kering sama-sama nagih! Tim ku",
      "published_wib": "02 Jan 20:30",
-     "views": 26,
+     "views": 30,
      "viewers": "4",
      "engagements": "0",
-     "avg_watch": "12s",
-     "watch_time": "1m 1s",
+     "avg_watch": "8s",
+     "watch_time": "2m 2s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1738808721369734/"
     },
@@ -233,7 +233,7 @@
      "viewers": "192",
      "engagements": "3",
      "avg_watch": "9s",
-     "watch_time": "29m 17s",
+     "watch_time": "30m 18s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1381090704080671/"
     },
@@ -251,11 +251,11 @@
     {
      "caption": "Ep 3/3 — Belut elek semi-basah, pertama kali dicoba. Goreng kering atau elek? Credit: Tanb",
      "published_wib": "01 Jan 20:30",
-     "views": 1661,
+     "views": 1663,
      "viewers": "1,472",
      "engagements": "13",
      "avg_watch": "11s",
-     "watch_time": "4h 48m 7s",
+     "watch_time": "4h 48m 25s",
      "net_follows": "1",
      "url": "https://facebook.com/reel/1061752060303853/"
     },
@@ -479,9 +479,9 @@
    },
    "last_1d": {
     "views": {
-     "value": 1099,
+     "value": 1114,
      "prior": 677,
-     "change_pct": 62.0
+     "change_pct": 65.0
     },
     "unique_viewers": {
      "value": 1010,
@@ -532,7 +532,7 @@
      "breakdown": {
       "follower": 4,
       "follower_share": "0.36%",
-      "non_follower": 1095,
+      "non_follower": 1099,
       "non_follower_share": "99.64%"
      }
     },
@@ -806,14 +806,14 @@
    },
    "last_1d": {
     "views": {
-     "value": 491,
+     "value": 499,
      "prior": 14,
-     "change_pct": 3407.0
+     "change_pct": 3464.0
     },
     "unique_viewers": {
-     "value": 475,
+     "value": 538,
      "prior": 9,
-     "change_pct": 5178.0
+     "change_pct": 5878.0
     },
     "engagement": {
      "value": 5,
@@ -859,7 +859,7 @@
      "breakdown": {
       "follower": 1,
       "follower_share": "0.20%",
-      "non_follower": 490,
+      "non_follower": 498,
       "non_follower_share": "99.80%"
      }
     },
@@ -873,11 +873,11 @@
     {
      "caption": "Ep 2/3 — The crust is forming over the flames. Crispy skin or juicy center? Follow Wild Em",
      "published_wib": "02 Jan 19:30",
-     "views": 214,
+     "views": 224,
      "viewers": "122",
      "engagements": "1",
      "avg_watch": "6s",
-     "watch_time": "13m 55s",
+     "watch_time": "14m 25s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/2271077763623831/"
     },
@@ -8064,6 +8064,25 @@
   },
   {
    "ts": "2027-01-02T21:27:05.063273+07:00",
+   "tbq": {
+    "views_28d": 8829,
+    "followers": 28
+   },
+   "mukbangin": {
+    "views_28d": 3150,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 849,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 216,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2027-01-02T21:40:40.119680+07:00",
    "tbq": {
     "views_28d": 8829,
     "followers": 28
