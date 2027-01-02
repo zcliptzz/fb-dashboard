@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-02T22:25:37.282434+07:00",
- "updated_label": "02 Jan 2027 22:25 WIB",
+ "updated_at": "2027-01-02T22:40:38.288376+07:00",
+ "updated_label": "02 Jan 2027 22:40 WIB",
  "window_28d": "28 hari terakhir",
  "pages": [
   {
@@ -151,9 +151,9 @@
    },
    "last_1d": {
     "views": {
-     "value": 2586,
+     "value": 2590,
      "prior": 1090,
-     "change_pct": 137.0
+     "change_pct": 138.0
     },
     "unique_viewers": {
      "value": 2203,
@@ -202,10 +202,10 @@
     },
     "views_by_follower_status": {
      "breakdown": {
-      "follower": 25,
-      "follower_share": "0.97%",
-      "non_follower": 2563,
-      "non_follower_share": "99.03%"
+      "follower": 26,
+      "follower_share": "1.00%",
+      "non_follower": 2564,
+      "non_follower_share": "99.00%"
      }
     },
     "published_content_by_type": {
@@ -218,7 +218,7 @@
     {
      "caption": "Ep 3/3 | Combo begini sampai angkat tangan, bakso kuah atau kering sama-sama nagih! Tim ku",
      "published_wib": "02 Jan 20:30",
-     "views": 32,
+     "views": 35,
      "viewers": "30",
      "engagements": "1",
      "avg_watch": "12s",
@@ -229,7 +229,7 @@
     {
      "caption": "Ep 2/3 | Panas + pedas double combo, cili padi dan rawitnya nampol! Berani level pedas seg",
      "published_wib": "02 Jan 17:30",
-     "views": 218,
+     "views": 219,
      "viewers": "194",
      "engagements": "3",
      "avg_watch": "9s",
@@ -243,19 +243,19 @@
      "views": 87,
      "viewers": "79",
      "engagements": "0",
-     "avg_watch": "8s",
-     "watch_time": "10m 41s",
+     "avg_watch": "7s",
+     "watch_time": "10m 43s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/4501735116745659/"
     },
     {
      "caption": "Ep 3/3 — Belut elek semi-basah, pertama kali dicoba. Goreng kering atau elek? Credit: Tanb",
      "published_wib": "01 Jan 20:30",
-     "views": 1668,
+     "views": 1671,
      "viewers": "1,480",
      "engagements": "13",
      "avg_watch": "11s",
-     "watch_time": "4h 49m 29s",
+     "watch_time": "4h 49m 33s",
      "net_follows": "1",
      "url": "https://facebook.com/reel/1061752060303853/"
     },
@@ -479,12 +479,12 @@
    },
    "last_1d": {
     "views": {
-     "value": 1135,
+     "value": 1158,
      "prior": 677,
-     "change_pct": 68.0
+     "change_pct": 71.0
     },
     "unique_viewers": {
-     "value": 1064,
+     "value": 1069,
      "prior": 646,
      "change_pct": 65.0
     },
@@ -532,7 +532,7 @@
      "breakdown": {
       "follower": 4,
       "follower_share": "0.35%",
-      "non_follower": 1131,
+      "non_follower": 1154,
       "non_follower_share": "99.65%"
      }
     },
@@ -546,33 +546,33 @@
     {
      "caption": "Ep 3/3 — Lemaknya bikin nambah, lidahnya lembut banget! Berani coba bagian ini? Credit: Be",
      "published_wib": "02 Jan 20:30",
-     "views": 16,
-     "viewers": "0",
+     "views": 62,
+     "viewers": "53",
      "engagements": "1",
-     "avg_watch": "7s",
-     "watch_time": "15s",
+     "avg_watch": "5s",
+     "watch_time": "5m 13s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1538943491667219/"
     },
     {
      "caption": "Ep 2/3 — Lemak domba dibajak sambal hijau, makin gurih makin nagih! Tim sambal hijau atau ",
      "published_wib": "02 Jan 17:30",
-     "views": 198,
-     "viewers": "194",
+     "views": 200,
+     "viewers": "196",
      "engagements": "0",
      "avg_watch": "10s",
-     "watch_time": "34m 33s",
+     "watch_time": "35m 4s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1592016963034731/"
     },
     {
      "caption": "Ep 1/3 — Lemak domba diserok, dagingnya langsung lumer! Tim lemak atau tim daging nih? Cre",
      "published_wib": "02 Jan 12:15",
-     "views": 92,
-     "viewers": "88",
+     "views": 93,
+     "viewers": "89",
      "engagements": "0",
      "avg_watch": "15s",
-     "watch_time": "22m 55s",
+     "watch_time": "22m 57s",
      "net_follows": "0",
      "url": "https://facebook.com/reel/1568614672005626/"
     },
@@ -806,9 +806,9 @@
    },
    "last_1d": {
     "views": {
-     "value": 578,
+     "value": 579,
      "prior": 14,
-     "change_pct": 4029.0
+     "change_pct": 4036.0
     },
     "unique_viewers": {
      "value": 550,
@@ -8140,6 +8140,25 @@
   },
   {
    "ts": "2027-01-02T22:25:37.282434+07:00",
+   "tbq": {
+    "views_28d": 8829,
+    "followers": 28
+   },
+   "mukbangin": {
+    "views_28d": 3150,
+    "followers": 5
+   },
+   "wild-ember": {
+    "views_28d": 849,
+    "followers": 2
+   },
+   "world-is-calm": {
+    "views_28d": 216,
+    "followers": 0
+   }
+  },
+  {
+   "ts": "2027-01-02T22:40:38.288376+07:00",
    "tbq": {
     "views_28d": 8829,
     "followers": 28
